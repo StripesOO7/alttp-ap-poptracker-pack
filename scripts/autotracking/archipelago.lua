@@ -622,9 +622,9 @@ function AutoFill()
         ["ganonhunt"]=6,
         ["localtriforcehunt"]=5,
         ["localganontriforcehunt"]=6,
-        ["trinity"]=7,
-        ["completionist"]=8,
-        ["bosshunt"]=9
+        ["trinity"]=7, --owr
+        ["completionist"]=8, --owr
+        ["bosshunt"]=9 --owr
     } --slow, fast, AD, ped, ped+ganon, tfh, local_tfh, tfh+ganon, local tfh+ganon
     local mapAlttprGoal = {
         [0]=0, [1]=1, [2]=2, [3]=3, [4]=4, [5]=5, [6]=5, [7]=7, [8]=8,

@@ -37,6 +37,7 @@ NAMED_ENEMIES = {}
 NAMED_INDICES = {}
 NAMED_DMG_CLASSES = {}
 Current_Dungeon = nil
+Current_Dungeon_Doors = 0
 
 ENEMY_KILLABLE = {
     ["unknown"] = true
@@ -73,7 +74,7 @@ function CanReach(name)
         indirectConnections = {}
         while not accessibilityCacheComplete do
             accessibilityCacheComplete = true
-            Entry_point:discover(ACCESS_NORMAL, 0)
+            Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
             for dst, parents in pairs(indirectConnections) do
                 if dst:accessibility() < ACCESS_NORMAL then
                     for parent, src in pairs(parents) do
@@ -111,6 +112,7 @@ end
 ---@field interactable boolean
 ---@field inside_dungeon boolean
 ---@field deadendColorBackup boolean
+---@field doortype "open"|"bomb"|"bonk"|"keydoor_small"|"keydoor_big"
 ---@field room integer
 ---@field x integer
 ---@field y integer
@@ -126,6 +128,7 @@ end
 ---@param origin? string
 ---@param map? string
 ---@param inside_dungeon? boolean
+---@param door_type? string "open"|"bomb"|"bonk"|"keydoor-small"|"keydoor-big"
 ---@param room? integer
 ---@param x? integer
 ---@param yMin? integer
@@ -135,7 +138,7 @@ end
 ---@param deadEndOrDungeonOrConnector? string
 ---@param deadendLocationCheck? string[]
 ---@return alttp_location_new_return
-function alttp_location.new(name, shortname, origin, map, inside_dungeon, room, x, xMax, yMin, yMax, LocationSection, deadEndOrDungeonOrConnector, deadendLocationCheck)
+function alttp_location.new(name, shortname, origin, map, inside_dungeon, door_type, room, x, xMax, yMin, yMax, LocationSection, deadEndOrDungeonOrConnector, deadendLocationCheck)
     if shortname == nil then
         shortname = name
     end
@@ -154,6 +157,7 @@ function alttp_location.new(name, shortname, origin, map, inside_dungeon, room, 
     self.locationsection = LocationSection
     self.map = map
     self.deadEndOrDungeonOrConnector = deadEndOrDungeonOrConnector or false
+    self.doortype = door_type or "open"
     if string.find(self.name, "_inside") then
         self.side = "inside"
     elseif string.find(self.name, "_outside") then
@@ -381,8 +385,10 @@ function alttp_location:discover(accessibility, keys, worldstate)
     -- checks if given Accessbibility is higer then last stored one
     -- prevents walking in circles
     local current_dungeon_local = nil
+    local total_dungeon_doors_local = 0
     if Current_Dungeon ~= nil then
         current_dungeon_local = Current_Dungeon
+        total_dungeon_doors_local = Current_Dungeon_Doors
     end
     if accessibility > self:accessibility() then
         self.keys = math.huge -- resets keys used up to this point
@@ -394,6 +400,16 @@ function alttp_location:discover(accessibility, keys, worldstate)
     end
 
     if accessibility > 0 then -- if parent-location was accessible
+        if current_dungeon_local ~= nil then
+            for _, exit in pairs(self.exits) do
+                print(self.name, exit[1].name, exit[1].doortype)
+                print(string.sub(exit[1].doortype, 1, 7))
+                total_dungeon_doors_local = total_dungeon_doors_local + ((string.sub(exit[1].doortype, 1, 7) == "keydoor") and 1 or 0)
+            end
+            print(total_dungeon_doors_local)
+        else
+            total_dungeon_doors_local = 0
+        end
         for _, exit in pairs(self.exits) do -- iterate over current watched locations exits
             Current_Dungeon = current_dungeon_local
             local location
@@ -570,14 +586,14 @@ function alttp_location:discover(accessibility, keys, worldstate)
                 if access > oldAccess or (access == oldAccess and key < oldKey) then -- not sure about the <
                     if Tracker:FindObjectForCode("extra_prints").Active then
                         -- print(self.name, "to", location.name)
-                        print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon)
+                        print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon, "which has ", total_dungeon_doors_local, "keydoors in total")
                         -- print("lower:", self.worldstate, worldstate, location.worldstate, Current_Dungeon)
                         -- if Current_Dungeon == nil then
-                        --     print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "no current dungeon")--, "with worldstate:", worldstate)
+                            -- print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "no current dungeon")--, "with worldstate:", worldstate)
                         -- else
                         --     print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "in dungeon: ", Current_Dungeon)--, "with worldstate:", worldstate)
                     end
-                    location:discover(access, key, worldstate)
+                    location:discover(access, key, worldstate, Total_Dungeon)
                 end
             end
         end
@@ -851,7 +867,7 @@ function SetDmgClassShuffle()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
     print("finshed discover")
 
     MANUAL_CHECKED = true
@@ -1016,7 +1032,7 @@ function EmptyERLocationTargets()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
     print("finshed discover")
     MANUAL_CHECKED = true
 end
@@ -1087,7 +1103,7 @@ function EmptyDoorsTargets()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
     print("finshed discover")
     MANUAL_CHECKED = true
 end
