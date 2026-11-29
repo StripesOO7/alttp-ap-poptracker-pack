@@ -28,9 +28,9 @@ function Dump_table(o, depth)
     if depth == nil then
         depth = 0
     end
-    -- if depth > 1 then
-    --     return "..."
-    -- end
+    if depth > 1 then
+        return "..."
+    end
     if type(o) == 'table' then
         local tabs = ('\t'):rep(depth)
         local tabs2 = ('\t'):rep(depth + 1)
@@ -148,20 +148,16 @@ end
 
 ---function to determine if a given item has been obtained/is active or has the needed amount
 ---@param item string
----@param noKDS_amount? integer
----@param noKDS_amountInLogic? integer
----@param KDS_amount? integer
----@param KDS_amountInLogic? integer
+---@param current_room? string
 ---@return integer
-function Has(item, noKDS_amount, noKDS_amountInLogic, KDS_amount, KDS_amountInLogic)
-
-    local string_args = "Has"..tostring(item)..tostring(noKDS_amount)..tostring(noKDS_amountInLogic)..tostring(KDS_amount)..tostring(KDS_amountInLogic)..tostring(Current_Dungeon or "")
+function CheckKeys(item)
+    local string_args = "CheckKeys"..tostring(item)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
     if CachedValues[string_args] then
         return CachedValues[string_args]
     end
     local count
-    local amount
-    local amountInLogic
+    -- local amount
+    -- local amountInLogic
     if (SMALL_KEY_STAGE == 2) and item == "smallkey" then -- universal keys
         CachedValues[string_args] = ACCESS_NORMAL
         return ACCESS_NORMAL
@@ -183,6 +179,24 @@ function Has(item, noKDS_amount, noKDS_amountInLogic, KDS_amount, KDS_amountInLo
     -- if dungeon_modifier ~= "" then
     --     item = dungeon_modifier.."_smallkey"
     -- end
+    return Has(item, amount, amountInLogic)
+end
+
+---function to determine if a given item has been obtained/is active or has the needed amount
+---@param item string
+---@param amount? integer
+---@param amountInLogic? integer
+---@return integer
+function Has(item, amount, amountInLogic)
+
+    local string_args = "Has"..tostring(item)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
+    if CachedValues[string_args] then
+        return CachedValues[string_args]
+    end
+    local count
+    -- local amount
+    -- local amountInLogic
+
     count = Tracker:ProviderCountForCode(item)
 
     -- print(item, count, amount, amountInLogic)

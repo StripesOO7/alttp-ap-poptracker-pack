@@ -311,6 +311,7 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
             BadgeText = self.BadgeText, --curretn badge text
             Direction = self.ItemState.Direction, --from/to
             Room = self.ItemState.Room, --room number
+            Quadrant = self.ItemState.Quadrant, --room number
             Worldstate = self.ItemState.Worldstate,
             BaseWorldstate = self.ItemState.BaseWorldstate,
             ImgPath = self.ItemState.ImgPath,
@@ -339,6 +340,7 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
             self.ItemState.Shortname = data.Shortname
             self.ItemState.Direction = data.Direction
             self.ItemState.Room = data.Room
+            self.ItemState.Quadrant = data.Quadrant
             self.ItemState.Worldstate = data.Worldstate
             self.ItemState.BaseWorldstate = data.BaseWorldstate
             self.Icon = ImageReference:FromPackRelativePath(data.Icon)
@@ -427,6 +429,7 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
             Shortname = location_obj.shortname,
             Direction = direction,
             Room = location_obj.room,
+            Quadrant = location_obj.shortname:match("(%S+)%s+%S+%s*$"),
             Worldstate = location_obj.worldstate,
             BaseWorldstate = location_obj.worldstate,
             Map= location_obj.map, 
