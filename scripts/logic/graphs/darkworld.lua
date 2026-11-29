@@ -180,8 +180,8 @@ end)
 Big_bomb_shop_inside:connect_one_way("Buy Big Bomb", function() 
     return ALL(
         ANY(
-            Has("crystal56", 2, 2, 2, 2),
-            Has("crystal", 7, 7, 7, 7)
+            Has("crystal56", 2, 2),
+            Has("crystal", 7, 7)
         ),
         CanInteract(Big_bomb_shop_inside)
     )
@@ -298,7 +298,7 @@ Mire_area:connect_two_ways_stuck(MM_entrance_outside, function()
     return ALL(
         ANY(
             "mm_medallion",
-            Has("medallion", 3, 3, 3, 3)
+            Has("medallion", 3, 3)
         ),
         CanUseMedallions,
         CanInteract(Mire_area)
@@ -932,8 +932,8 @@ Pyramid_area:connect_one_way("Pyramid Item")
 Pyramid_area:connect_two_ways_stuck(Pyramid_fairy_cave_outside, function()
     return ALL(
         ANY(
-            Has("crystal56", 2, 2, 2, 2),
-            Has("crystal", 7, 7, 7, 7)
+            Has("crystal56", 2, 2),
+            Has("crystal", 7, 7)
         ),
         Big_bomb_shop_inside:accessibility(),
         CanInteract(Pyramid_area),
@@ -1151,7 +1151,7 @@ Dark_death_mountain_right_top:connect_two_ways_stuck(TR_main_entrance_outside, f
     return ALL(
         ANY(
             "tr_medallion",
-            Has("medallion", 3, 3, 3, 3)
+            Has("medallion", 3, 3)
         ),
         CanUseMedallions,
         CanReach("Dark_death_mountain_tr_medallion_spot")

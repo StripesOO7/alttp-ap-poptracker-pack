@@ -599,7 +599,7 @@ Lost_woods_hideout_cave_inside:connect_one_way("Lost Woods Hideout", function() 
 Mastersword_meadow_inside:connect_one_way("Pedestal", function()
     return ANY(
         ALL(
-            Has("pendant", 2, 2, 2, 2),
+            Has("pendant", 2, 2),
             "greenpendant"
         ),
         CanCheckWithBook
