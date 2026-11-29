@@ -1,5 +1,8 @@
 -- Duplicated every line referencing a dungeon chest/check to track them seperatly in the overworld and in the in-dungeon maps
 
+---@alias LocationID integer
+---@alias LocationSectionPath string
+---@type table<LocationID, table<integer, LocationSectionPath | IndividualItem>>
 LOCATION_MAPPING = {
 ---
 

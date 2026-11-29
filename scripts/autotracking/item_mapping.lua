@@ -1,6 +1,13 @@
 -- use this file to map the AP item ids to your items
 -- first value is the code of the target item and the second is the item type (currently only "toggle"}, "progressive"}, ""and "toggle"}, ""but feel free to expand for your needs!)
 -- here are the SM items as an example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/scripts/autotracking/item_mapping.lua
+
+---@alias ItemID integer
+---@alias itemcode string
+---@alias itemtype string
+---@alias specialhanlder integer
+---@alias IndividualItem { [1]:itemcode, [2]:itemtype?, [3]:specialhanlder? }
+---@type table<ItemID, table<integer, IndividualItem>>
 ITEM_MAPPING = {
 [11]   =   {{"bow+arrow", "toggle"}}, -- bow+arrow
 [100]   =   {{"bow", "composite_toggle"}}, --progressive bow
