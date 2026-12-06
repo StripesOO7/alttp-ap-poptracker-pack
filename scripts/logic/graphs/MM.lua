@@ -115,43 +115,43 @@ MM_boss_room_3S_door = alttp_location.new("MM_boss_room_3S_door", "MM boss room 
 
 
 local MM_Enemies = {
-    ["144_3"] = ,
-    ["145_24"] = ,
-    ["146_1"] = ,
-    ["146_24"] = ,
-    ["146_3"] = ,
-    ["147_12"] = ,
-    ["147_3"] = ,
-    ["147_4"] = ,
-    ["151_1"] = ,
-    ["151_3"] = ,
-    ["151_24"] = ,
-    ["152_34"] = ,
-    ["160_12"] = ,
-    ["161_0"] = ,
-    ["162_0"] = ,
-    ["163_13"] = ,
-    ["177_1"] = ,
-    ["177_24"] = ,
-    ["177_3"] = ,
-    ["178_12"] = ,
-    ["178_2"] = ,
-    ["178_3"] = ,
-    ["178_4"] = ,
-    ["179_1"] = ,
-    ["179_3"] = ,
-    ["193_1"] = ,
-    ["193_2"] = ,
-    ["193_3"] = ,
-    ["193_4"] = ,
-    ["194_0"] = ,
-    ["195_13"] = ,
-    ["195_24"] = ,
-    ["209_1"] = ,
-    ["209_2"] = ,
-    ["209_3"] = ,
-    ["209_4"] = ,
-    ["210_0"] = ,
+    ["144_3"] = nil,
+    ["145_24"] = {"145_1_enemy", "145_2_enemy", "145_3_enemy", "145_4_enemy", "145_5_enemy"},
+    ["146_1"] = {"146_2_enemy", "146_3_enemy"},
+    ["146_24"] = {"146_1_enemy", "146_4_enemy", "146_5_enemy", "146_6_enemy"},
+    ["146_3"] = {"146_7_enemy", "146_9_enemy"},
+    ["147_12"] = {"147_5_enemy"},
+    ["147_3"] = {"147_6_enemy","147_7_enemy","147_8_enemy"},
+    ["147_4"] = nil,
+    ["151_1"] = nil,
+    ["151_3"] = nil,
+    ["151_24"] = nil,
+    ["152_34"] = {"152_1_enemy", "152_2_enemy", "152_3_enemy", "152_4_enemy", "152_5_enemy"},
+    ["160_12"] = {"160_1_enemy", "160_2_enemy", "160_3_enemy"},
+    ["161_0"] = {"161_1_enemy", "161_2_enemy", "161_3_enemy", "161_4_enemy", "161_5_enemy", "161_6_enemy", "161_7_enemy", "161_8_enemy"},
+    ["162_0"] = nil,
+    ["163_13"] = nil,
+    ["177_1"] = nil,
+    ["177_24"] = {"177_1_enemy", "177_2_enemy", "177_3_enemy", "177_4_enemy", "177_5_enemy", "177_8_enemy"},
+    ["177_3"] = {"177_5_enemy", "177_6_enemy", "177_7_enemy", "177_9_enemy"},
+    ["178_12"] = {"178_1_enemy", "178_2_enemy", "178_3_enemy", "178_4_enemy", "178_5_enemy"},
+    ["178_2"] = nil,
+    ["178_3"] = {"178_6_enemy", "178_7_enemy", "178_8_enemy", "178_11_enemy", "178_12_enemy"},
+    ["178_4"] = {"178_9_enemy", "178_10_enemy", "178_13_enemy", "178_14_enemy"},
+    ["179_1"] = nil,
+    ["179_3"] = {"179_1_enemy", "179_2_enemy", "179_3_enemy", "179_4_enemy", "179_5_enemy"},
+    ["193_1"] = {"193_3_enemy"},
+    ["193_2"] = {"193_4_enemy"},
+    ["193_3"] = nil,
+    ["193_4"] = {"193_5_enemy", "193_7_enemy", "193_9_enemy", "193_10_enemy"},
+    ["194_0"] = {"194_1_enemy", "194_2_enemy", "194_3_enemy", "194_4_enemy", "194_5_enemy", "194_6_enemy", "194_7_enemy", "194_8_enemy"},
+    ["195_13"] = {"195_6_enemy", "195_7_enemy"},
+    ["195_24"] = nil,
+    ["209_1"] = {"209_3_enemy", "209_4_enemy", "209_5_enemy", "209_6_enemy", "209_7_enemy", "209_8_enemy"},
+    ["209_2"] = {"209_1_enemy", "209_2_enemy"},
+    ["209_3"] = nil,
+    ["209_4"] = nil,
+    ["210_0"] = {"210_1_enemy", "210_2_enemy", "210_3_enemy", "210_4_enemy", "210_5_enemy", "210_6_enemy", "210_7_enemy", "210_8_enemy", "210_9_enemy", "210_10_enemy"},
 }
 
 
@@ -377,7 +377,7 @@ MM_conveyor_crystal_room:connect_two_ways(MM_four_torches_tile_room,
 -- end)
 MM_four_torches_tile_room:connect_two_ways(MM_compass_room,
     function (keys, Current_Dungeon) return CheckDoor("193_3N_doortype", "193_3", IP_Enemies["193_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("193_1S_doortype", "193_1d", IP_Enemies["193_1d"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("193_1S_doortype", "193_1d", IP_Enemies["193_1"], false) end
 )
 -- , function() return Has("firesource") end)
 
@@ -634,7 +634,7 @@ MM_block_X:connect_two_ways(MM_block_X_3W_door)
 
 MM_block_X_3W_door:connect_two_ways_entrance("", MM_tall_dark_and_roomy_4E_door,
     function (keys, Current_Dungeon) return CheckDoor("147_3W_doortype", "147_3", IP_Enemies["147_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("146_4E_doortype", "146_34", IP_Enemies["146_34"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("146_4E_doortype", "146_34", IP_Enemies["146_24"], false) end
 )
 MM_tall_dark_and_roomy_4E_door:connect_two_ways(MM_tall_dark_and_roomy)
 

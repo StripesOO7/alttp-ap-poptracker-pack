@@ -148,7 +148,6 @@ end
 
 ---function to determine if a given item has been obtained/is active or has the needed amount
 ---@param item string
----@param current_room? string
 ---@return integer
 function CheckKeys(item)
     local string_args = "CheckKeys"..tostring(item)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
@@ -164,16 +163,6 @@ function CheckKeys(item)
     end
     if item == "smallkey" or item == "bigkey" then
         item = Current_Dungeon.."_"..item
-    end
-    if KEY_DROP_SHUFFLE_STATE then
-        amount = KDS_amount
-        amountInLogic = KDS_amountInLogic
-        -- if item:sub(-8,-1) == "smallkey" then
-        --     item = item.."_drop"
-        -- end
-    else
-        amount = noKDS_amount
-        amountInLogic = noKDS_amountInLogic
     end
 
     -- if dungeon_modifier ~= "" then
@@ -1796,8 +1785,12 @@ function CanKillUpdate()
     end
 end
 
+
 function CanKill(...)
     local enemy_list = { ... }
+    if type(enemy_list[1]) == "table" then
+        enemy_list = enemy_list[1]
+    end
     local access = ACCESS_NORMAL
     for _, enemy_name in pairs(enemy_list) do
         local enemy_ref = ENEMY_ROOM_MAPPING[enemy_name]
@@ -1814,6 +1807,50 @@ function CanKill(...)
         -- return ENEMY_KILLABLE[enemy_name] and ACCESS_NORMAL or ACCESS_NONE
     end
     return access
+end
+
+
+
+local puzzle_stage_lookup_functions = {
+    [0] = function() return true end, --unknown
+    [1] = function(enemy_table) return CanKill(enemy_table) end, --killall
+    [2] = function() return true end, --pushswitch
+    [3] = function(enemy_table, statue_present) return ANY("somaria", statue_present) end, --holdswitch
+    [4] = function() return ANY("bombs", "boots") end, --pushblock
+    [5] = function() return Has("firesource") end, --lighttorch
+}
+
+---comment
+---@param puzzle string
+---@param enemy_table nil|string[]
+---@param statue_present boolean
+---@return integer
+function CheckPuzzle(puzzle, enemy_table, statue_present)
+    local puzzle_state = Tracker:FindObjectForCode(puzzle).CurrentStage
+    return puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present)
+end
+
+
+local door_stage_lookup_functions = {
+    [0] = function() return true end, --unknown
+    [1] = function(keys) return CheckKeys("smallkey"), keys+1 end, --smallkeydoor
+    [2] = function() return CheckKeys("bigkey") end, --bigkeydoor
+    [3] = function() return true end, --opendoor
+    [4] = function() return ANY("bombs", "boots") end, --dashdoor
+    [5] = function() return Has("bombs") end, --bombdoor
+    [6] = function(room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present)end, --trapdoor
+}
+
+---comment
+---@param door string
+---@param room_quadrant string
+---@param enemy_table nil|string[]
+---@param statue_present boolean
+---@return integer
+function CheckDoor(door, room_quadrant, enemy_table, statue_present)
+    local door_state = Tracker:FindObjectForCode(door).CurrentStage
+    return door_stage_lookup_functions[door_state](room_quadrant, enemy_table, statue_present)
+
 end
 
 -- ScriptHost:AddWatchForCode("settings maps_setting", "maps_setting", GiveAll)

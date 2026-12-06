@@ -96,38 +96,38 @@ local IP_Enemies = {
     ["30_3"] = {"30_5_enemy", "30_6_enemy"},
     ["30_4"] = nil,
     ["31_3"] = {"31_1_enemy", "31_2_enemy", "31_3_enemy", "31_4_enemy", "31_5_enemy", "31_6_enemy", "31_7_enemy", "31_8_enemy"},
-    ["31_4"] = ,
+    ["31_4"] = nil,
     ["46_2"] = {"46_1_enemy", "46_2_enemy", "46_3_enemy", "46_4_enemy", "46_5_enemy", "46_6_enemy"},
-    ["62_2"] = ,
-    ["62_34"] = ,
-    ["63_3"] = ,
-    ["63_4"] = ,
-    ["78_1"] = ,
-    ["78_2"] = ,
-    ["79_2"] = ,
-    ["79_3"] = ,
-    ["94_2"] = ,
-    ["94_3"] = ,
-    ["94_4"] = ,
-    ["95_3"] = ,
-    ["110_2"] = ,
-    ["126_24"] = ,
-    ["126_3"] = ,
-    ["127_1"] = ,
-    ["127_3"] = ,
-    ["142_2"] = ,
-    ["158_2"] = ,
-    ["158_3"] = ,
-    ["158_4"] = ,
-    ["159_3"] = ,
-    ["174_2"] = ,
-    ["175_1"] = ,
-    ["190_2"] = ,
-    ["190_4"] = ,
-    ["191_2"] = ,
-    ["191_3"] = ,
-    ["206_2"] = ,
-    ["222_2"] = ,
+    ["62_2"] = {"62_1_enemy", "62_2_enemy"},
+    ["62_34"] = {"62_8_enemy", "62_3_enemy", "62_4_enemy", "62_5_enemy", "62_6_enemy", "62_7_enemy", "62_9_enemy", "62_10_enemy"},
+    ["63_3"] = {"63_1_enemy", "63_2_enemy", "63_3_enemy"},
+    ["63_4"] = nil,
+    ["78_1"] = {"78_4_enemy"},
+    ["78_2"] = {"78_1_enemy", "78_2_enemy", "78_3_enemy"},
+    ["79_2"] = nil,
+    ["79_3"] = nil,
+    ["94_2"] = {"94_1_enemy", "94_2_enemy"},
+    ["94_3"] = {"94_4_enemy"},
+    ["94_4"] = nil,
+    ["95_3"] = {"95_1_enemy", "95_2_enemy", "95_3_enemy"},
+    ["110_2"] = {"110_1_enemy", "110_2_enemy", "110_3_enemy", "110_4_enemy", "110_5_enemy"},
+    ["126_24"] = {"126_1_enemy", "126_2_enemy", "126_6_enemy", "126_7_enemy"},
+    ["126_3"] = {"126_4_enemy", "126_5_enemy"},
+    ["127_1"] = {"127_1_enemy", "127_2_enemy", "127_3_enemy", "127_4_enemy"},
+    ["127_3"] = {"127_5_enemy", "127_6_enemy", "127_7_enemy", "127_8_enemy"},
+    ["142_2"] = {"142_1_enemy" ,"142_2_enemy" ,"142_3_enemy" ,"142_4_enemy" ,"142_5_enemy" ,"142_6_enemy" ,"142_7_enemy" ,"142_8_enemy"},
+    ["158_2"] = {"158_1_enemy" ,"158_2_enemy" ,"158_3_enemy" ,"158_4_enemy"},
+    ["158_3"] = nil,
+    ["158_4"] = nil,
+    ["159_3"] = {"159_1_enemy", "159_2_enemy", "159_3_enemy", "159_4_enemy", "159_5_enemy", "159_6_enemy"},
+    ["174_2"] = {"174_1_enemy", "174_2_enemy"},
+    ["175_1"] = {"175_1_enemy"},
+    ["190_2"] = {"190_1_enemy"},
+    ["190_4"] = {"190_2_enemy", "190_3_enemy", "190_4_enemy", "190_5_enemy", "190_6_enemy", "190_7_enemy"},
+    ["191_2"] = nil, --?
+    ["191_3"] = {"191_1_enemy"},
+    ["206_2"] = {"206_1_enemy", "206_2_enemy", "206_3_enemy", "206_4_enemy", "206_5_enemy", "206_6_enemy"},
+    ["222_2"] = nil,
 }
 
 IP_entrance_inside:connect_two_ways(IP_freezor_entrance, function() return CanInteract(IP_entrance_inside) end)
@@ -263,7 +263,7 @@ IP_narrow_corridor:connect_one_way("IP - Narrow Corridor Enemy #3", function() r
 
 IP_narrow_corridor:connect_two_ways(IP_narrow_corridor_2N_door)
 IP_narrow_corridor_2N_door:connect_two_ways_entrance("", IP_sliding_penguins_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("79_2N_doortype", "79_2", IP_Enemies["79_2"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("78_2N_doortype", "78_2", IP_Enemies["78_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false) end
 )
 IP_sliding_penguins_2N_door:connect_two_ways(IP_sliding_penguins)
@@ -614,7 +614,7 @@ IP_map_room:connect_one_way("IP - Hammer Block Key Drop", function()
 end)
 
 IP_map_room:connect_two_ways(IP_tongue_pull,
-    function (keys, Current_Dungeon) return CheckDoor("63_4E_doortype", "63_4", IP_Enemies["63_4"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("63_3E_doortype", "63_3", IP_Enemies["63_3"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("63_4W_doortype", "63_4", IP_Enemies["63_4"], false) end
 )
 

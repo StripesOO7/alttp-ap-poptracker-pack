@@ -49,6 +49,31 @@ SW_vines_room_1N_door = alttp_location.new("SW_vines_room_1N_door", "SW Vines Ro
 SW_back_spike_corner_room_3S_door = alttp_location.new("SW_back_spike_corner_room_3S_door", "SW Back Spike Corner Room 3S Door", nil, "", true, "open", 57, 4728, 4728, 2050, 2100, {"Skull Woods Back Doors", "SW Back Spike Corner Room 3S Door", "SW Back Spike Corner Room 3S Door"})
 
 
+---
+local SW_Enemies = {
+    ["41_4"] = nil,
+    ["57_3"] = {"57_1_enemy", "57_4_enemy", "57_6_enemy"},
+    ["57_4"] = {"57_5_enemy", "57_7_enemy"},
+    ["73_1"] = {"73_1_enemy", "73_2_enemy", "73_3_enemy", "73_4_enemy", "73_5_enemy"},
+    ["73_24"] = {"73_6_enemy", "73_8_enemy", "73_9_enemy", "73_10_enemy"},
+    ["73_3"] = {"73_11_enemy", "73_12_enemy", "73_13_enemy"},
+    ["86_1"] = {"86_3_enemy", "86_5_enemy", "86_6_enemy"},
+    ["86_24"] = {"86_2_enemy", "86_10_enemy", "86_11_enemy", "86_4_enemy", "86_7_enemy", "86_8_enemy"},
+    ["86_3"] = {"86_1_enemy", "86_9_enemy"},
+    ["87_1"] = {"87_1_enemy", "87_2_enemy", "87_3_enemy", "87_4_enemy", "87_5_enemy", "87_6_enemy"},
+    ["87_2"] = nil,
+    ["87_3"] = {"87_8_enemy", "87_9_enemy", "87_10_enemy", "87_11_enemy", "87_12_enemy"},
+    ["87_4"] = {"87_13_enemy", "87_14_enemy", "87_15_enemy", "87_16_enemy"},
+    ["88_1"] = {"88_1_enemy", "88_2_enemy", "88_8_enemy"},--look at this again
+    ["88_24"] = {"88_3_enemy", "88_7_enemy", "88_4_enemy", "88_5_enemy", "88_6_enemy"},
+    ["88_3"] = {"88_1_enemy", "88_2_enemy", "88_8_enemy"},--look at this again
+    ["89_13"] = {"89_1_enemy", "89_2_enemy", "89_6_enemy", "89_8_enemy"},
+    ["89_24"] = {"89_3_enemy", "89_4_enemy", "89_5_enemy", "89_7_enemy", "89_9_enemy", "89_10_enemy", "89_11_enemy", "89_12_enemy"},
+    ["103_13"] = {"103_1_enemy", "103_2_enemy", "103_3_enemy", "103_4_enemy", "103_6_enemy", "103_7_enemy", "103_9_enemy"},
+    ["103_24"] = {"103_5_enemy", "103_8_enemy", "103_10_enemy"},
+    ["104_0"] = {"104_1_enemy", "104_2_enemy", "104_3_enemy", "104_4_enemy", "104_5_enemy", "104_7_enemy", "104_8_enemy"},
+}
+
 SW_bottom_left_drop_inside:connect_one_way(SW_bottom_left_room)
 
 SW_bottom_left_room:connect_one_way("SW - Left Drop Pot #1")
@@ -65,8 +90,14 @@ SW_bottom_left_room:connect_one_way("SW - Left Drop Enemy #6", function() return
 SW_bottom_left_room:connect_one_way("SW - Left Drop Enemy #7", function() return CanKill("103_7_enemy") end)
 SW_bottom_left_room:connect_one_way("SW - Left Drop Enemy #9", function() return CanKill("103_9_enemy") end)
 
-SW_bottom_left_room:connect_two_ways(SW_compass_room)
-SW_compass_room:connect_two_ways(SW_pot_prison)
+SW_bottom_left_room:connect_two_ways(SW_compass_room,
+    function (keys, Current_Dungeon) return CheckDoor("103_2E_doortype", "103_13", SW_Enemies["103_13"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("103_4W_doortype", "103_24", SW_Enemies["103_24"], false) end
+)
+-- SW_compass_room:connect_two_ways(SW_pot_prison,
+--     function (keys, Current_Dungeon) return CheckDoor("103_2N_doortype", "103_24", SW_Enemies["103_24"], false) end,
+--     function (keys, Current_Dungeon) return CheckDoor("87_4S_doortype", "87_4", SW_Enemies["87_4"], false) end
+-- )
 
 SW_compass_room:connect_one_way("SW - Compass Chest")
 SW_compass_room:connect_one_way("SW - Compass Room Pot #7")
@@ -79,7 +110,10 @@ SW_compass_room:connect_one_way("SW - Compass Room Enemy #8", function() return 
 SW_compass_room:connect_one_way("SW - Compass Room Enemy #10", function() return CanKill("103_10_enemy") end)
 
 SW_compass_room:connect_two_ways(SW_compass_room_2N_door)
-SW_compass_room_2N_door:connect_two_ways_entrance("", SW_pot_prison_4S_door)
+SW_compass_room_2N_door:connect_two_ways_entrance("", SW_pot_prison_4S_door,
+    function (keys, Current_Dungeon) return CheckDoor("103_2N_doortype", "103_24", SW_Enemies["103_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("87_4S_doortype", "87_4", SW_Enemies["87_4"], false) end
+)
 SW_pot_prison_4S_door:connect_two_ways(SW_pot_prison)
 
 SW_pot_prison:connect_one_way("SW - Pot Prison")
@@ -93,15 +127,23 @@ SW_pot_prison:connect_one_way("SW - Pot Prison Enemy #12", function() return Can
 SW_pot_prison:connect_one_way("SW - Pot Prison Enemy #13", function() return CanKill("87_16_enemy") end)
 
 SW_pot_prison:connect_one_way(SW_pot_prison_4E_door)
-SW_pot_prison_4E_door:connect_two_ways_entrance("", SW_big_chest_entrance_3W_door, function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end)
+SW_pot_prison_4E_door:connect_two_ways_entrance("", SW_big_chest_entrance_3W_door,
+    function (keys, Current_Dungeon) return CheckDoor("87_4E_doortype", "87_4", SW_Enemies["87_4"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("88_3W_doortype", "88_13", SW_Enemies["88_13"], false) end
+)
+-- , function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end)
 SW_big_chest_entrance_3W_door:connect_two_ways(SW_big_chest_entrance_lobby)
 
 
 
 SW_compass_room:connect_two_ways(SW_compass_room_4E_door)
-SW_compass_room_4E_door:connect_two_ways_entrance_door_stuck("", SW_pinball_room_3W_door, nil, function() return false end)
+SW_compass_room_4E_door:connect_two_ways_entrance_door_stuck("", SW_pinball_room_3W_door,
+    function (keys, Current_Dungeon) return CheckDoor("103_4E_doortype", "103_24", SW_Enemies["103_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("104_3W_doortype", "104_0", SW_Enemies["104_0"], false) end
+)
+-- , nil, function() return false end)
 SW_pinball_room_3W_door:connect_two_ways(SW_pinball_room)
-SW_compass_room:connect_one_way(SW_pinball_room)
+-- SW_compass_room:connect_one_way(SW_pinball_room)
 
 SW_pinball_room:connect_one_way("SW - Pinball Chest")
 SW_pinball_room:connect_one_way("SW - Pinball Pot #1")
@@ -126,14 +168,21 @@ SW_pinball_room:connect_one_way("SW - Pinball Enemy #7", function() return CanKi
 SW_pinball_room:connect_one_way("SW - Pinball Enemy #8", function() return CanKill("104_8_enemy") end)
 
 SW_pinball_room:connect_two_ways(SW_pinball_room_2N_door)
-SW_pinball_room_2N_door:connect_two_ways_entrance("", SW_map_room_4S_door, function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end)
+SW_pinball_room_2N_door:connect_two_ways_entrance("", SW_map_room_4S_door,
+    function (keys, Current_Dungeon) return CheckDoor("104_2N_doortype", "104_0", SW_Enemies["104_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("88_4S_doortype", "88_24", SW_Enemies["88_24"], false) end
+)
+-- , function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end)
 SW_map_room_4S_door:connect_two_ways(SW_map_room)
 
 SW_map_room:connect_one_way("SW - Map Chest")
 SW_map_room:connect_one_way("SW - Map Room Enemy #3", function() return CanKill("88_3_enemy") end)
 SW_map_room:connect_one_way("SW - Map Room Enemy #8", function() return CanKill("88_7_enemy") end)
 
-SW_map_room:connect_two_ways(SW_big_chest_entrance_lobby)
+SW_map_room:connect_two_ways(SW_big_chest_entrance_lobby,
+    function (keys, Current_Dungeon) return CheckDoor("88_4W_doortype", "88_24", SW_Enemies["88_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("88_3E_doortype", "88_13", SW_Enemies["88_13"], false) end
+)
 
 
 SW_pot_circle_drop_inside:connect_one_way(SW_pot_circle)
@@ -155,7 +204,11 @@ SW_pot_circle:connect_one_way("SW - Pot Circle Enemy #5", function() return CanK
 SW_pot_circle:connect_one_way("SW - Pot Circle Enemy #7", function() return CanKill("88_6_enemy") end)
 
 SW_pot_circle:connect_two_ways_stuck(SW_map_room, function() return CanInteract(SW_pot_circle) end, function() return Has("hookshot") end)
-SW_pot_circle:connect_two_ways(SW_big_chest_section, function() return Has("bombs") end)
+SW_pot_circle:connect_two_ways(SW_big_chest_section,
+    function (keys, Current_Dungeon) return CheckDoor("88_2W_doortype", "88_24", SW_Enemies["88_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("88_1E_doortype", "88_13", SW_Enemies["88_13"], false) end
+)
+-- , function() return Has("bombs") end)
 
 SW_big_chest_section:connect_one_way("SW - Pull Switch Pot #1")
 -- SW_big_chest_section:connect_one_way("SW - Pull Switch Pot #2")
@@ -185,7 +238,10 @@ SW_gibdo_entrance_lobby:connect_one_way("SW - 2 East Lobby Enemy #14", function(
 SW_gibdo_entrance_lobby:connect_one_way("SW - 2 East Lobby Enemy #15", function() return CanKill("87_11_enemy") end)
 SW_gibdo_entrance_lobby:connect_one_way("SW - 2 East Lobby Enemy #16", function() return CanKill("87_12_enemy") end)
 
-SW_gibdo_entrance_lobby:connect_two_ways(SW_big_key_room)
+SW_gibdo_entrance_lobby:connect_two_ways(SW_big_key_room,
+    function (keys, Current_Dungeon) return CheckDoor("87_3N_doortype", "87_3", SW_Enemies["87_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("87_1S_doortype", "87_1", SW_Enemies["87_1"], false) end
+)
 
 SW_big_key_room:connect_one_way("SW - Big Key Chest")
 SW_big_key_room:connect_one_way("SW - Big Key Pot #2")
@@ -196,18 +252,27 @@ SW_big_key_room:connect_one_way("SW - Big Key Enemy #4", function() return CanKi
 SW_big_key_room:connect_one_way("SW - Big Key Enemy #5", function() return CanKill("87_5_enemy") end)
 SW_big_key_room:connect_one_way("SW - Big Key Enemy #6", function() return CanKill("87_6_enemy") end)
 
-SW_big_key_room:connect_two_ways(SW_lonely_pot_room)
+SW_big_key_room:connect_two_ways(SW_lonely_pot_room,
+    function (keys, Current_Dungeon) return CheckDoor("87_1E_doortype", "87_1", SW_Enemies["87_1"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("87_2W_doortype", "87_2", SW_Enemies["87_2"], false) end
+)
 SW_lonely_pot_room:connect_one_way("SW - Lone Pot Pot #1")
 
 SW_gibdo_entrance_lobby:connect_two_ways(SW_gibdo_entrance_3W_door)
-SW_gibdo_entrance_3W_door:connect_two_ways_entrance("", SW_gibdo_west_lobby_connector_4E_door)
+SW_gibdo_entrance_3W_door:connect_two_ways_entrance("", SW_gibdo_west_lobby_connector_4E_door,
+    function (keys, Current_Dungeon) return CheckDoor("87_3W_doortype", "87_3", SW_Enemies["87_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("86_4E_doortype", "86_24", SW_Enemies["86_24"], false) end
+)
 SW_gibdo_west_lobby_connector_4E_door:connect_two_ways(SW_gibdo_west_lobby_connector)
 
 SW_gibdo_west_lobby_connector:connect_one_way("SW - Small Hall Enemy #3", function() return CanKill("86_2_enemy") end)
 SW_gibdo_west_lobby_connector:connect_one_way("SW - Small Hall Enemy #12", function() return CanKill("86_10_enemy") end)
 SW_gibdo_west_lobby_connector:connect_one_way("SW - Small Hall Enemy #13", function() return CanKill("86_11_enemy") end)
 
-SW_gibdo_west_lobby_connector:connect_two_ways(SW_west_lobby)
+SW_gibdo_west_lobby_connector:connect_two_ways(SW_west_lobby,
+    function (keys, Current_Dungeon) return CheckDoor("86_4W_doortype", "86_24", SW_Enemies["86_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("86_3E_doortype", "86_3", SW_Enemies["86_3"], false) end
+)
 
 SW_north_drop_inside:connect_one_way(SW_gibdo_west_lobby_connector_north)
 
@@ -225,7 +290,10 @@ SW_west_lobby:connect_one_way("SW - 2 West Lobby Pot #15")
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Enemy #2", function() return CanKill("86_1_enemy") end)
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Enemy #11", function() return CanKill("86_9_enemy") end)
 
-SW_west_lobby:connect_two_ways(SW_x_room)
+SW_west_lobby:connect_two_ways(SW_x_room,
+    function (keys, Current_Dungeon) return CheckDoor("86_2N_doortype", "86_2", SW_Enemies["86_2"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("86_1S_doortype", "86_1", SW_Enemies["86_1"], false) end
+)
 
 SW_x_room:connect_one_way("SW - X Room Pot #4")
 -- SW_x_room:connect_one_way("SW - X Room Pot #5")
@@ -245,6 +313,7 @@ SW_west_lobby_entrance_inside:connect_two_ways(SW_west_lobby)
 
 ---
 
+-- need to device the rooms here for door types
 SW_back_entrance_inside:connect_two_ways(SW_back_bottom_hallway)
 SW_back_bottom_hallway:connect_one_way("SW - Bridge Chest")
 SW_back_bottom_hallway:connect_one_way("SW - 3 Lobby Pot #1")
@@ -268,7 +337,10 @@ SW_back_bridge:connect_one_way("SW - 3 Lobby Enemy #6", function() return CanKil
 SW_back_bridge:connect_one_way("SW - 3 Lobby Enemy #8", function() return CanKill("89_8_enemy") end)
 
 SW_back_bridge:connect_two_ways(SW_back_bridge_1N_door)
-SW_back_bridge_1N_door:connect_two_ways_entrance("", SW_star_switch_holes_3S_door, function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 3, keys + 1, 3), keys + 1 end)
+SW_back_bridge_1N_door:connect_two_ways_entrance("", SW_star_switch_holes_3S_door,
+    function (keys, Current_Dungeon) return CheckDoor("89_1N_doortype", "89_12", SW_Enemies["89_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("73_3S_doortype", "73_3", SW_Enemies["73_3"], false) end
+)
 SW_star_switch_holes_3S_door:connect_two_ways(SW_star_switch_holes)
 
 SW_star_switch_holes:connect_one_way("SW - Star Pits Pot #3")
@@ -284,7 +356,10 @@ SW_star_switch_holes:connect_one_way("SW - Star Pits Enemy #11", function() retu
 SW_star_switch_holes:connect_one_way("SW - Star Pits Enemy #12", function() return CanKill("73_12_enemy") end)
 SW_star_switch_holes:connect_one_way("SW - Star Pits Enemy #13", function() return CanKill("73_13_enemy") end)
 
-SW_star_switch_holes:connect_two_ways(SW_back_troch_puzzle)
+SW_star_switch_holes:connect_two_ways(SW_back_troch_puzzle,
+    function (keys, Current_Dungeon) return CheckDoor("73_3E_doortype", "73_3", SW_Enemies["73_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("73_4W_doortype", "73_24", SW_Enemies["73_24"], false) end
+)
 
 SW_back_troch_puzzle:connect_one_way("SW - Torch Room Pot #1")
 -- SW_back_troch_puzzle:connect_one_way("SW - Torch Room Pot #2")
@@ -293,7 +368,10 @@ SW_back_troch_puzzle:connect_one_way("SW - Torch Room Enemy #8", function() retu
 SW_back_troch_puzzle:connect_one_way("SW - Torch Room Enemy #9", function() return CanKill("73_9_enemy") end)
 SW_back_troch_puzzle:connect_one_way("SW - Torch Room Enemy #10", function() return CanKill("73_10_enemy") end)
 
-SW_back_troch_puzzle:connect_one_way(SW_vines_room, function() return Has("firerod") end)
+SW_back_troch_puzzle:connect_one_way(SW_vines_room,
+    function (keys, Current_Dungeon) return CheckDoor("73_2W_doortype", "73_24", SW_Enemies["73_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("73_1E_doortype", "73_1", SW_Enemies["73_1"], false) end
+)
 
 SW_vines_room:connect_one_way("SW - Vines Enemy #1", function() return CanKill("73_1_enemy") end)
 SW_vines_room:connect_one_way("SW - Vines Enemy #2", function() return CanKill("73_2_enemy") end)
@@ -302,7 +380,11 @@ SW_vines_room:connect_one_way("SW - Vines Enemy #4", function() return CanKill("
 SW_vines_room:connect_one_way("SW - Vines Enemy #5", function() return CanKill("73_5_enemy") end)
 
 SW_vines_room:connect_two_ways(SW_vines_room_1N_door)
-SW_vines_room_1N_door:connect_two_ways_entrance_door_stuck("", SW_back_spike_corner_room_3S_door, function() return CanRemoveCurtains end, function() return false end)
+SW_vines_room_1N_door:connect_two_ways_entrance_door_stuck("", SW_back_spike_corner_room_3S_door,
+    function (keys, Current_Dungeon) return CheckDoor("73_1N_doortype", "73_1", SW_Enemies["73_1"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("57_3S_doortype", "57_3", SW_Enemies["57_3"], false) end
+)
+-- , function() return CanRemoveCurtains end, function() return false end)
 SW_back_spike_corner_room_3S_door:connect_one_way(SW_back_spike_corner_room)
 
 SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Key Drop")
@@ -314,7 +396,10 @@ SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Enemy #1", function
 SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Enemy #4", function() return CanKill("57_4_enemy") end)
 SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Enemy #6", function() return CanKill("57_6_enemy") end)
 
-SW_back_spike_corner_room:connect_two_ways(SW_back_pre_boss_drop, function(keys, Current_Dungeon) return Has("smallkey", keys, 3, keys + 1, 4), KDSreturn(keys, keys + 1) end)
+SW_back_spike_corner_room:connect_two_ways(SW_back_pre_boss_drop,
+    function (keys, Current_Dungeon) return CheckDoor("57_3E_doortype", "57_3", SW_Enemies["57_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("57_4W_doortype", "57_4", SW_Enemies["57_4"], false) end
+)
 
 SW_back_pre_boss_drop:connect_one_way("SW - Final Drop Pot #3")
 -- SW_back_pre_boss_drop:connect_one_way("SW - Final Drop Pot #4")
