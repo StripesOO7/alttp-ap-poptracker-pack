@@ -73,22 +73,53 @@ local CE_secret_room = alttp_location.new("CE_secret_room", "CE ", nil, "CE", tr
 local CE_dropdown_room = alttp_location.new("CE_dropdown_room", "CE ", nil, "CE", true, "open")
 
 CE_tapestry_S_door = alttp_location.new("CE_tapestry_S_door", "CE Tapestry S Door", nil, "", true, "open", 65, 760, 760, 2530, 2585, {"Castle Escape Doors", "CE Tapestry S Door", "CE Tapestry S Door"})
-CE_tapestry_N_door = alttp_location.new("CE_tapestry_N_door", "CE Tapestry N Door", nil, "", true, "open", 65, 936, 936, 2075, 2105, {"Castle Escape Doors", "CE Tapestry N Door", "CE Tapestry N Door"})
-CE_snake_hall_1N_door = alttp_location.new("CE_snake_hall_1N_door", "CE Snake Hall 1N Door", nil, "", true, "open", 66, 1448, 1449, 2080, 2115, {"Castle Escape Doors", "CE Snake Hall 1N Door", "CE Snake Hall 1N Door"})
+CE_tapestry_2N_door = alttp_location.new("CE_tapestry_2N_door", "CE Tapestry 2N Door", nil, "", true, "open", 65, 936, 936, 2075, 2105, {"Castle Escape Doors", "CE Tapestry 2N Door", "CE Tapestry 2N Door"})
+CE_snake_hall_N_door = alttp_location.new("CE_snake_hall_N_door", "CE Snake Hall N Door", nil, "", true, "open", 66, 1448, 1449, 2080, 2115, {"Castle Escape Doors", "CE Snake Hall N Door", "CE Snake Hall N Door"})
 CE_snake_hall_2N_door = alttp_location.new("CE_snake_hall_2N_door", "CE Snake Hall 2N Door", nil, "", true, "open", 66, 1272, 1272, 2080, 2110, {"Castle Escape Doors", "CE Snake Hall 2N Door", "CE Snake Hall 2N Door"})
 CE_dark_cross_N_door = alttp_location.new("CE_dark_cross_N_door", "CE Dark Cross N Door", nil, "", true, "open", 50, 1272, 1272, 1520, 1580, {"Castle Escape Doors", "CE Dark Cross N Door", "CE Dark Cross N Door"})
 CE_dark_cross_S_door = alttp_location.new("CE_dark_cross_S_door", "CE Dark Cross S Door", nil, "", true, "open", 50, 1272, 1272, 1975, 2000, {"Castle Escape Doors", "CE Dark Cross S Door", "CE Dark Cross S Door"})
 CE_small_sewers_S_door = alttp_location.new("CE_small_sewers_S_door", "CE Small Sewers S Door", nil, "", true, "open", 34, 1272, 1272, 1500, 1560, {"Castle Escape Doors", "CE Small Sewers S Door", "CE Small Sewers S Door"})
-CE_small_sewers_W_door = alttp_location.new("CE_small_sewers_W_door", "CE Small Sewers W Door", nil, "", true, "open", 34, 995, 1030, 1400, 1400, {"Castle Escape Doors", "CE Small Sewers W Door", "CE Small Sewers W Door"})
-CE_large_sewers_E_door = alttp_location.new("CE_large_sewers_E_door", "CE Large Sewers E Door", nil, "", true, "open", 33, 1005, 1050, 1400, 1400, {"Castle Escape Doors", "CE Large Sewers E Door", "CE Large Sewers E Door"})
+CE_small_sewers_3W_door = alttp_location.new("CE_small_sewers_3W_door", "CE Small Sewers 3W Door", nil, "", true, "open", 34, 995, 1030, 1400, 1400, {"Castle Escape Doors", "CE Small Sewers 3W Door", "CE Small Sewers 3W Door"})
+CE_large_sewers_4E_door = alttp_location.new("CE_large_sewers_4E_door", "CE Large Sewers E Door", nil, "", true, "open", 33, 1005, 1050, 1400, 1400, {"Castle Escape Doors", "CE Large Sewers 4E Door", "CE Large Sewers 4E Door"})
 -- CE_large_sewers_N_door = alttp_location.new("CE_large_sewers_N_door", "CE Large Sewers N Door", nil, "", true, "open", 1, 1, 1, 1, 1, {"Castle Escape Doors", "CE Large Sewers N Door", "CE Large Sewers N Door"})
-CE_rat_key_room_N_door = alttp_location.new("CE_rat_key_room_N_door", "CE Rat Key Room N Door", nil, "", true, "open", 33, 888, 888, 1010, 1065, {"Castle Escape Doors", "CE Rat Key Room N Door", "CE Rat Key Room N Door"})
-CE_dropdown_room_S_door = alttp_location.new("CE_dropdown_room_S_door", "CE Dropdown Room S Door", nil, "", true, "open", 17, 888, 888, 975, 1045, {"Castle Escape Doors", "CE Dropdown Room S Door", "CE Dropdown Room S Door"})
-CE_dropdown_room_N_door = alttp_location.new("CE_dropdown_room_N_door", "CE Dropdown Room N Door", nil, "", true, "open", 17, 888, 889, 540, 570, {"Castle Escape Doors", "CE Dropdown Room N Door", "CE Dropdown Room N Door"})
+CE_rat_key_room_2N_door = alttp_location.new("CE_rat_key_room_2N_door", "CE Rat Key Room 2N Door", nil, "", true, "open", 33, 888, 888, 1010, 1065, {"Castle Escape Doors", "CE Rat Key Room 2N Door", "CE Rat Key Room 2N Door"})
+CE_dropdown_room_4S_door = alttp_location.new("CE_dropdown_room_4S_door", "CE Dropdown Room 4S Door", nil, "", true, "open", 17, 888, 888, 975, 1045, {"Castle Escape Doors", "CE Dropdown Room 4S Door", "CE Dropdown Room 4S Door"})
+CE_dropdown_room_2N_door = alttp_location.new("CE_dropdown_room_2N_door", "CE Dropdown Room 2N Door", nil, "", true, "open", 17, 888, 889, 540, 570, {"Castle Escape Doors", "CE Dropdown Room 2N Door", "CE Dropdown Room 2N Door"})
 CE_pulley_S_door = alttp_location.new("CE_pulley_S_door", "CE Pulley S Door", nil, "", true, "open", 2, 1272, 1272, 460, 535, {"Castle Escape Doors", "CE Pulley S Door", "CE Pulley S Door"})
-CE_yet_more_rats_N_door = alttp_location.new("CE_yet_more_rats_N_door", "CE Yet More Rats N Door", nil, "", true, "open", 2, 1400, 1400, 65, 70, {"Castle Escape Doors", "CE Yet More Rats N Door", "CE Yet More Rats N Door"})
+CE_yet_more_rats_2N_door = alttp_location.new("CE_yet_more_rats_2N_door", "CE Yet More Rats 2N Door", nil, "", true, "open", 2, 1400, 1400, 65, 70, {"Castle Escape Doors", "CE Yet More Rats 2N Door", "CE Yet More Rats 2N Door"})
 
 -- local HC_
+local HC_Enemies = {
+    ["1_12"] = nil,
+    ["2_12"] = {"2_1_enemy", "2_2_enemy", "2_3_enemy", "2_4_enemy", "2_5_enemy"},
+    ["2_34"] = {"2_6_enemy", "2_7_enemy"},
+    ["17_13"] = nil,
+    ["17_24"] = {"17_1_enemy", "17_2_enemy", "17_3_enemy", "17_4_enemy", "17_5_enemy", "17_6_enemy", "17_7_enemy", "17_8_enemy"},
+    ["18_0"] = nil,
+    ["33_12"] = {"33_1_enemy", "33_2_enemy", "33_3_enemy", "33_4_enemy", "33_5_enemy"},
+    ["33_34"] = {"33_6_enemy", "33_7_enemy", "33_8_enemy", "33_9_enemy", "33_10_enemy", "33_11_enemy"},
+    ["34_34"] = {"34_1_enemy", "34_2_enemy", "34_3_enemy", "34_4_enemy", "34_5_enemy", "34_6_enemy", "34_7_enemy"},
+    ["50_0"] = {"50_1_enemy","50_2_enemy","50_3_enemy","50_4_enemy","50_5_enemy"},
+    ["65_0"] = {"65_1_enemy", "65_2_enemy", "65_3_enemy", "65_4_enemy"},
+    ["66_12"] = {"66_1_enemy", "66_2_enemy", "66_3_enemy", "66_4_enemy", "66_5_enemy", "66_6_enemy"},
+    ["80_24"] = {"80_1_enemy", "80_2_enemy", "80_3_enemy"},
+    ["81_0"] = {"81_1_enemy", "81_2_enemy", "81_3_enemy"},
+    ["82_13"] = {"82_1_enemy", "82_2_enemy", "82_3_enemy"},
+    ["96_24"] = {"96_1_enemy"},
+    ["97_0"] = {"97_1_enemy", "97_2_enemy", "97_3_enemy"},
+    ["98_13"] = {"98_1_enemy", "98_2_enemy", "98_3_enemy"},
+    ["112_1"] = nil,
+    ["113_1"] = nil,
+    ["113_3"] = {"113_1_enemy"},
+    ["113_4"] = {"113_2_enemy"},
+    ["114_12"] = {"114_1_enemy"},
+    ["114_34"] = {"114_2_enemy"},
+    ["128_12"] = {"128_1_enemy"},
+    ["129_0"] = {"129_1_enemy", "129_2_enemy"},
+    ["130_0"] = {"130_1_enemy", "130_2_enemy", "130_3_enemy"},
+}
+
+
 local Sanctuary_secret_door = alttp_location.new("Sanctuary_secret_door", "Sanctuary Secret Door", nil, "", true, "open", 18, 1272, 1272, 495, 545, {"Sanctuary Doors", "Sanctuary Secret Door", "Sanctuary Secret Door"})
 
 
@@ -104,9 +135,15 @@ HC_main_hall:connect_two_ways(HC_main_hall_W_door)
 HC_main_hall:connect_two_ways(HC_main_hall_E_door)
 HC_main_hall:connect_two_ways(HC_main_hall_1W_door)
 
-HC_main_hall_W_door:connect_two_ways_entrance("", HC_left_wing_lobby_E_door)
+HC_main_hall_W_door:connect_two_ways_entrance("", HC_left_wing_lobby_E_door,
+    function (keys, Current_Dungeon) return CheckDoor("97_W_doortype", "97_0", EP_Enemies["97_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("96_E_doortype", "96_24", EP_Enemies["96_24"], false) end
+)
 HC_left_wing_lobby_E_door:connect_two_ways(HC_left_wing_lobby)
-HC_main_hall_1W_door:connect_two_ways_entrance("", HC_left_wing_lobby_2E_door)
+HC_main_hall_1W_door:connect_two_ways_entrance("", HC_left_wing_lobby_2E_door,
+    function (keys, Current_Dungeon) return CheckDoor("97_1W_doortype", "97_0", EP_Enemies["97_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("96_1E_doortype", "96_24", EP_Enemies["96_24"], false) end
+)
 HC_left_wing_lobby_2E_door:connect_two_ways(HC_left_wing_lobby)
 
 HC_left_wing_lobby:connect_one_way("HC - West Hall Pot #1")
@@ -116,7 +153,10 @@ HC_left_wing_lobby:connect_one_way("HC - West Hall Enemy #2", function() return 
 HC_left_wing_lobby:connect_one_way("HC - West Hall Enemy #3", function() return CanKill("80_3_enemy") end)
 
 HC_left_wing_lobby:connect_two_ways(HC_left_wing_lobby_2N_door)
-HC_left_wing_lobby_2N_door:connect_two_ways_entrance("", HC_left_wing_4S_door)
+HC_left_wing_lobby_2N_door:connect_two_ways_entrance("", HC_left_wing_4S_door,
+    function (keys, Current_Dungeon) return CheckDoor("96_2N_doortype", "96_24", EP_Enemies["96_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("80_4S_doortype", "80_24", EP_Enemies["80_24"], false) end
+)
 HC_left_wing_4S_door:connect_two_ways(HC_left_wing)
 
 HC_left_wing:connect_one_way("HC - West Lobby Pot #1")
@@ -124,14 +164,23 @@ HC_left_wing:connect_one_way("HC - West Lobby Pot #1")
 HC_left_wing:connect_one_way("HC - West Lobby Enemy #1", function() return CanKill("96_1_enemy") end)
 
 HC_left_wing:connect_two_ways(HC_left_wing_2E_door)
-HC_left_wing_2E_door:connect_two_ways_entrance("", HC_back_wing_1W_door)
+HC_left_wing_2E_door:connect_two_ways_entrance("", HC_back_wing_1W_door,
+    function (keys, Current_Dungeon) return CheckDoor("80_2E_doortype", "80_24", EP_Enemies["80_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("1_1W_doortype", "1_12", EP_Enemies["1_12"], false) end
+)
 HC_back_wing_1W_door:connect_two_ways(HC_back_wing)
 
 HC_back_wing:connect_two_ways(HC_back_wing_N_door)
 HC_back_wing:connect_two_ways(HC_back_wing_2E_door)
-HC_back_wing_N_door:connect_two_ways_entrance("", HC_map_chest_room_N_door)
+HC_back_wing_N_door:connect_two_ways_entrance("", HC_map_chest_room_N_door,
+    function (keys, Current_Dungeon) return CheckDoor("1_N_doortype", "1_12", EP_Enemies["1_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("114_N_doortype", "114_12", EP_Enemies["114_12"], false) end
+)
 
-HC_back_wing_2E_door:connect_two_ways_entrance("", HC_right_wing_1W_door)
+HC_back_wing_2E_door:connect_two_ways_entrance("", HC_right_wing_1W_door,
+    function (keys, Current_Dungeon) return CheckDoor("1_2E_doortype", "1_12", EP_Enemies["1_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("82_1W_doortype", "82_13", EP_Enemies["82_13"], false) end
+)
 HC_right_wing_1W_door:connect_two_ways(HC_right_wing)
 
 HC_right_wing:connect_one_way("HC - East Hall Pot #1")
@@ -141,11 +190,17 @@ HC_right_wing:connect_one_way("HC - East Hall Enemy #2", function() return CanKi
 HC_right_wing:connect_one_way("HC - East Hall Enemy #3", function() return CanKill("82_3_enemy") end)
 
 HC_right_wing:connect_two_ways(HC_right_wing_3S_door)
-HC_right_wing_3S_door:connect_two_ways_entrance("", HC_right_wing_lobby_1N_door)
+HC_right_wing_3S_door:connect_two_ways_entrance("", HC_right_wing_lobby_1N_door,
+    function (keys, Current_Dungeon) return CheckDoor("82_3S_doortype", "82_13", EP_Enemies["82_13"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("98_1N_doortype", "98_13", EP_Enemies["98_13"], false) end
+)
 HC_right_wing_lobby_1N_door:connect_two_ways(HC_right_wing_lobby)
 
 HC_right_wing:connect_two_ways(HC_right_wing_S_door)
-HC_right_wing_S_door:connect_two_ways_entrance("", HC_right_wing_lobby_N_door)
+HC_right_wing_S_door:connect_two_ways_entrance("", HC_right_wing_lobby_N_door,
+    function (keys, Current_Dungeon) return CheckDoor("82_S_doortype", "82_13", EP_Enemies["82_13"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("98_N_doortype", "98_13", EP_Enemies["98_13"], false) end
+)
 HC_right_wing_lobby_N_door:connect_two_ways(HC_right_wing_lobby)
 
 HC_right_wing_lobby:connect_one_way("HC - East Lobby Pot #1")
@@ -161,9 +216,15 @@ HC_right_wing_lobby:connect_two_ways(HC_right_wing_lobby_3W_door)
 HC_right_wing_lobby:connect_two_ways(HC_right_entrance_inside)
 HC_left_wing_lobby:connect_two_ways(HC_left_entrance_inside)
 
-HC_main_hall_E_door:connect_two_ways_entrance("", HC_right_wing_lobby_3W_door)
+HC_main_hall_E_door:connect_two_ways_entrance("", HC_right_wing_lobby_3W_door,
+    function (keys, Current_Dungeon) return CheckDoor("97_E_doortype", "97_0", EP_Enemies["97_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("98_W_doortype", "98_13", EP_Enemies["98_13"], false) end
+)
 
-HC_main_hall_N_door:connect_two_ways_entrance("", HC_throne_room_S_door)
+HC_main_hall_N_door:connect_two_ways_entrance("", HC_throne_room_S_door,
+    function (keys, Current_Dungeon) return CheckDoor("97_N_doortype", "97_0", EP_Enemies["97_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("81_S_doortype", "81_0", EP_Enemies["81_0"], false) end
+)
 HC_throne_room_S_door:connect_two_ways(HC_throne_room)
 
 HC_throne_room:connect_one_way("HC - Throne Room Enemy #1", function() return CanKill("81_1_enemy") end)
@@ -171,7 +232,10 @@ HC_throne_room:connect_one_way("HC - Throne Room Enemy #2", function() return Ca
 HC_throne_room:connect_one_way("HC - Throne Room Enemy #3", function() return CanKill("81_3_enemy") end)
 
 HC_throne_room:connect_two_ways(HC_throne_room_N_door)
-HC_throne_room_N_door:connect_two_ways_entrance("", CE_tapestry_S_door)
+HC_throne_room_N_door:connect_two_ways_entrance("", CE_tapestry_S_door,
+    function (keys, Current_Dungeon) return CheckDoor("80_N_doortype", "80_0", EP_Enemies["80_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("65_S_doortype", "65_0", EP_Enemies["65_0"], false) end
+)
 
 ---
 
@@ -186,15 +250,19 @@ HC_map_chest_room:connect_one_way("HC - Map Guard Key Drop", function()
         CanInteract(HC_map_chest_room)
     )
 end)
-HC_map_chest_room:connect_two_ways(HC_north_abyss, function(keys, Current_Dungeon)
-    return ANY(
-        ALL(
-            "standard",
-            CanInteract(HC_map_chest_room)
-        ),
-        Has("smallkey", keys, 0, keys + 1, 3)
-    ), KDSreturn(keys, keys + 1)
-end)
+HC_map_chest_room:connect_two_ways(HC_north_abyss,
+    function (keys, Current_Dungeon) return CheckDoor("114_MS_doortype", "114_12", EP_Enemies["114_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("114_MN_doortype", "114_34", EP_Enemies["114_34"], false) end
+)
+--     function(keys, Current_Dungeon)
+--     return ANY(
+--         ALL(
+--             "standard",
+--             CanInteract(HC_map_chest_room)
+--         ),
+--         Has("smallkey", keys, 0, keys + 1, 3)
+--     ), KDSreturn(keys, keys + 1)
+-- end)
 
 HC_north_abyss:connect_one_way("HC - North Abyss Enemy #2", function() return CanKill("114_2_enemy") end)
 
@@ -226,16 +294,18 @@ HC_abyss_balcony_1N_door:connect_two_ways_entrance("", HC_north_abyss_balcony_3S
 HC_north_abyss_balcony_3S_door:connect_two_ways(HC_north_abyss_balcony)
 HC_north_abyss_balcony:connect_one_way(HC_north_abyss)
 
-HC_armory_1N_door:connect_two_ways_entrance_door_stuck("", HC_before_boomerang_chest_room_3S_door, nil, function() return ALL(CanInteract(HC_before_boomerang_chest_room), CanKill("113_1_enemy")) end)
+HC_armory_1N_door:connect_two_ways_entrance_door_stuck("", HC_before_boomerang_chest_room_3S_door,
+    function (keys, Current_Dungeon) return CheckDoor("129_1N_doortype", "129_0", EP_Enemies["129_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("113_3S_doortype", "113_3", EP_Enemies["113_3"], false) end
+)
 HC_before_boomerang_chest_room_3S_door:connect_two_ways(HC_before_boomerang_chest_room)
 
 HC_before_boomerang_chest_room:connect_one_way("HC - Armory Main Enemy #1", function() return CanKill("113_1_enemy") end)
-HC_before_boomerang_chest_room:connect_two_ways(HC_boomerang_chest_room, function()
-    return ANY(
-        CanKill("113_1_enemy"),
-        "standard"
-    )
-end)
+HC_before_boomerang_chest_room:connect_two_ways(HC_boomerang_chest_room,
+    function (keys, Current_Dungeon) return CheckDoor("113_3E_doortype", "113_3", EP_Enemies["113_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("113_4W_doortype", "113_4", EP_Enemies["113_4"], false) end
+)
+
 HC_boomerang_chest_room:connect_one_way("HC - Boomerang Chest")
 HC_boomerang_chest_room:connect_one_way("HC - Booomerang Guard Key Drop", function()
     return ANY(
@@ -243,14 +313,15 @@ HC_boomerang_chest_room:connect_one_way("HC - Booomerang Guard Key Drop", functi
         "standard"
     )
 end)
-HC_before_boomerang_chest_room:connect_two_ways(HC_cell_hallway, function(keys, Current_Dungeon)
-    return ANY(
-        "standard",
-        Has("smallkey", keys, 0, keys + 1, 4)
-    ), KDSreturn(keys, keys + 1)
-end)
+HC_before_boomerang_chest_room:connect_two_ways(HC_cell_hallway,
+    function (keys, Current_Dungeon) return CheckDoor("113_3N_doortype", "113_3", EP_Enemies["113_3"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("113_1S_doortype", "113_1", EP_Enemies["113_1"], false) end
+)
 HC_cell_hallway:connect_two_ways(HC_cell_hallway_1N_door)
-HC_cell_hallway_1N_door:connect_two_ways_entrance("", HC_stairs_1N_door)
+HC_cell_hallway_1N_door:connect_two_ways_entrance("", HC_stairs_1N_door,
+    function (keys, Current_Dungeon) return CheckDoor("113_1N_doortype", "113_1", EP_Enemies["113_1"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("112_N_doortype", "112_1", EP_Enemies["112_1"], false) end
+)
 
 HC_stairs_1N_door:connect_two_ways(HC_stairs)
 HC_stairs:connect_two_ways(HC_stairs_N_door)
@@ -259,7 +330,10 @@ HC_stairs:connect_two_ways(HC_stairs_N_door)
 
 
 
-HC_stairs_N_door:connect_two_ways_entrance("", HC_ball_guard_room_1N_door)
+HC_stairs_N_door:connect_two_ways_entrance("", HC_ball_guard_room_1N_door,
+    function (keys, Current_Dungeon) return CheckDoor("112_1N_doortype", "112_1", EP_Enemies["112_1"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("128_1N_doortype", "128_12", EP_Enemies["128_12"], false) end
+)
 HC_ball_guard_room_1N_door:connect_two_ways(HC_ball_guard_room)
 HC_ball_guard_room:connect_one_way("HC - Cellblock Pot #1")
 -- HC_ball_guard_room:connect_one_way("HC - Cellblock Pot #2")
@@ -294,13 +368,16 @@ CE_tapestry:connect_one_way("CE - Behind Tapestry Enemy #2", function() return C
 CE_tapestry:connect_one_way("CE - Behind Tapestry Enemy #3", function() return CanKill("65_3_enemy") end)
 CE_tapestry:connect_one_way("CE - Behind Tapestry Enemy #4", function() return CanKill("65_4_enemy") end)
 
-CE_tapestry:connect_two_ways(CE_tapestry_N_door, function(keys, Current_Dungeon)
+CE_tapestry:connect_two_ways(CE_tapestry_2N_door, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
     )
 end)
-CE_tapestry_N_door:connect_one_way_entrance("", CE_snake_hall_2N_door)
+CE_tapestry_2N_door:connect_one_way_entrance("", CE_snake_hall_2N_door,
+    function (keys, Current_Dungeon) return CheckDoor("65_2N_doortype", "65_0", EP_Enemies["65_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("66_2N_doortype", "66_12", EP_Enemies["66_12"], false) end
+)
 
 CE_snake_hall_2N_door:connect_two_ways(CE_snake_hall, function(keys, Current_Dungeon)
     return ANY(
@@ -316,13 +393,16 @@ CE_snake_hall:connect_one_way("CE - Rope Room Enemy #4", function() return CanKi
 CE_snake_hall:connect_one_way("CE - Rope Room Enemy #5", function() return CanKill("66_5_enemy") end)
 CE_snake_hall:connect_one_way("CE - Rope Room Enemy #6", function() return CanKill("66_6_enemy") end)
 
-CE_snake_hall:connect_two_ways(CE_snake_hall_1N_door, function(keys, Current_Dungeon)
+CE_snake_hall:connect_two_ways(CE_snake_hall_N_door, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
     )
 end)
-CE_snake_hall_1N_door:connect_two_ways_entrance("", CE_dark_cross_S_door)
+CE_snake_hall_N_door:connect_two_ways_entrance("", CE_dark_cross_S_door,
+    function (keys, Current_Dungeon) return CheckDoor("66_N_doortype", "66_12", EP_Enemies["66_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("50_S_doortype", "50_0", EP_Enemies["50_0"], false) end
+)
 
 CE_dark_cross_S_door:connect_two_ways(CE_dark_cross, function(keys, Current_Dungeon)
     return ANY(
@@ -353,20 +433,24 @@ CE_dark_cross:connect_two_ways(CE_dark_cross_N_door, function(keys, Current_Dung
         "standard"
     )
 end)
-CE_dark_cross_N_door:connect_two_ways_entrance("", CE_small_sewers_S_door, function(keys, Current_Dungeon)
-    return ANY(
-        ALL(
-            DarkRooms(true),
-            Has("smallkey", keys + 1, 1, keys + 1, 3)
-        ),
-        ALL(
-            DarkRooms(true),
-            Has("smallkey", keys + 1, 1, keys + 1, 3),
-            "glove"
-        ),
-        "standard"
-    ), keys + 1
-end)
+CE_dark_cross_N_door:connect_two_ways_entrance("", CE_small_sewers_S_door,
+    function (keys, Current_Dungeon) return CheckDoor("50_N_doortype", "50_0", EP_Enemies["50_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("34_S_doortype", "34_34", EP_Enemies["34_34"], false) end
+)
+-- , function(keys, Current_Dungeon)
+--     return ANY(
+--         ALL(
+--             DarkRooms(true),
+--             Has("smallkey", keys + 1, 1, keys + 1, 3)
+--         ),
+--         ALL(
+--             DarkRooms(true),
+--             Has("smallkey", keys + 1, 1, keys + 1, 3),
+--             "glove"
+--         ),
+--         "standard"
+--     ), keys + 1
+-- end)
 
 CE_small_sewers_S_door:connect_two_ways(CE_small_sewers, function(keys, Current_Dungeon)
     return ANY(
@@ -383,15 +467,18 @@ CE_small_sewers:connect_one_way("CE - Water Enemy #5", function() return CanKill
 CE_small_sewers:connect_one_way("CE - Water Enemy #6", function() return CanKill("34_6_enemy") end)
 CE_small_sewers:connect_one_way("CE - Water Enemy #7", function() return CanKill("34_7_enemy") end)
 
-CE_small_sewers:connect_one_way(CE_small_sewers_W_door, function(keys, Current_Dungeon)
+CE_small_sewers:connect_one_way(CE_small_sewers_3W_door, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
     )
 end)
-CE_small_sewers_W_door:connect_two_ways_entrance("", CE_large_sewers_E_door)
+CE_small_sewers_3W_door:connect_two_ways_entrance("", CE_large_sewers_4E_door,
+    function (keys, Current_Dungeon) return CheckDoor("34_3W_doortype", "34_34", EP_Enemies["34_34"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("33_4E_doortype", "33_34", EP_Enemies["33_34"], false) end
+)
 
-CE_large_sewers_E_door:connect_two_ways(CE_large_sewers, function(keys, Current_Dungeon)
+CE_large_sewers_4E_door:connect_two_ways(CE_large_sewers, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
@@ -411,7 +498,10 @@ CE_large_sewers:connect_one_way("CE - Dark Aquabats Enemy #9", function() return
 CE_large_sewers:connect_one_way("CE - Dark Aquabats Enemy #10", function() return CanKill("33_10_enemy") end)
 CE_large_sewers:connect_one_way("CE - Dark Aquabats Enemy #11", function() return CanKill("33_11_enemy") end)
 
-CE_large_sewers:connect_two_ways(CE_rat_key_room)
+CE_large_sewers:connect_two_ways(CE_rat_key_room,
+    function (keys, Current_Dungeon) return CheckDoor("33_MN_doortype", "33_34", EP_Enemies["33_34"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("33_MS_doortype", "33_12", EP_Enemies["33_12"], false) end
+)
 
 CE_rat_key_room:connect_one_way("CE - Key Rat Enemy #2", function() return CanKill("33_2_enemy") end)
 CE_rat_key_room:connect_one_way("CE - Key Rat Enemy #3", function() return CanKill("33_3_enemy") end)
@@ -428,28 +518,32 @@ CE_rat_key_room:connect_one_way("CE - Rat Key Drop", function(keys, Current_Dung
     ), keys
 end)
 
-CE_rat_key_room:connect_two_ways(CE_rat_key_room_N_door, function(keys, Current_Dungeon)
+CE_rat_key_room:connect_two_ways(CE_rat_key_room_2N_door, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
     )
 end)
-CE_rat_key_room_N_door:connect_two_ways_entrance("", CE_dropdown_room_S_door, function(keys, Current_Dungeon)
-    return ANY(
-        ALL(
-            DarkRooms(true),
-            Has("smallkey", keys, 1, keys + 1, 4)
-        ),
-        ALL(
-            OpenOrStandard,
-            DarkRooms(true),
-            Has("smallkey", keys, 1, keys + 1, 4)
-        ),
-        "standard"
-    ), KDSreturn(keys, keys + 1)
-end)
+CE_rat_key_room_2N_door:connect_two_ways_entrance("", CE_dropdown_room_4S_door,
+    function (keys, Current_Dungeon) return CheckDoor("33_2N_doortype", "33_0", EP_Enemies["33_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("17_4S_doortype", "17_24", EP_Enemies["17_24"], false) end
+)
+-- , function(keys, Current_Dungeon)
+--     return ANY(
+--         ALL(
+--             DarkRooms(true),
+--             Has("smallkey", keys, 1, keys + 1, 4)
+--         ),
+--         ALL(
+--             OpenOrStandard,
+--             DarkRooms(true),
+--             Has("smallkey", keys, 1, keys + 1, 4)
+--         ),
+--         "standard"
+--     ), KDSreturn(keys, keys + 1)
+-- end)
 
-CE_dropdown_room_S_door:connect_two_ways(CE_dropdown_room)
+CE_dropdown_room_4S_door:connect_two_ways(CE_dropdown_room)
 
 CE_dropdown_entrance_inside:connect_one_way(CE_dropdown_room)
 
@@ -462,15 +556,23 @@ CE_dropdown_room:connect_one_way("CE - Rat Path Enemy #6", function() return Can
 CE_dropdown_room:connect_one_way("CE - Rat Path Enemy #7", function() return CanKill("17_7_enemy") end)
 CE_dropdown_room:connect_one_way("CE - Rat Path Enemy #8", function() return CanKill("17_8_enemy") end)
 
-CE_dropdown_room:connect_two_ways(CE_secret_room, function()
-    return ALL(
-        ANY(
-            "boots",
-            "bombs"
-        ),
-        CanInteract(CE_dropdown_room)
-    )
-end)
+CE_dropdown_room:connect_two_ways(CE_secret_room,
+    function (keys, Current_Dungeon) return CheckDoor("17_3W_doortype", "17_24", EP_Enemies["17_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("17_4E_doortype", "17_13", EP_Enemies["17_13"], false) end
+)
+-- CE_dropdown_room:connect_two_ways(CE_secret_room,
+--     function (keys, Current_Dungeon) return CheckDoor("17_2W_doortype", "17_24", EP_Enemies["17_24"], false) end,
+--     function (keys, Current_Dungeon) return CheckDoor("17_1E_doortype", "17_13", EP_Enemies["17_13"], false) end
+-- )
+-- , function()
+--     return ALL(
+--         ANY(
+--             "boots",
+--             "bombs"
+--         ),
+--         CanInteract(CE_dropdown_room)
+--     )
+-- end)
 
 CE_secret_room:connect_one_way("CE - Secret Room Left")
 CE_secret_room:connect_one_way("CE - Secret Room Center")
@@ -482,8 +584,12 @@ CE_secret_room:connect_one_way("CE - Secret Room Pot #1")
 -- CE_secret_room:connect_one_way("CE - Secret Room Pot #5")
 -- CE_secret_room:connect_one_way("CE - Secret Room Pot #6")
 
-CE_secret_room:connect_one_way(CE_dropdown_room_N_door)
-CE_dropdown_room_N_door:connect_two_ways_entrance("", CE_yet_more_rats)
+CE_secret_room:connect_one_way(CE_dropdown_room_2N_door)
+CE_dropdown_room_2N_door:connect_two_ways_entrance("", CE_yet_more_rats_2N_door,
+    function (keys, Current_Dungeon) return CheckDoor("17_2N_doortype", "17_24", EP_Enemies["17_24"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("2_2NS_doortype", "2_12", EP_Enemies["2_12"], false) end
+)
+CE_yet_more_rats_2N_door:connect_two_ways_entrance("", CE_yet_more_rats)
 
 CE_yet_more_rats:connect_one_way("CE - Yet More Rats Pot #1")
 -- CE_yet_more_rats:connect_one_way("CE - Yet More Rats Pot #2")
@@ -495,14 +601,20 @@ CE_yet_more_rats:connect_one_way("CE - Yet More Rats Enemy #3", function() retur
 CE_yet_more_rats:connect_one_way("CE - Yet More Rats Enemy #4", function() return CanKill("2_4_enemy") end)
 CE_yet_more_rats:connect_one_way("CE - Yet More Rats Enemy #5", function() return CanKill("2_5_enemy") end)
 
-CE_yet_more_rats:connect_two_ways(CE_pulley)
+CE_yet_more_rats:connect_two_ways(CE_pulley,
+    function (keys, Current_Dungeon) return CheckDoor("2_MS_doortype", "2_12", EP_Enemies["2_12"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("2_MN_doortype", "2_34", EP_Enemies["2_34"], false) end
+)
 
 CE_pulley:connect_one_way("CE - Pull Switch Enemy #15", function() return CanKill("2_6_enemy") end)
 CE_pulley:connect_one_way("CE - Pull Switch Enemy #16", function() return CanKill("2_7_enemy") end)
 
 CE_pulley:connect_two_ways(CE_pulley_S_door, function() return CanInteract(CE_pulley) end)
 
-CE_pulley_S_door:connect_one_way_entrance("", Sanctuary_secret_door)
+CE_pulley_S_door:connect_one_way_entrance("", Sanctuary_secret_door,
+    function (keys, Current_Dungeon) return CheckDoor("2_S_doortype", "2_34", EP_Enemies["2_34"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("18_N_doortype", "18_0", EP_Enemies["18_0"], false) end
+)
 
 Sanctuary_secret_door:connect_two_ways(Sanctuary_entrance_inside)
 
