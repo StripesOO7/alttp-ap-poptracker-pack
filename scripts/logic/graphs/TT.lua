@@ -118,7 +118,7 @@ TT_front_bottom_left:connect_two_ways(TT_front_bottom_left_2N_door)
 TT_front_bottom_left_2N_door:connect_two_ways_entrance("", TT_front_top_left_4S_door)
 
 TT_front_bottom_left:connect_two_ways(TT_front_bottom_left_E_door)
-TT_front_bottom_left_E_door:connect_two_ways_entrance_door_stuck("", TT_front_bottom_right_W_door,
+TT_front_bottom_left_E_door:connect_two_ways_entrance("", TT_front_bottom_right_W_door,
     function (keys, Current_Dungeon) return CheckDoor("219_E_doortype", "219_0", TT_Enemies["219_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("220_W_doortype", "220_0", TT_Enemies["220_0"], false) end
 )
@@ -312,7 +312,7 @@ TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #7", function() 
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #8", function() return CanKill("171_8_enemy") end)
 
 TT_crystal_switch_room:connect_two_ways(TT_crystal_switch_room_3N_door)
-TT_crystal_switch_room_3N_door:connect_two_ways_entrance_door_stuck("", TT_attic_3N_door,
+TT_crystal_switch_room_3N_door:connect_two_ways_entrance("", TT_attic_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("171_2N_doortype", "171_24", TT_Enemies["171_24"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("198_4N_doortype", "198_0", TT_Enemies["198_0"], false) end
 )
@@ -417,7 +417,7 @@ TT_big_block_basement:connect_two_ways(TT_big_pot_hall,
     function (keys, Current_Dungeon) return CheckDoor("69_3N_doortype", "69_3", TT_Enemies["69_3"], false) end
 )
 -- , function() return Has("glove") end)
-TT_big_block_basement_1W_door:connect_two_ways_entrance_door_stuck("", TT_conveyor_catwalk_2E_door,
+TT_big_block_basement_1W_door:connect_two_ways_entrance("", TT_conveyor_catwalk_2E_door,
     function (keys, Current_Dungeon) return CheckDoor("69_1W_doortype", "69_1", TT_Enemies["69_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("68_2E_doortype", "68_24", TT_Enemies["68_24"], false) end
 )

@@ -233,7 +233,7 @@ HC_throne_room:connect_one_way("HC - Throne Room Enemy #3", function() return Ca
 
 HC_throne_room:connect_two_ways(HC_throne_room_N_door)
 HC_throne_room_N_door:connect_two_ways_entrance("", CE_tapestry_S_door,
-    function (keys, Current_Dungeon) return CheckDoor("80_N_doortype", "80_0", EP_Enemies["80_0"], false) end,
+    function (keys, Current_Dungeon) return CheckDoor("81_N_doortype", "81_0", EP_Enemies["81_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("65_S_doortype", "65_0", EP_Enemies["65_0"], false) end
 )
 
@@ -294,7 +294,7 @@ HC_abyss_balcony_1N_door:connect_two_ways_entrance("", HC_north_abyss_balcony_3S
 HC_north_abyss_balcony_3S_door:connect_two_ways(HC_north_abyss_balcony)
 HC_north_abyss_balcony:connect_one_way(HC_north_abyss)
 
-HC_armory_1N_door:connect_two_ways_entrance_door_stuck("", HC_before_boomerang_chest_room_3S_door,
+HC_armory_1N_door:connect_two_ways_entrance("", HC_before_boomerang_chest_room_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("129_1N_doortype", "129_0", EP_Enemies["129_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("113_3S_doortype", "113_3", EP_Enemies["113_3"], false) end
 )

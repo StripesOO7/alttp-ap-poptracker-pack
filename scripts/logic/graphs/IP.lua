@@ -276,7 +276,7 @@ IP_sliding_penguins:connect_one_way("IP - Pengator Trap Enemy #5", function() re
 
 IP_sliding_penguins:connect_two_ways(IP_sliding_penguins_N_door)
 
-IP_sliding_penguins_N_door:connect_two_ways_entrance_door_stuck("", IP_spike_cross_4S_door,
+IP_sliding_penguins_N_door:connect_two_ways_entrance("", IP_spike_cross_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("94_4S_doortype", "94_4", IP_Enemies["94_4"], false) end
 )
@@ -575,7 +575,7 @@ IP_spike_room_left_3W_door:connect_two_ways(IP_spike_room_left)
 
 IP_spike_room_left:connect_two_ways(IP_spike_room_right)
 
-IP_spike_room_right:connect_one_way("IP - Spike Chest", CheckPuzzle())
+IP_spike_room_right:connect_one_way("IP - Spike Chest", CheckPuzzle("95_3", IP_Enemies["95_3"], false))
 IP_spike_room_right:connect_one_way("IP - Spike Room Pot #1")
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #1", function() return CanKill("95_1_enemy") end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #2", function() return CanKill("95_2_enemy") end)

@@ -318,7 +318,7 @@ MM_big_keydoor_room_bridge_NS_2N_door:connect_two_ways_entrance("", MM_bridge_ri
 MM_bridge_right_4S_door:connect_two_ways(MM_bridge_right)
 
 MM_spike_room:connect_two_ways(MM_spike_room_3S_door)
-MM_spike_room_3S_door:connect_two_ways_entrance(MM_map_room_top_middle_1N_door,
+MM_spike_room_3S_door:connect_two_ways_entrance("", MM_map_room_top_middle_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("179_3S_doortype", "179_3", IP_Enemies["179_3"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("195_1N_doortype", "195_13", IP_Enemies["195_13"], false) end
 )

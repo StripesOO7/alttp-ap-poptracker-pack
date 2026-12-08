@@ -193,7 +193,7 @@ PoD_basement_ledge:connect_one_way("PoD - Basement Ledge Pot #6")
 
 PoD_basement_ledge:connect_two_ways(PoD_basement_ledge_N_door)
 
-PoD_basement_ledge_N_door:connect_two_ways_entrance_door_stuck("", PoD_big_key_chest_room_N_door,
+PoD_basement_ledge_N_door:connect_two_ways_entrance("", PoD_big_key_chest_room_N_door,
     function (keys, Current_Dungeon) return CheckDoor("10_N_doortype", "10_12", PoD_Enemies["10_12"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("58_S_doortype", "58_0", PoD_Enemies["58_0"], false) end
 )
@@ -294,7 +294,7 @@ PoD_mimic_room:connect_one_way("PoD - Mimics 1 Enemy #5", function() return CanK
 
 PoD_mimic_room:connect_two_ways(PoD_mimic_room_1N_door)
 
-PoD_mimic_room_1N_door:connect_two_ways_entrance_door_stuck("", PoD_conveyor_hallway_3S_door,
+PoD_mimic_room_1N_door:connect_two_ways_entrance("", PoD_conveyor_hallway_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("75_1N_doortype", "75_1", PoD_Enemies["75_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("59_3S_doortype", "59_13", PoD_Enemies["59_13"], false) end
 )
@@ -448,7 +448,7 @@ PoD_harmless_hellway:connect_one_way("PoD - Harmless Hellway Enemy #9", function
 PoD_harmless_hellway:connect_one_way("PoD - Harmless Hellway Enemy #10", function() return CanKill("26_10_enemy") end)
 
 PoD_harmless_hellway:connect_two_ways(PoD_harmless_hellway_4S_door)
-PoD_harmless_hellway_4S_door:connect_two_ways_entrance_door_stuck("", PoD_arena_back_bridge_2N_door,
+PoD_harmless_hellway_4S_door:connect_two_ways_entrance("", PoD_arena_back_bridge_2N_door,
     function (keys, Current_Dungeon) return CheckDoor("26_4S_doortype", "26_4", PoD_Enemies["26_4"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("42_2N_doortype", "42_0", PoD_Enemies["42_0"], false) end
 )

@@ -495,7 +495,7 @@ GT_bottom_hope_room:connect_one_way("GT - Hope Room Right", function() return Ca
 
 GT_bottom_hope_room:connect_two_ways(GT_bottom_hope_room_2E_door)
 
-GT_bottom_hope_room_2E_door:connect_two_ways_entrance_door_stuck("", GT_bottom_tile_room_1W_door,
+GT_bottom_hope_room_2E_door:connect_two_ways_entrance("", GT_bottom_tile_room_1W_door,
     function (keys, Current_Dungeon) return CheckDoor("140_2E_doortype", "140_2", GT_Enemies["140_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("141_1W_doortype", "141_1", GT_Enemies["141_1"], false) end
 )
@@ -691,7 +691,7 @@ GT_top_mimics2:connect_two_ways_stuck(GT_top_big_key_door,
 -- , function() return CanKill("107_8_enemy","107_9_enemy","107_10_enemy","107_11_enemy") end)
 
 GT_top_big_key_door:connect_two_ways(GT_top_big_keydoor_2N_door)
-GT_top_big_keydoor_2N_door:connect_two_ways_entrance_door_stuck("", GT_top_pinball_crystal_switch_4S_door,
+GT_top_big_keydoor_2N_door:connect_two_ways_entrance("", GT_top_pinball_crystal_switch_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("107_2N_doortype", "107_2", GT_Enemies["107_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("91_4N_doortype", "91_24", GT_Enemies["91_24"], false) end
 )
@@ -710,7 +710,7 @@ GT_top_pinball_crystal_switch:connect_one_way("GT - Hidden Spikes Enemy #8", fun
 GT_top_pinball_crystal_switch:connect_one_way("GT - Hidden Spikes Enemy #9", function() return CanKill("91_7_enemy") end)
 
 GT_top_pinball_crystal_switch:connect_two_ways(GT_top_pinball_crystal_switch_2E_door)
-GT_top_pinball_crystal_switch_2E_door:connect_two_ways_entrance_door_stuck("", GT_top_cannonball_bridge_1W_door,
+GT_top_pinball_crystal_switch_2E_door:connect_two_ways_entrance("", GT_top_cannonball_bridge_1W_door,
     function (keys, Current_Dungeon) return CheckDoor("91_2E_doortype", "91_24", GT_Enemies["91_24"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("92_1W_doortype", "92_13", GT_Enemies["92_13"], false) end
 )
@@ -785,7 +785,7 @@ GT_top_big_circle_conveyor:connect_one_way("GT - Gauntlet 3 Enemy #13", function
 
 GT_top_big_circle_conveyor:connect_two_ways(GT_top_big_circle_conveyor_3S_door)
 
-GT_top_big_circle_conveyor_3S_door:connect_two_ways_entrance_door_stuck("", GT_top_ice_conveyor_1N_door,
+GT_top_big_circle_conveyor_3S_door:connect_two_ways_entrance("", GT_top_ice_conveyor_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("93_3S_doortype", "93_3", GT_Enemies["93_3"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("109_1N_doortype", "109_1", GT_Enemies["109_1"], false) end
 )
@@ -885,7 +885,7 @@ GT_top_center_conveyor_wizzrobes:connect_one_way("GT - Wizzrobes 2 Enemy #6", fu
 GT_top_center_conveyor_wizzrobes:connect_one_way("GT - Wizzrobes 2 Enemy #7", function() return CanKill("165_7_enemy") end)
 
 GT_top_center_conveyor_wizzrobes:connect_two_ways(GT_top_center_conveyor_wizzrobes_2N_door)
-GT_top_center_conveyor_wizzrobes_2N_door:connect_two_ways_entrance_door_stuck("", GT_top_dashing_bridge_NS_4S_door,
+GT_top_center_conveyor_wizzrobes_2N_door:connect_two_ways_entrance("", GT_top_dashing_bridge_NS_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("165_2N_doortype", "165_2", GT_Enemies["165_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("149_4S_doortype", "149_24", GT_Enemies["149_24"], false) end
 )

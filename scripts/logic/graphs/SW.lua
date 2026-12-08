@@ -137,7 +137,7 @@ SW_big_chest_entrance_3W_door:connect_two_ways(SW_big_chest_entrance_lobby)
 
 
 SW_compass_room:connect_two_ways(SW_compass_room_4E_door)
-SW_compass_room_4E_door:connect_two_ways_entrance_door_stuck("", SW_pinball_room_3W_door,
+SW_compass_room_4E_door:connect_two_ways_entrance("", SW_pinball_room_3W_door,
     function (keys, Current_Dungeon) return CheckDoor("103_4E_doortype", "103_24", SW_Enemies["103_24"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("104_3W_doortype", "104_0", SW_Enemies["104_0"], false) end
 )
@@ -380,7 +380,7 @@ SW_vines_room:connect_one_way("SW - Vines Enemy #4", function() return CanKill("
 SW_vines_room:connect_one_way("SW - Vines Enemy #5", function() return CanKill("73_5_enemy") end)
 
 SW_vines_room:connect_two_ways(SW_vines_room_1N_door)
-SW_vines_room_1N_door:connect_two_ways_entrance_door_stuck("", SW_back_spike_corner_room_3S_door,
+SW_vines_room_1N_door:connect_two_ways_entrance("", SW_back_spike_corner_room_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("73_1N_doortype", "73_1", SW_Enemies["73_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("57_3S_doortype", "57_3", SW_Enemies["57_3"], false) end
 )

@@ -300,7 +300,7 @@ SP_shallow_trench:connect_one_way("SP - West Block Path Enemy #5", function() re
 
 SP_shallow_trench:connect_two_ways(SP_shallow_trench_3N_door)
 
-SP_shallow_trench_3N_door:connect_two_ways_entrance(SP_shallow_water_attic_3N_door,
+SP_shallow_trench_3N_door:connect_two_ways_entrance("", SP_shallow_water_attic_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("52_3W_doortype", "52_34", SP_Enemies["52_34"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("84_3N_doortype", "84_0", SP_Enemies["84_0"], false) end
 )

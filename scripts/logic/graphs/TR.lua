@@ -182,7 +182,7 @@ TR_torch_puzzle:connect_one_way("TR - Torches Pot #1")
 -- TR_torch_puzzle:connect_one_way("TR - ", function() return CanKill("") end)
 
 TR_torch_puzzle:connect_two_ways(TR_torch_puzzle_1N_door)
-TR_torch_puzzle_1N_door:connect_two_ways_entrance_door_stuck("", TR_map_room_3S_door,
+TR_torch_puzzle_1N_door:connect_two_ways_entrance("", TR_map_room_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("199_1N_doortype", "199_0", TR_Enemies["199_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("183_3S_doortype", "183_13", TR_Enemies["183_13"], false) end
 )
@@ -227,7 +227,7 @@ TR_chain_chomps_room:connect_one_way("TR - Chain Chomps Top Enemy #2", function(
 
 TR_chain_chomps_room:connect_two_ways(TR_chain_chomps_room_1N_door)
 
-TR_chain_chomps_room_1N_door:connect_two_ways_entrance_door_stuck("", TR_pipe_pit_1N_door,
+TR_chain_chomps_room_1N_door:connect_two_ways_entrance("", TR_pipe_pit_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("182_1N_doortype", "182_1", TR_Enemies["182_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("21_1N_doortype", "21_0", TR_Enemies["21_0"], false) end
 )
@@ -281,7 +281,7 @@ TR_poke_2_room:connect_one_way("TR - Pokey 2 Bottom Enemy #9", function() return
 TR_poke_2_room:connect_one_way("TR - Pokey 2 Bottom Enemy #10", function() return CanKill("19_9_enemy") end)
 
 TR_poke_2_room:connect_two_ways(TR_poke_2_room_4E_door)
-TR_poke_2_room_4E_door:connect_two_ways_entrance_door_stuck("", TR_big_key_room_bottom_left_3W_door,
+TR_poke_2_room_4E_door:connect_two_ways_entrance("", TR_big_key_room_bottom_left_3W_door,
     function (keys, Current_Dungeon) return CheckDoor("19_4E_doortype", "19_24", TR_Enemies["19_24"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("20_4W_doortype", "20_0", TR_Enemies["20_0"], false) end
 )
@@ -299,7 +299,7 @@ TR_big_key_chest_island:connect_one_way("TR - Big Key Chest", function() return 
 TR_big_key_chest_island:connect_two_ways(TR_big_key_room_bottom_right)
 
 TR_big_key_room_bottom_right:connect_two_ways(TR_big_key_room_bottom_right_4E_door)
-TR_big_key_room_bottom_right_4E_door:connect_two_ways_entrance_door_stuck("", TR_pipe_pit_bottom_left_ledge_3W_door,
+TR_big_key_room_bottom_right_4E_door:connect_two_ways_entrance("", TR_pipe_pit_bottom_left_ledge_3W_door,
     function (keys, Current_Dungeon) return CheckDoor("20_4E_doortype", "20_0", TR_Enemies["20_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("21_3W_doortype", "21_0", TR_Enemies["21_0"], false) end
 )
@@ -380,7 +380,7 @@ TR_big_chest_above_pit:connect_two_ways_stuck(TR_big_key_door_room, nil, functio
 -- TR_big_chest_below_pit:connect_one_way(TR_big_chest_ledge)
 
 TR_big_key_door_room:connect_two_ways(TR_big_keydoor_room_2N_door)
-TR_big_keydoor_room_2N_door:connect_two_ways_entrance_door_stuck("", TR_big_key_room_bottom_right_4S_door,
+TR_big_keydoor_room_2N_door:connect_two_ways_entrance("", TR_big_key_room_bottom_right_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("36_2N_doortype", "36_2", TR_Enemies["36_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("20_4S_doortype", "20_0", TR_Enemies["20_0"], false) end
 )
@@ -432,7 +432,7 @@ TR_crystalroller_room:connect_one_way("TR - Crystalroller Middle Enemy #4", func
 
 TR_crystalroller_room:connect_two_ways(TR_crystalroller_room_1N_door)
 
-TR_crystalroller_room_1N_door:connect_two_ways_entrance_door_stuck("", TR_travel_maze_1N_door,
+TR_crystalroller_room_1N_door:connect_two_ways_entrance("", TR_travel_maze_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("6_1N_doortype", "6_1", TR_Enemies["6_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("181_1N_doortype", "181_0", TR_Enemies["181_0"], false) end
 )
@@ -457,7 +457,7 @@ TR_travel_maze:connect_one_way("TR - Dark Ride Ledges Enemy #2", function() retu
 TR_travel_maze:connect_one_way("TR - Dark Ride Ledges Enemy #3", function() return ALL(CanKill("181_3_enemy"), DarkRooms, "somaria") end)
 
 TR_travel_maze:connect_two_ways(TR_travel_maze_3S_door)
-TR_travel_maze_3S_door:connect_two_ways_entrance_door_stuck("", TR_side_eye_hallway_1N_door,
+TR_travel_maze_3S_door:connect_two_ways_entrance("", TR_side_eye_hallway_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("181_3S_doortype", "181_0", TR_Enemies["181_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("197_1N_doortype", "197_13", TR_Enemies["197_13"], false) end
 )

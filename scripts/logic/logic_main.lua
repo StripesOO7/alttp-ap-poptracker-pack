@@ -33,9 +33,13 @@ NAMED_LOCATIONS_KEYS = {}
 ENTRANCE_MAPPING = {} -- structure --> ENTRANCE_MAPPING[<roomnumber>][<x-coord>][<y-coord>] = location name
 ---@type table< integer, table< integer, table< integer, {[1]:string, [2]: string?}? >? >? >
 DOORS_MAPPING = {} -- structure --> DOORS_MAPPING[<roomnumber>][<x-coord>][<y-coord>] = location name
-NAMED_ENEMIES = {}
+NAMED_ENEMIES = {
+    -- [] = ,
+}
 NAMED_INDICES = {}
 NAMED_DMG_CLASSES = {}
+DOOR_TYPE_LOOKUP = {}
+
 Current_Dungeon = nil
 Current_Dungeon_Doors = 0
 
@@ -112,7 +116,7 @@ end
 ---@field interactable boolean
 ---@field inside_dungeon boolean
 ---@field deadendColorBackup boolean
----@field doortype "open"|"bomb"|"bonk"|"keydoor_small"|"keydoor_big"
+---@field doortype "unknown"|"open"|"bomb"|"bonk"|"keydoor_small"|"keydoor_big"
 ---@field room integer
 ---@field x integer
 ---@field y integer
@@ -128,7 +132,7 @@ end
 ---@param origin? string
 ---@param map? string
 ---@param inside_dungeon? boolean
----@param door_type? string "open"|"bomb"|"bonk"|"keydoor-small"|"keydoor-big"
+---@param door_type? string "unknown"|"open"|"bomb"|"bonk"|"keydoor-small"|"keydoor-big"
 ---@param room? integer
 ---@param x? integer
 ---@param yMin? integer
@@ -157,7 +161,7 @@ function alttp_location.new(name, shortname, origin, map, inside_dungeon, door_t
     self.locationsection = LocationSection
     self.map = map
     self.deadEndOrDungeonOrConnector = deadEndOrDungeonOrConnector or false
-    self.doortype = door_type or "open"
+    self.doortype = door_type or "unknown"
     if string.find(self.name, "_inside") then
         self.side = "inside"
     elseif string.find(self.name, "_outside") then
@@ -179,6 +183,9 @@ function alttp_location.new(name, shortname, origin, map, inside_dungeon, door_t
     end
     self.deadendColorBackup = deadendLocationCheck
     if room ~= nil then
+        if door_type then
+            DOOR_TYPE_LOOKUP[room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype"] = self
+        end
         -- print(name)
         -- NAMED_LOCATIONS["from_"..name] = self
         -- NAMED_LOCATIONS["to_"..name] = self
@@ -301,6 +308,7 @@ end
 ---@param exit string|alttp_location_new_return alttp_location_new_return or code/name
 ---@param rule? function
 function alttp_location:connect_two_ways_entrance(name, exit, rule)
+    -- print(self.name)
     if exit == nil then -- for ER
         return
     end
@@ -402,11 +410,11 @@ function alttp_location:discover(accessibility, keys, worldstate)
     if accessibility > 0 then -- if parent-location was accessible
         if current_dungeon_local ~= nil then
             for _, exit in pairs(self.exits) do
-                print(self.name, exit[1].name, exit[1].doortype)
-                print(string.sub(exit[1].doortype, 1, 7))
+                -- print(self.name, exit[1].name, exit[1].doortype)
+                -- print(string.sub(exit[1].doortype, 1, 7))
                 total_dungeon_doors_local = total_dungeon_doors_local + ((string.sub(exit[1].doortype, 1, 7) == "keydoor") and 1 or 0)
             end
-            print(total_dungeon_doors_local)
+            -- print(total_dungeon_doors_local)
         else
             total_dungeon_doors_local = 0
         end
@@ -593,7 +601,7 @@ function alttp_location:discover(accessibility, keys, worldstate)
                         -- else
                         --     print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "in dungeon: ", Current_Dungeon)--, "with worldstate:", worldstate)
                     end
-                    location:discover(access, key, worldstate, Total_Dungeon)
+                    location:discover(access, key, worldstate, Current_Dungeon_Doors)
                 end
             end
         end

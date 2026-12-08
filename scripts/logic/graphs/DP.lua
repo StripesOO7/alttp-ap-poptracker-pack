@@ -78,7 +78,7 @@ local DP_Enemies = {
     ["131_1"] = {"131_4_enemy", "131_5_enemy"},
     ["131_24"] = {"131_1_enemy", "131_2_enemy", "131_3_enemy", "131_6_enemy", "131_7_enemy", "131_9_enemy", "131_10_enemy"},
     ["131_3"] = nil, 
-    ["132_1234"] = {"132_1_enemy", "132_2_enemy", "132_3_enemy", "132_4_enemy", "132_5_enemy", "132_6_enemy", "132_7_enemy"},
+    ["132_0"] = {"132_1_enemy", "132_2_enemy", "132_3_enemy", "132_4_enemy", "132_5_enemy", "132_6_enemy", "132_7_enemy"},
     ["133_13"] = {"133_1_enemy", "133_2_enemy", "133_7_enemy", "133_8_enemy", "133_10_enemy"},
     ["133_2"] = {"133_3_enemy", "133_4_enemy", "133_5_enemy", "133_6_enemy"},
     ["133_4"] = {"133_9_enemy"},
@@ -282,7 +282,7 @@ DP_compass_room:connect_one_way("DP - Compass Room Enemy #5", function() return 
 DP_compass_room:connect_one_way("DP - Compass Room Enemy #6", function() return CanKill("133_6_enemy") end)
 
 DP_compass_room:connect_two_ways(DP_compass_room_2N_door)
-DP_compass_room_2N_door:connect_two_ways_entrance_door_stuck("", DP_big_key_chest_room_4S_door, 
+DP_compass_room_2N_door:connect_two_ways_entrance("", DP_big_key_chest_room_4S_door, 
     function (keys, Current_Dungeon) return CheckDoor("133_2N_doortype", "133_2", DP_Enemies["133_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("117_4S_doortype", "117_4", DP_Enemies["117_4"], false) end
 )
@@ -323,7 +323,7 @@ DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #1")
 -- DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #5")
 
 DP_back_tiles1_room:connect_two_ways(DP_back_tiles1_room_1N_door)
-DP_back_tiles1_room_1N_door:connect_two_ways_entrance_door_stuck("", DP_back_bridge_room_1N_door,
+DP_back_tiles1_room_1N_door:connect_two_ways_entrance("", DP_back_bridge_room_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("99_1N_doortype", "99_1", DP_Enemies["99_1"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("83_1N_doortype", "83_1", DP_Enemies["83_1"], false) end
 )

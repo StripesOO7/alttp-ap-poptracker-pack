@@ -65,7 +65,7 @@ ToH_main_room:connect_one_way("ToH - Back Enemy #5", function() return CanKill("
 ToH_main_room:connect_one_way("ToH - Back Enemy #6", function() return CanKill("119_3_enemy") end)
 
 ToH_main_room:connect_two_ways(ToH_main_room_1N_door)
-ToH_main_room_1N_door:connect_two_ways_entrance_door_stuck("", ToH_tile_room_1N_door,
+ToH_main_room_1N_door:connect_two_ways_entrance("", ToH_tile_room_1N_door,
     function (keys, Current_Dungeon) return CheckDoor("109_1N_doortype", "109_0", ToH_Enemies["109_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("135_1N_doortype", "135_1", ToH_Enemies["135_1"], false) end
 )
