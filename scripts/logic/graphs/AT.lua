@@ -30,7 +30,7 @@ AT_pacifist_run_4N_door = alttp_location.new("AT_pacifist_run_4N_door", "AT Paci
 AT_push_statue_down_4N_door = alttp_location.new("AT_push_statue_down_4N_door", "AT Push Statue Down 4N door", nil, "", true, "open", 64, 408, 409, 2355, 2375, {"Agahnim's Tower Doors", "AT Push Statue Down 4N door", "AT Push Statue Down 4N door"})
 AT_catwalk_1N_door = alttp_location.new("AT_catwalk_1N_door", "AT Catwalk 1N Door", nil, "", true, "open", 64, 120, 121, 2080, 2105, {"Agahnim's Tower Doors", "AT Catwalk 1N Door", "AT Catwalk 1N Door"})
 AT_antechamber_2S_door = alttp_location.new("AT_antechamber_2S_door", "AT Antechamber 2S Door", nil, "", true, "open", 48, 120, 121, 1980, 2005, {"Agahnim's Tower Doors", "AT Antechamber 2S Door", "AT Antechamber 2S Door"})
-AT_pre_curtain_1N_door = alttp_location.new("AT_pre_curtain_1N_door", "AT Pre Crtain 1N Door", nil, "", true, "open", 48, 120, 120, 1540, 1565, {"Agahnim's Tower Doors", "AT Pre Crtain 1N Door", "AT Pre Crtain 1N Door"})
+AT_pre_curtain_1N_door = alttp_location.new("AT_pre_curtain_1N_door", "AT Pre Curtain 1N Door", nil, "", true, "open", 48, 120, 120, 1540, 1565, {"Agahnim's Tower Doors", "AT Pre Curtain 1N Door", "AT Pre Curtain 1N Door"})
 AT_aga_arena_3S_door = alttp_location.new("AT_aga_arena_3S_door", "AT Aga Arena 3S Door", nil, "", true, "open", 32, 120, 120, 1540, 1570, {"Agahnim's Tower Doors", "AT Aga Arena 3S Door", "AT Aga Arena 3S Door"})
 
 local AT_Enemies = {

@@ -26,7 +26,8 @@
                         "x": 110,
                         "y": 235,
                         "size": 8,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -35,39 +36,32 @@
                 "access_rules": [
                     "^$CanReach|AT_dark_archers"
                 ],
-                "visibility_rules": [
-                ],
+                "visibility_rules": [],
                 "sections": [
                     {
                         "name": "Dark Archer Key Drop",
                         "access_rules": [
                             "^$CanReach|AT - Dark Archer Key Drop"
                         ],
-                        "item_count": 1, 
                         "visibility_rules": [
                             "key_drop_shuffle",
                             "enemy_drop_shuffle_keys",
                             "enemy_drop_shuffle_underworld",
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
+                        "item_count": 1,
                         "hosted_item": "192_4_enemy"
                     }
                 ],
                 "map_locations": [
-                    // {
-                    //     "map": "AT",
-                    //     "x": 215,
-                    //     "y": 110,
-                    //     "size": 8,
-                    //     "shape": "rect"
-                    // },
                     {
                         "map": "AT",
                         "x": 238,
                         "y": 89,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -90,7 +84,8 @@
                         "x": 12,
                         "y": 115,
                         "size": 8,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -110,25 +105,19 @@
                         "access_rules": [
                             "^$CanReach|AT - Circle of Pots Key Drop"
                         ],
-                        "item_count": 1, 
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
+                        "item_count": 1,
                         "hosted_item": "176_11_enemy"
                     }
                 ],
                 "map_locations": [
-                    // {
-                    //     "map": "AT",
-                    //     "x": 160,
-                    //     "y": 290,
-                    //     "size": 8,
-                    //     "shape": "rect"
-                    // },
                     {
                         "map": "AT",
                         "x": 160,
                         "y": 289,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -182,7 +171,8 @@
                         "x": 305,
                         "y": 35,
                         "size": 8,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -221,7 +211,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "224_2_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -233,7 +223,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "224_2NN_doortype",
                         "item_size": 128
                     }
                 ],
@@ -243,7 +233,8 @@
                         "x": 96,
                         "y": 203,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -272,7 +263,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "208_2_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -284,7 +275,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "208_2N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -294,7 +285,8 @@
                         "x": 97,
                         "y": 76,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -323,7 +315,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "208_4_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -335,7 +327,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "208_4N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -345,7 +337,8 @@
                         "x": 104,
                         "y": 139,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -374,7 +367,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "192_4_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -386,7 +379,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "192_4N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -396,7 +389,8 @@
                         "x": 232,
                         "y": 139,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -425,7 +419,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "192_2_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -437,7 +431,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "192_2N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -447,7 +441,8 @@
                         "x": 224,
                         "y": 75,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -476,7 +471,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "176_2_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -488,7 +483,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "176_2N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -498,7 +493,8 @@
                         "x": 224,
                         "y": 203,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -527,7 +523,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "176_4_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -539,7 +535,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "176_4N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -549,7 +545,8 @@
                         "x": 232,
                         "y": 267,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -578,7 +575,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "64_4_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -590,7 +587,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "64_4N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -600,7 +597,8 @@
                         "x": 379,
                         "y": 274,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -629,7 +627,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "64_13_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -641,7 +639,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "64_1N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -651,7 +649,8 @@
                         "x": 307,
                         "y": 204,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -680,7 +679,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "1_1W_doortype",
+                        "hosted_item": "48_2_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -692,7 +691,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "1_1W_doorpuzzle",
+                        "hosted_item": "48_2S_doortype",
                         "item_size": 128
                     }
                 ],
@@ -702,16 +701,17 @@
                         "x": 307,
                         "y": 185,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
             {
-                "name": "AT Pre Crtain 1N Door",
+                "name": "AT Pre Curtain 1N Door",
                 "access_rules": [],
                 "sections": [
                     {
-                        "name": "AT Pre Crtain 1N Door",
+                        "name": "AT Pre Curtain 1N Door",
                         "access_rules": [
                             "^$CanReach|AT_pre_curtain_1N_door"
                         ],
@@ -731,7 +731,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "48_1_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -743,7 +743,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "48_1N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -753,7 +753,8 @@
                         "x": 308,
                         "y": 78,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -782,7 +783,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "32_3_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -794,7 +795,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "",
+                        "hosted_item": "32_3S_doortype",
                         "item_size": 128
                     }
                 ],
@@ -804,7 +805,888 @@
                         "x": 307,
                         "y": 58,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "AT 48 1S",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "48_1_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "48_1S_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 307,
+                        "y": 120,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "AT 48 2N",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "48_2_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "48_2N_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 307,
+                        "y": 141,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "AT 64 3E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "64_13_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "64_13E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 325,
+                        "y": 290,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 64 3W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "64_4_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "64_4W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 353,
+                        "y": 290,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 1E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_1_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_1E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 56,
+                        "y": 98,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 1S",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_1_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_1S_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 160,
+                        "y": 247,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 2W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_2_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_2W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 73,
+                        "y": 98,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 3N",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_3_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_3N_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 160,
+                        "y": 268,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 3E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_3_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_3E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 56,
+                        "y": 162,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 176 4W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_4_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "176_4W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 73,
+                        "y": 162,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 192 1E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_13_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_1E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 183,
+                        "y": 96,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 192 2W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_2_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_2W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 201,
+                        "y": 97,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 192 3E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_13_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_3E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 183,
+                        "y": 161,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 192 4W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_4_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "192_4W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 202,
+                        "y": 161,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 208 1E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_13_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_1E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 184,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 208 2W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_2_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_2W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 201,
+                        "y": 226,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 208 3E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_13_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_3E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 184,
+                        "y": 289,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 208 4W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_4_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "208_4W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 201,
+                        "y": 289,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 224 1E",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_1_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_1E_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 55,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
+                ]
+            },
+            {
+                "name": "AT 224 1S",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_1_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_1S_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 32,
+                        "y": 247,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
+                ]
+            },
+            {
+                "name": "AT 224 2W",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_2_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_2W_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 73,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
+                ]
+            },
+            {
+                "name": "AT 224 3N",
+                "access_rules": [],
+                "sections": [
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_3_doorpuzzle",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Door Type Shuffle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "224_3N_doortype",
+                        "item_size": 128
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AT",
+                        "x": 32,
+                        "y": 268,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -836,8 +1718,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_1_enemy"
                     }
                 ],
@@ -847,7 +1729,8 @@
                         "x": 311,
                         "y": 228,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -868,8 +1751,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_2_enemy"
                     }
                 ],
@@ -879,7 +1762,8 @@
                         "x": 303,
                         "y": 280,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -900,8 +1784,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_3_enemy"
                     }
                 ],
@@ -911,7 +1795,8 @@
                         "x": 375,
                         "y": 282,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -932,8 +1817,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_4_enemy"
                     }
                 ],
@@ -943,7 +1828,8 @@
                         "x": 384,
                         "y": 291,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -964,8 +1850,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_5_enemy"
                     }
                 ],
@@ -975,7 +1861,8 @@
                         "x": 373,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -996,8 +1883,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "64_6_enemy"
                     }
                 ],
@@ -1007,7 +1894,8 @@
                         "x": 362,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1028,8 +1916,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_1_enemy"
                     },
                     {
@@ -1040,7 +1928,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_1_enemy"
                     }
                 ],
@@ -1050,7 +1938,8 @@
                         "x": 148,
                         "y": 220,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1071,8 +1960,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_2_enemy"
                     },
                     {
@@ -1083,7 +1972,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_2_enemy"
                     }
                 ],
@@ -1093,7 +1982,8 @@
                         "x": 221,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1114,8 +2004,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_3_enemy"
                     },
                     {
@@ -1126,7 +2016,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_3_enemy"
                     }
                 ],
@@ -1136,7 +2026,8 @@
                         "x": 228,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1157,8 +2048,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_4_enemy"
                     },
                     {
@@ -1169,7 +2060,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_4_enemy"
                     }
                 ],
@@ -1179,7 +2070,8 @@
                         "x": 217,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1200,8 +2092,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_5_enemy"
                     },
                     {
@@ -1212,7 +2104,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_5_enemy"
                     }
                 ],
@@ -1222,7 +2114,8 @@
                         "x": 235,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1243,8 +2136,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_6_enemy"
                     },
                     {
@@ -1255,7 +2148,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_6_enemy"
                     }
                 ],
@@ -1265,7 +2158,8 @@
                         "x": 149,
                         "y": 241,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1286,8 +2180,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_7_enemy"
                     }
                 ],
@@ -1297,7 +2191,8 @@
                         "x": 214,
                         "y": 278,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1318,8 +2213,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_8_enemy"
                     },
                     {
@@ -1330,7 +2225,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_8_enemy"
                     }
                 ],
@@ -1340,7 +2235,8 @@
                         "x": 152,
                         "y": 283,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1361,8 +2257,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_9_enemy"
                     },
                     {
@@ -1373,7 +2269,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_9_enemy"
                     }
                 ],
@@ -1383,7 +2279,8 @@
                         "x": 169,
                         "y": 284,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1404,8 +2301,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_10_enemy"
                     },
                     {
@@ -1416,7 +2313,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "176_10_enemy"
                     }
                 ],
@@ -1426,7 +2323,8 @@
                         "x": 169,
                         "y": 295,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1447,8 +2345,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_12_enemy"
                     }
                 ],
@@ -1458,7 +2356,8 @@
                         "x": 235,
                         "y": 301,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1479,8 +2378,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "176_13_enemy"
                     }
                 ],
@@ -1490,7 +2389,8 @@
                         "x": 214,
                         "y": 301,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1511,8 +2411,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_1_enemy"
                     },
                     {
@@ -1523,7 +2423,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "192_1_enemy"
                     }
                 ],
@@ -1533,7 +2433,8 @@
                         "x": 212,
                         "y": 108,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1554,8 +2455,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_2_enemy"
                     },
                     {
@@ -1566,8 +2467,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_2_enemy"
                     }
                 ],
@@ -1577,7 +2478,8 @@
                         "x": 237,
                         "y": 108,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1598,8 +2500,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_3_enemy"
                     }
                 ],
@@ -1609,7 +2511,8 @@
                         "x": 149,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1630,8 +2533,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_5_enemy"
                     }
                 ],
@@ -1641,7 +2544,8 @@
                         "x": 166,
                         "y": 125,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1662,8 +2566,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_6_enemy"
                     }
                 ],
@@ -1673,7 +2577,8 @@
                         "x": 145,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1694,8 +2599,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_7_enemy"
                     }
                 ],
@@ -1705,7 +2610,8 @@
                         "x": 212,
                         "y": 173,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1726,8 +2632,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "192_8_enemy"
                     }
                 ],
@@ -1737,7 +2643,8 @@
                         "x": 234,
                         "y": 173,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1758,8 +2665,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_1_enemy"
                     }
                 ],
@@ -1769,7 +2676,8 @@
                         "x": 45,
                         "y": 84,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1790,8 +2698,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_2_enemy"
                     }
                 ],
@@ -1801,7 +2709,8 @@
                         "x": 33,
                         "y": 96,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1822,8 +2731,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_3_enemy"
                     }
                 ],
@@ -1833,7 +2742,8 @@
                         "x": 95,
                         "y": 95,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1854,8 +2764,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_4_enemy"
                     }
                 ],
@@ -1865,7 +2775,8 @@
                         "x": 84,
                         "y": 100,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1886,8 +2797,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_5_enemy"
                     }
                 ],
@@ -1897,7 +2808,8 @@
                         "x": 37,
                         "y": 114,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1918,8 +2830,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_6_enemy"
                     }
                 ],
@@ -1929,7 +2841,8 @@
                         "x": 33,
                         "y": 126,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1950,8 +2863,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_7_enemy"
                     }
                 ],
@@ -1961,7 +2874,8 @@
                         "x": 15,
                         "y": 136,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1982,8 +2896,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_8_enemy"
                     }
                 ],
@@ -1993,7 +2907,8 @@
                         "x": 40,
                         "y": 147,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2014,8 +2929,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_9_enemy"
                     }
                 ],
@@ -2025,7 +2940,8 @@
                         "x": 105,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2046,8 +2962,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_10_enemy"
                     }
                 ],
@@ -2057,7 +2973,8 @@
                         "x": 33,
                         "y": 172,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2078,8 +2995,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "208_11_enemy"
                     }
                 ],
@@ -2089,7 +3006,8 @@
                         "x": 105,
                         "y": 174,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2110,8 +3028,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "224_1_enemy"
                     },
                     {
@@ -2122,7 +3040,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "224_1_enemy"
                     }
                 ],
@@ -2132,7 +3050,8 @@
                         "x": 20,
                         "y": 216,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2153,8 +3072,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "224_2_enemy"
                     },
                     {
@@ -2165,7 +3084,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "224_2_enemy"
                     }
                 ],
@@ -2175,7 +3094,8 @@
                         "x": 43,
                         "y": 216,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2196,8 +3116,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "224_3_enemy"
                     }
                 ],
@@ -2207,7 +3127,8 @@
                         "x": 108,
                         "y": 218,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2228,8 +3149,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "224_4_enemy"
                     }
                 ],
@@ -2239,7 +3160,8 @@
                         "x": 108,
                         "y": 229,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -2281,7 +3203,8 @@
                         "x": 150,
                         "y": 301,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2312,7 +3235,8 @@
                         "x": 154,
                         "y": 289,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2343,7 +3267,8 @@
                         "x": 174,
                         "y": 293,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2374,7 +3299,8 @@
                         "x": 150,
                         "y": 277,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2405,7 +3331,8 @@
                         "x": 158,
                         "y": 277,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2436,7 +3363,8 @@
                         "x": 162,
                         "y": 277,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2467,7 +3395,8 @@
                         "x": 170,
                         "y": 277,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2498,7 +3427,8 @@
                         "x": 146,
                         "y": 285,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2529,7 +3459,8 @@
                         "x": 174,
                         "y": 285,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2560,7 +3491,8 @@
                         "x": 166,
                         "y": 289,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2591,7 +3523,8 @@
                         "x": 146,
                         "y": 293,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2622,7 +3555,8 @@
                         "x": 158,
                         "y": 301,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2653,7 +3587,8 @@
                         "x": 170,
                         "y": 301,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2684,7 +3619,8 @@
                         "x": 162,
                         "y": 301,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2715,7 +3651,8 @@
                         "x": 178,
                         "y": 104,
                         "size": 8,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2746,7 +3683,8 @@
                         "x": 142,
                         "y": 121,
                         "size": 8,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2777,7 +3715,8 @@
                         "x": 141,
                         "y": 169,
                         "size": 8,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2808,7 +3747,8 @@
                         "x": 158,
                         "y": 172,
                         "size": 8,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2839,7 +3779,8 @@
                         "x": 32,
                         "y": 87,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2870,7 +3811,8 @@
                         "x": 14,
                         "y": 111,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2901,7 +3843,8 @@
                         "x": 44,
                         "y": 117,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2932,7 +3875,8 @@
                         "x": 51,
                         "y": 130,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2963,7 +3907,8 @@
                         "x": 51,
                         "y": 148,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2994,7 +3939,8 @@
                         "x": 20,
                         "y": 159,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3025,7 +3971,8 @@
                         "x": 14,
                         "y": 178,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             }

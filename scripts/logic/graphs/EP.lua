@@ -49,7 +49,7 @@ EP_west_wing_top_E_door = alttp_location.new("EP_west_wing_top_E_door", "EP West
 EP_west_wing_bottom_2E_door = alttp_location.new("EP_west_wing_bottom_2E_door", "EP West Wing Bottom 2E door", nil, "", true, "open", 168, 4570, 4610, 5240, 5240, {"Eastern Palace Doors", "EP West Wing Bottom 2E door", "EP West Wing Bottom 2E door"})
 EP_west_wing_bottom_4S_door = alttp_location.new("EP_west_wing_bottom_4S_door", "EP West Wing Bottom 4S door", nil, "", true, "open", 168, 4472, 4472, 5590, 5650, {"Eastern Palace Doors", "EP West Wing Bottom 4S door", "EP West Wing Bottom 4S door"})
 EP_dark_eyegore_room_S_door = alttp_location.new("EP_dark_eyegore_room_S_door", "EP Dark Eyegore Room S door", nil, "", true, "open", 153, 4856, 4856, 5085, 5140, {"Eastern Palace Doors", "EP Dark Eyegore Room S door", "EP Dark Eyegore Room S door"})
-EP_dark_eyegore_room_1N_door = alttp_location.new("EP_dark_eyegore_room_1N_door", "EP Dark Eyegore Room 1N door", nil, "", true, "open", 153, 4725, 4730, 4890, 4920, {"Eastern Palace Doors", "EP Dark Eyegore Room 1N door", "EP Dark Eyegore Room 1N door"})
+EP_dark_eyegore_room_3N_door = alttp_location.new("EP_dark_eyegore_room_3N_door", "EP Dark Eyegore Room 3N door", nil, "", true, "open", 153, 4725, 4730, 4890, 4920, {"Eastern Palace Doors", "EP Dark Eyegore Room 3N door", "EP Dark Eyegore Room 3N door"})
 EP_attic_start_3N_door = alttp_location.new("EP_attic_start_3N_door", "EP False Switches 3N door", nil, "", true, "open", 218, 5235, 5245, 6945, 6975, {"Eastern Palace Doors", "EP False Switches 3N door", "EP False Switches 3N door"})
 EP_attic_start_3W_door = alttp_location.new("EP_attic_start_3W_door", "EP False Switches 3W door", nil, "", true, "open", 218, 5105, 5145, 7032, 7032, {"Eastern Palace Doors", "EP False Switches 3W door", "EP False Switches 3W door"})
 EP_false_switches_4E_door = alttp_location.new("EP_false_switches_4E_door", "EP Eyegore Switches 4E door", nil, "", true, "open", 217, 5085, 5125, 7032, 7032, {"Eastern Palace Doors", "EP Eyegore Switches 4E door", "EP Eyegore Switches 4E door"})
@@ -322,8 +322,8 @@ EP_dark_eyegore_room:connect_two_ways(EP_rupee_room,
 EP_rupee_room:connect_one_way("EP - Rupees Enemy #1", function() return CanKill("153_1_enemy") end)
 EP_rupee_room:connect_one_way("EP - Rupees Enemy #2", function() return CanKill("153_2_enemy") end)
 
-EP_dark_eyegore_room:connect_two_ways(EP_dark_eyegore_room_1N_door, function() return DarkRooms(true) end)
-EP_dark_eyegore_room_1N_door:connect_two_ways_entrance("", EP_attic_start_3N_door,
+EP_dark_eyegore_room:connect_two_ways(EP_dark_eyegore_room_3N_door, function() return DarkRooms(true) end)
+EP_dark_eyegore_room_3N_door:connect_two_ways_entrance("", EP_attic_start_3N_door,
     function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_3N_doortype", "153_34", EP_Enemies["153_34"], false)) end,
     function (keys, Current_Dungeon) return CheckDoor("218_3N_doortype", "218_3", EP_Enemies["218_3"], false) end
 )
