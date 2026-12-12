@@ -65,7 +65,7 @@ PoD_arena_right_bridge_4S_door = alttp_location.new("PoD_arena_right_bridge_4S_d
 PoD_arena_back_bridge_1N_door = alttp_location.new("PoD_arena_back_bridge_1N_door", "PoD Arena Back Bridge 1N Door", nil, "", true, "open", 42, 5240, 5240, 1005, 1060, {"Palace of Darkness Doors", "PoD Arena Back Bridge 1N Door", "PoD Arena Back Bridge 1N Door"})
 PoD_arena_back_bridge_2N_door = alttp_location.new("PoD_arena_back_bridge_2N_door", "PoD Arena Back Bridge 2N Door", nil, "", true, "open", 42, 5496, 5496, 1005, 1060, {"Palace of Darkness Doors", "PoD Arena Back Bridge 2N Door", "PoD Arena Back Bridge 2N Door"})
 PoD_arena_ledge_4E_door = alttp_location.new("PoD_arena_ledge_4E_door", "PoD Arena Ledge 4E Door", nil, "", true, "open", 42, 5600, 5640, 1400, 1400, {"Palace of Darkness Doors", "PoD Arena Ledge 4E Door", "PoD Arena Ledge 4E Door"})
-PoD_collapsing_bridge_front_2S_door = alttp_location.new("PoD_collapsing_bridge_front_2S_door", "PoD Collapsing Bridge front 2S Door", nil, "", true, "open", 26, 5240, 5240, 975, 1050, {"Palace of Darkness Door", "PoD Collapsing Bridge front 2S Door", "PoD Collapsing Bridge front 2S Door"})
+PoD_collapsing_bridge_front_3S_door = alttp_location.new("PoD_collapsing_bridge_front_3S_door", "PoD Collapsing Bridge front 3S Door", nil, "", true, "open", 26, 5240, 5240, 975, 1050, {"Palace of Darkness Door", "PoD Collapsing Bridge front 3S Door", "PoD Collapsing Bridge front 3S Door"})
 PoD_collapsing_bridge_back_1W_door = alttp_location.new("PoD_collapsing_bridge_back_1W_door", "PoD Collapsing Bridge Back 1W Door", nil, "", true, "open", 26, 5100, 5150, 632, 632, {"Palace of Darkness Doors", "PoD Collapsing Bridge Back 1W Door", "PoD Collapsing Bridge Back 1W Door"})
 PoD_dark_maze_2E_door = alttp_location.new("PoD_dark_maze_2E_door", "PoD Dark Maze 2E Door", nil, "", true, "open", 25, 5080, 5130, 632, 632, {"Palace of Darkness Doors", "PoD Dark Maze 2E Door", "PoD Dark Maze 2E Door"})
 PoD_dark_maze_E_door = alttp_location.new("PoD_dark_maze_E_door", "PoD Dark Maze E Door", nil, "", true, "open", 25, 5085, 5120, 760, 760, {"Palace of Darkness Doors", "PoD Dark Maze E Door", "PoD Dark Maze E Door"})
@@ -80,7 +80,7 @@ PoD_bow_statue_2N_door = alttp_location.new("PoD_bow_statue_2N_door", "PoD Bow S
 PoD_dark_pegs_2N_door = alttp_location.new("PoD_dark_pegs_2N_door", "PoD Dark Pegs 2N Door", nil, "", true, "open", 11, 6032, 6032, 100, 115, {"Palace of Darkness Doors", "PoD Dark Pegs 2N Door", "PoD Dark Pegs 2N Door"})
 -- local PoD_basement_teleporter_A_side
 PoD_boss_room_4S_door = alttp_location.new("PoD_boss_room_4S_door", "PoD Boss Room 4S Door", nil, "", true, "open", 90, 5496, 5496, 3070, 3110, {"Palace of Darkness Doors", "PoD Boss Room 4S Door", "PoD Boss Room 4S Door"})
-PoD_dark_inner_basement_2N_door = alttp_location.new("PoD_dark_inner_basement_2N_door", "PoD Dark Inner Basement 2N Door", nil, "", true, "open", 106, 5496, 5496, 3070, 3110, {"Palace of Darkness Doors", "PoD Dark Inner Basement 2N Door", "PoD Dark Inner Basement 2N Door"})
+PoD_dark_inner_basement_MN_door = alttp_location.new("PoD_dark_inner_basement_MN_door", "PoD Dark Inner Basement MN Door", nil, "", true, "open", 106, 5496, 5496, 3070, 3110, {"Palace of Darkness Doors", "PoD Dark Inner Basement MN Door", "PoD Dark Inner Basement MN Door"})
 
 
 
@@ -346,7 +346,7 @@ PoD_arena_ledge:connect_one_way("PoD - Arena Ledge")
 PoD_arena_back_bridge:connect_one_way("PoD - Arena North Enemy #3", function() return CanKill("42_2_enemy") end)
 
 PoD_arena_back_bridge:connect_two_ways(PoD_arena_back_bridge_1N_door)
-PoD_arena_back_bridge_1N_door:connect_two_ways_entrance("", PoD_collapsing_bridge_front_2S_door,
+PoD_arena_back_bridge_1N_door:connect_two_ways_entrance("", PoD_collapsing_bridge_front_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("42_1N_doortype", "42_0", PoD_Enemies["42_0"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("26_3S_doortype", "26_13", PoD_Enemies["26_13"], false) end
 )
@@ -357,7 +357,7 @@ PoD_arena_back_bridge_1N_door:connect_two_ways_entrance("", PoD_collapsing_bridg
 --         return Has("smallkey", keys + 1, 3, keys + 1, 3), keys + 1
 --     end
 -- end)
-PoD_collapsing_bridge_front_2S_door:connect_two_ways(PoD_collapsing_bridge_front)
+PoD_collapsing_bridge_front_3S_door:connect_two_ways(PoD_collapsing_bridge_front)
 
 PoD_collapsing_bridge_front:connect_one_way("PoD - Falling Bridge Ledge Pot #1")
 -- PoD_collapsing_bridge_front:connect_one_way("PoD - Falling Bridge Ledge Pot #2")
@@ -530,8 +530,8 @@ PoD_dark_inner_basement:connect_one_way("PoD - Dark Alley Enemy #2", function() 
 PoD_dark_inner_basement:connect_one_way("PoD - Dark Alley Enemy #5", function() return CanKill("106_5_enemy") end)
 PoD_dark_inner_basement:connect_one_way("PoD - Dark Alley Enemy #6", function() return CanKill("106_6_enemy") end)
 
-PoD_dark_inner_basement:connect_two_ways(PoD_dark_inner_basement_2N_door)
-PoD_dark_inner_basement_2N_door:connect_one_way_entrance("", PoD_boss_room_4S_door,
+PoD_dark_inner_basement:connect_two_ways(PoD_dark_inner_basement_MN_door)
+PoD_dark_inner_basement_MN_door:connect_one_way_entrance("", PoD_boss_room_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("106_N_doortype", "106_24", PoD_Enemies["106_24"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("90_4S_doortype", "90_4", PoD_Enemies["90_4"], false) end
 )

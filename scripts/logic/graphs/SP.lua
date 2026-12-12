@@ -64,7 +64,7 @@ SP_shallow_water_attic_3N_door = alttp_location.new("SP_shallow_water_attic_3N_d
 SP_shallow_trench_big_key_ledge_2E_door = alttp_location.new("SP_shallow_trench_big_key_ledge_2E_door", "SP Shallow Trench Big Key Ledge 2E Door", nil, "", true, "open", 52, 2520, 2570, 1656, 1656, {"Swamp Palace Doors", "SP Shallow Trench Big Key Ledge 2E Door", "SP Shallow Trench Big Key Ledge 2E Door"})
 SP_roundabout_N_door = alttp_location.new("SP_roundabout_N_door", "SP Roundabout N Door", nil, "", true, "open", 70, 3320, 3320, 2030, 2090, {"Swamp Palace Doors", "SP Roundabout N Door", "SP Roundabout N Door"})
 SP_push_statue_room_S_door = alttp_location.new("SP_push_statue_room_S_door", "SP Push Statue Room S Door", nil, "", true, "open", 38, 3320, 3320, 1495, 1560, {"Swamp Palace Doors", "SP Push Statue Room S Door", "SP Push Statue Room S Door"})
-SP_push_statue_room_4N_door = alttp_location.new("SP_push_statue_room_4N_door", "SP Push Statue Room 4N Door", nil, "", true, "open", 38, 3812, 3812, 1320, 1335, {"Swamp Palace Doors", "SP Push Statue Room 4N Door", "SP Push Statue Room 4N Door"})
+SP_push_statue_room_N_door = alttp_location.new("SP_push_statue_room_N_door", "SP Push Statue Room N Door", nil, "", true, "open", 38, 3812, 3812, 1320, 1335, {"Swamp Palace Doors", "SP Push Statue Room N Door", "SP Push Statue Room N Door"})
 SP_tiny_hallway_N_door = alttp_location.new("SP_tiny_hallway_N_door", "SP Tiny Hallway N Door", nil, "", true, "open", 38, 3384, 3384, 1055, 1075, {"Swamp Palace Doors", "SP Tiny Hallway N Door", "SP Tiny Hallway N Door"})
 SP_S_hallway_2N_door = alttp_location.new("SP_S_hallway_2N_door", "SP S Hallway 2N Door", nil, "", true, "open", 38, 3496, 3496, 1065, 1080, {"Swamp Palace Doors", "SP S Hallway 2N Door", "SP S Hallway 2N Door"})
 SP_drain_switch_room_N_door = alttp_location.new("SP_drain_switch_room_N_door", "SP Drain Switch Room N Door", nil, "", true, "open", 118, 3384, 3384, 3620, 3635, {"Swamp Palace Doors", "SP Drain Switch Room N Door", "SP Drain Switch Room N Door"})
@@ -437,8 +437,8 @@ SP_basement_shallows_hallway:connect_one_way("SP - Basement Shallows Enemy #4", 
 
 SP_basement_shallows_hallway:connect_two_ways(SP_basement_shallows_hallway_1N_door)
 
-SP_push_statue_room:connect_two_ways(SP_push_statue_room_4N_door)
-SP_push_statue_room_4N_door:connect_two_ways_entrance("", SP_flooded_room_balcony_4N_door,
+SP_push_statue_room:connect_two_ways(SP_push_statue_room_N_door)
+SP_push_statue_room_N_door:connect_two_ways_entrance("", SP_flooded_room_balcony_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("38_4N_doortype", "38_34", SP_Enemies["38_34"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("118_4N_doortype", "118_4", SP_Enemies["118_4"], false) end
 )
