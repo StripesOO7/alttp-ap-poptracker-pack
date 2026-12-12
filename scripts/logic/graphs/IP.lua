@@ -65,7 +65,7 @@ IP_spike_room_left_3W_door = alttp_location.new("IP_spike_room_left_3W_door", "I
 IP_spike_room_left_3N_door = alttp_location.new("IP_spike_room_left_3N_door", "IP Spike Room Left 3N Door", nil, "", true, "open", 95, 7745, 7745, 2855, 2875, {"Ice Palace Doors", "IP Spike Room Left 3N Door", "IP Spike Room Left 3N Door"})
 IP_spike_room_right_3N_door = alttp_location.new("IP_spike_room_right_3N_door", "IP Spike Room Right 3N Door", nil, "", true, "open", 95, 7856, 7856, 2845, 2870, {"Ice Palace Doors", "IP Spike Room Right 3N Door", "IP Spike Room Right 3N Door"})
 IP_freezor_room_3N_door = alttp_location.new("IP_freezor_room_3N_door", "IP Freezor Room 3N Door", nil, "", true, "open", 126, 7232, 7232, 4005, 4020, {"Ice Palace Doors", "IP Freezor Room 3N Door", "IP Freezor Room 3N Door"})
-IP_ice_hallway_3S_door = alttp_location.new("IP_ice_hallway_3S_door", "IP Ice Hallway 3S Door", nil, "", true, "open", 126, 7544, 7544, 4060, 4120, {"Ice Palace Doors", "IP Ice Hallway 3S Door", "IP Ice Hallway 3S Door"})
+IP_ice_hallway_4S_door = alttp_location.new("IP_ice_hallway_4S_door", "IP Ice Hallway 4S Door", nil, "", true, "open", 126, 7544, 7544, 4060, 4120, {"Ice Palace Doors", "IP Ice Hallway 4S Door", "IP Ice Hallway 4S Door"})
 IP_ice_hallway_2E_door = alttp_location.new("IP_ice_hallway_2E_door", "IP Ice Hallway 2E Door", nil, "", true, "open", 126, 7640, 7690, 3704, 3704, {"Ice Palace Doors", "IP Ice Hallway 2E Door", "IP Ice Hallway 2E Door"})
 IP_big_spikeballs_N_door = alttp_location.new("IP_big_spikeballs_N_door", "IP Big Spikeballs N Door", nil, "", true, "open", 127, 7745, 7745, 3880, 3900, {"Ice Palace Doors", "IP Big Spikeballs N Door", "IP Big Spikeballs N Door"})
 IP_crystal_switch_right_4E_door = alttp_location.new("IP_crystal_switch_right_4E_door", "IP Crystal Switch Right 4E Door", nil, "", true, "open", 158, 7640, 7690, 4984, 4984, {"Ice Palace Doors", "IP Crystal Switch Right 4E Door", "IP Crystal Switch Right 4E Door"})
@@ -501,7 +501,7 @@ IP_lonely_freezor:connect_one_way("IP - Lonely Freezor Enemy #7", function() ret
 IP_lonely_freezor:connect_one_way("IP - Lonely Freezor Enemy #8", function() return CanKill("142_8_enemy") end)
 
 IP_lonely_freezor:connect_two_ways(IP_lonely_freezor_N_door)
-IP_lonely_freezor_N_door:connect_two_ways_entrance("", IP_ice_hallway_3S_door,
+IP_lonely_freezor_N_door:connect_two_ways_entrance("", IP_ice_hallway_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("142_2N_doortype", "142_2", IP_Enemies["142_2"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("126_4S_doortype", "126_24", IP_Enemies["126_24"], false) end
 )
@@ -512,7 +512,7 @@ IP_lonely_freezor_N_door:connect_two_ways_entrance("", IP_ice_hallway_3S_door,
 --         return Has("smallkey", keys + 1, 2, keys + 1, 6), keys + 1
 --     end
 -- end)
-IP_ice_hallway_3S_door:connect_two_ways(IP_ice_hallway)
+IP_ice_hallway_4S_door:connect_two_ways(IP_ice_hallway)
 
 IP_ice_hallway:connect_one_way("IP - Tall Hint Pot #1")
 -- IP_ice_hallway:connect_one_way("IP - Tall Hint Pot #2")
