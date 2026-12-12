@@ -1685,8 +1685,8 @@ NAMED_DOORS_ENTRANCES = {
     ["to_TT_conveyor_catwalk_2E_door"] = true,
     ["from_TT_conveyor_catwalk_4E_door"] = true,
     ["to_TT_conveyor_catwalk_4E_door"] = true,
-    ["from_TT_big_pot_hall_4W_door"] = true,
-    ["to_TT_big_pot_hall_4W_door"] = true,
+    ["from_TT_big_pot_hall_3W_door"] = true,
+    ["to_TT_big_pot_hall_3W_door"] = true,
 }
 
 local door_type_items = {

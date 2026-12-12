@@ -68,7 +68,7 @@ TT_big_block_basement_N_door = alttp_location.new("TT_big_block_basement_N_door"
 TT_big_block_basement_1W_door = alttp_location.new("TT_big_block_basement_1W_door", "TT Big Block Basement 1W Door", nil, "", true, "open", 69, 2540, 2600, 2168, 2168, {"Thieves Town Back Doors", "TT Big Block Basement 1W Door", "TT Big Block Basement 1W Door"})
 TT_conveyor_catwalk_2E_door = alttp_location.new("TT_conveyor_catwalk_2E_door", "TT Conveyor Catwalk 2E Door", nil, "", true, "open", 68, 2515, 2570, 2168, 2168, {"Thieves Town Back Doors", "TT Conveyor Catwalk 2E Door", "TT Conveyor Catwalk 2E Door"})
 TT_conveyor_catwalk_4E_door = alttp_location.new("TT_conveyor_catwalk_4E_door", "TT Conveyor Catwalk 4E Door", nil, "", true, "open", 68, 2515, 2570, 2424, 2424, {"Thieves Town Back Doors", "TT Conveyor Catwalk 4E Door", "TT Conveyor Catwalk 4E Door"})
-TT_big_pot_hall_4W_door = alttp_location.new("TT_big_pot_hall_4W_door", "TT Big Pot Hall_4W Door", nil, "", true, "open", 69, 2540, 2600, 2424, 2424, {"Thieves Town Back Doors", "TT Big Pot Hall_4W Door", "TT Big Pot Hall_4W Door"})
+TT_big_pot_hall_3W_door = alttp_location.new("TT_big_pot_hall_3W_door", "TT Big Pot Hall_3W Door", nil, "", true, "open", 69, 2540, 2600, 2424, 2424, {"Thieves Town Back Doors", "TT Big Pot Hall_3W Door", "TT Big Pot Hall_3W Door"})
 
 
 local TT_Enemies = {
@@ -457,11 +457,11 @@ TT_big_chest_room:connect_one_way("TT - Big Chest", function()
         "bigkey"
     )
 end)
-TT_conveyor_catwalk_4E_door:connect_two_ways_entrance("", TT_big_pot_hall_4W_door,
+TT_conveyor_catwalk_4E_door:connect_two_ways_entrance("", TT_big_pot_hall_3W_door,
     function (keys, Current_Dungeon) return CheckDoor("68_4E_doortype", "68_4", TT_Enemies["68_4"], false) end,
     function (keys, Current_Dungeon) return CheckDoor("69_3W_doortype", "69_3", TT_Enemies["69_3"], false) end
 )
-TT_big_pot_hall_4W_door:connect_two_ways(TT_big_pot_hall)
+TT_big_pot_hall_3W_door:connect_two_ways(TT_big_pot_hall)
 
 -- TT_big_pot_hall:connect_one_way("TT - Lonely Zazak Enemy #11", function() return CanKill("") end)
 
