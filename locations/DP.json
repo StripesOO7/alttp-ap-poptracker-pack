@@ -28,7 +28,8 @@
                         "x": 80,
                         "y": 25,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -48,7 +49,8 @@
                         "x": 30,
                         "y": 30,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -68,7 +70,8 @@
                         "x": 190,
                         "y": 30,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -88,7 +91,8 @@
                         "x": 350,
                         "y": 20,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -108,7 +112,8 @@
                         "x": 350,
                         "y": 150,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -199,7 +204,8 @@
                         "x": 455,
                         "y": 30,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -220,19 +226,13 @@
                     }
                 ],
                 "map_locations": [
-                    // {
-                    //     "map": "DP",
-                    //     "x": 412,
-                    //     "y": 175,
-                    //     "size": 6,
-                    //     "shape": "rect"
-                    // },
                     {
                         "map": "DP",
                         "x": 411,
                         "y": 175,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -253,19 +253,13 @@
                     }
                 ],
                 "map_locations": [
-                    // {
-                    //     "map": "DP",
-                    //     "x": 564,
-                    //     "y": 172,
-                    //     "size": 6,
-                    //     "shape": "rect"
-                    // },
                     {
                         "map": "DP",
                         "x": 564,
                         "y": 173,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -286,19 +280,13 @@
                     }
                 ],
                 "map_locations": [
-                    // {
-                    //     "map": "DP",
-                    //     "x": 575,
-                    //     "y": 81,
-                    //     "size": 6,
-                    //     "shape": "rect"
-                    // },
                     {
                         "map": "DP",
                         "x": 576,
                         "y": 81,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -367,7 +355,8 @@
                         "x": 143,
                         "y": 134,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -394,7 +383,8 @@
                         "x": 239,
                         "y": 134,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -421,7 +411,8 @@
                         "x": 192,
                         "y": 134,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -448,7 +439,8 @@
                         "x": 250,
                         "y": 171,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "east"
                     }
                 ]
             },
@@ -475,7 +467,8 @@
                         "x": 192,
                         "y": 121,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -502,7 +495,8 @@
                         "x": 143,
                         "y": 121,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -529,7 +523,8 @@
                         "x": 134,
                         "y": 84,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "west"
                     }
                 ]
             },
@@ -556,7 +551,8 @@
                         "x": 239,
                         "y": 121,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -583,7 +579,8 @@
                         "x": 248,
                         "y": 84,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "east"
                     }
                 ]
             },
@@ -610,7 +607,8 @@
                         "x": 112,
                         "y": 121,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -637,7 +635,8 @@
                         "x": 121,
                         "y": 84,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "east"
                     }
                 ]
             },
@@ -664,7 +663,8 @@
                         "x": 112,
                         "y": 134,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -691,7 +691,8 @@
                         "x": 262,
                         "y": 84,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "west"
                     }
                 ]
             },
@@ -718,7 +719,8 @@
                         "x": 288,
                         "y": 121,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -745,7 +747,8 @@
                         "x": 288,
                         "y": 134,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -772,7 +775,8 @@
                         "x": 262,
                         "y": 185,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "west"
                     }
                 ]
             },
@@ -823,7 +827,8 @@
                         "x": 352,
                         "y": 139,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -874,7 +879,8 @@
                         "x": 352,
                         "y": 120,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -908,6 +914,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 32,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -940,6 +954,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 96,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -972,6 +994,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 32,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1004,6 +1034,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 56,
+                        "y": 98,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -1036,6 +1074,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 71,
+                        "y": 98,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -1068,6 +1114,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 96,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1100,6 +1154,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 160,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1132,6 +1194,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 224,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1164,6 +1234,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 160,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1196,6 +1274,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 224,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1228,6 +1314,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 288,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1260,6 +1354,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 288,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1292,6 +1394,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 32,
+                        "y": 184,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1324,6 +1434,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 32,
+                        "y": 203,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1356,6 +1474,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 56,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -1388,6 +1514,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 71,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -1420,6 +1554,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 312,
+                        "y": 161,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -1452,6 +1594,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 327,
+                        "y": 161,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -1484,6 +1634,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 312,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -1516,6 +1674,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 327,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             }
         ]
@@ -1575,7 +1741,8 @@
                         "x": 430,
                         "y": 138,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1626,7 +1793,8 @@
                         "x": 558,
                         "y": 120,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1677,7 +1845,8 @@
                         "x": 494,
                         "y": 138,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1728,7 +1897,8 @@
                         "x": 511,
                         "y": 13,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1779,7 +1949,8 @@
                         "x": 558,
                         "y": 138,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1828,9 +1999,10 @@
                     {
                         "map": "DP",
                         "x": 458,
-                        "y": 55,
+                        "y": 54,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1864,6 +2036,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 430,
+                        "y": 183,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1896,6 +2076,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 430,
+                        "y": 202,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1928,6 +2116,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 494,
+                        "y": 183,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1960,6 +2156,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 494,
+                        "y": 202,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -1992,6 +2196,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 518,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -2024,6 +2236,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 533,
+                        "y": 225,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -2056,6 +2276,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 558,
+                        "y": 56,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -2088,6 +2316,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "DP",
+                        "x": 558,
+                        "y": 75,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             }
         ]
@@ -2128,7 +2364,8 @@
                         "x": 26,
                         "y": 87,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2159,7 +2396,8 @@
                         "x": 32,
                         "y": 87,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2190,7 +2428,8 @@
                         "x": 22,
                         "y": 94,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2221,7 +2460,8 @@
                         "x": 37,
                         "y": 94,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2252,7 +2492,8 @@
                         "x": 18,
                         "y": 100,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2283,7 +2524,8 @@
                         "x": 42,
                         "y": 100,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2314,7 +2556,8 @@
                         "x": 22,
                         "y": 106,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2345,7 +2588,8 @@
                         "x": 38,
                         "y": 106,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2376,7 +2620,8 @@
                         "x": 26,
                         "y": 111,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2407,7 +2652,8 @@
                         "x": 32,
                         "y": 111,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2438,7 +2684,8 @@
                         "x": 159,
                         "y": 22,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2469,7 +2716,8 @@
                         "x": 191,
                         "y": 22,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2500,7 +2748,8 @@
                         "x": 223,
                         "y": 22,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2531,7 +2780,8 @@
                         "x": 143,
                         "y": 46,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2562,7 +2812,8 @@
                         "x": 175,
                         "y": 46,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2593,7 +2844,8 @@
                         "x": 207,
                         "y": 46,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2624,7 +2876,8 @@
                         "x": 239,
                         "y": 46,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2655,7 +2908,8 @@
                         "x": 278,
                         "y": 92,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2686,7 +2940,8 @@
                         "x": 290,
                         "y": 92,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2717,7 +2972,8 @@
                         "x": 302,
                         "y": 92,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2748,7 +3004,8 @@
                         "x": 77,
                         "y": 145,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2779,7 +3036,8 @@
                         "x": 83,
                         "y": 145,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2810,7 +3068,8 @@
                         "x": 77,
                         "y": 242,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2841,7 +3100,8 @@
                         "x": 83,
                         "y": 242,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2872,7 +3132,8 @@
                         "x": 189,
                         "y": 197,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2903,7 +3164,8 @@
                         "x": 194,
                         "y": 197,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2934,7 +3196,8 @@
                         "x": 173,
                         "y": 185,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2965,7 +3228,8 @@
                         "x": 209,
                         "y": 185,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2996,7 +3260,8 @@
                         "x": 229,
                         "y": 153,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3027,7 +3292,8 @@
                         "x": 153,
                         "y": 153,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3058,7 +3324,8 @@
                         "x": 153,
                         "y": 158,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3089,7 +3356,8 @@
                         "x": 229,
                         "y": 158,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3120,7 +3388,8 @@
                         "x": 301,
                         "y": 242,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3151,7 +3420,8 @@
                         "x": 307,
                         "y": 242,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -3193,7 +3463,8 @@
                         "x": 529,
                         "y": 17,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3224,7 +3495,8 @@
                         "x": 541,
                         "y": 17,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3255,7 +3527,8 @@
                         "x": 529,
                         "y": 37,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3286,7 +3559,8 @@
                         "x": 542,
                         "y": 37,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3317,7 +3591,8 @@
                         "x": 539,
                         "y": 81,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3348,7 +3623,8 @@
                         "x": 539,
                         "y": 113,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3379,7 +3655,8 @@
                         "x": 575,
                         "y": 113,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3410,7 +3687,8 @@
                         "x": 555,
                         "y": 173,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3441,7 +3719,8 @@
                         "x": 560,
                         "y": 173,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3472,7 +3751,8 @@
                         "x": 569,
                         "y": 173,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3503,7 +3783,8 @@
                         "x": 448,
                         "y": 144,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3534,7 +3815,8 @@
                         "x": 411,
                         "y": 144,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3565,7 +3847,8 @@
                         "x": 448,
                         "y": 160,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3596,7 +3879,8 @@
                         "x": 411,
                         "y": 160,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3627,7 +3911,8 @@
                         "x": 448,
                         "y": 176,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -3659,8 +3944,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_1_enemy"
                     }
                 ],
@@ -3670,7 +3955,8 @@
                         "x": 95,
                         "y": 98,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3691,8 +3977,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_2_enemy"
                     }
                 ],
@@ -3702,7 +3988,8 @@
                         "x": 95,
                         "y": 38,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3723,8 +4010,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_3_enemy"
                     }
                 ],
@@ -3734,7 +4021,8 @@
                         "x": 85,
                         "y": 87,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3755,8 +4043,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_4_enemy"
                     }
                 ],
@@ -3766,7 +4054,8 @@
                         "x": 111,
                         "y": 98,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3787,8 +4076,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_5_enemy"
                     }
                 ],
@@ -3798,7 +4087,8 @@
                         "x": 29,
                         "y": 100,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3819,8 +4109,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "115_6_enemy"
                     }
                 ],
@@ -3830,7 +4120,8 @@
                         "x": 86,
                         "y": 109,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3851,8 +4142,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_1_enemy"
                     }
                 ],
@@ -3862,7 +4153,8 @@
                         "x": 161,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3883,8 +4175,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_2_enemy"
                     }
                 ],
@@ -3894,7 +4186,8 @@
                         "x": 221,
                         "y": 98,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3915,8 +4208,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_3_enemy"
                     }
                 ],
@@ -3926,7 +4219,8 @@
                         "x": 181,
                         "y": 22,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3947,8 +4241,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_4_enemy"
                     }
                 ],
@@ -3958,7 +4252,8 @@
                         "x": 201,
                         "y": 22,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3979,8 +4274,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_5_enemy"
                     }
                 ],
@@ -3990,7 +4285,8 @@
                         "x": 175,
                         "y": 39,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4011,8 +4307,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_6_enemy"
                     }
                 ],
@@ -4022,7 +4318,8 @@
                         "x": 207,
                         "y": 39,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4043,8 +4340,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_7_enemy"
                     }
                 ],
@@ -4054,7 +4351,8 @@
                         "x": 182,
                         "y": 116,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4075,8 +4373,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "116_8_enemy"
                     }
                 ],
@@ -4086,7 +4384,8 @@
                         "x": 200,
                         "y": 116,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4107,8 +4406,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_1_enemy"
                     }
                 ],
@@ -4118,7 +4417,8 @@
                         "x": 289,
                         "y": 32,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4139,8 +4439,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_2_enemy"
                     }
                 ],
@@ -4150,7 +4450,8 @@
                         "x": 275,
                         "y": 110,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4171,8 +4472,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_3_enemy"
                     }
                 ],
@@ -4182,7 +4483,8 @@
                         "x": 279,
                         "y": 24,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4203,8 +4505,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_4_enemy"
                     }
                 ],
@@ -4214,7 +4516,8 @@
                         "x": 297,
                         "y": 24,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4235,8 +4538,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_5_enemy"
                     }
                 ],
@@ -4246,7 +4549,8 @@
                         "x": 279,
                         "y": 40,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4267,8 +4571,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_6_enemy"
                     }
                 ],
@@ -4278,7 +4582,8 @@
                         "x": 297,
                         "y": 41,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4299,8 +4604,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_9_enemy"
                     }
                 ],
@@ -4310,7 +4615,8 @@
                         "x": 284,
                         "y": 101,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4331,8 +4637,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "117_10_enemy"
                     }
                 ],
@@ -4342,7 +4648,8 @@
                         "x": 297,
                         "y": 101,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4363,8 +4670,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_1_enemy"
                     }
                 ],
@@ -4374,7 +4681,8 @@
                         "x": 111,
                         "y": 161,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4395,8 +4703,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_2_enemy"
                     }
                 ],
@@ -4406,7 +4714,8 @@
                         "x": 80,
                         "y": 193,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4427,8 +4736,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_3_enemy"
                     }
                 ],
@@ -4438,7 +4747,8 @@
                         "x": 82,
                         "y": 162,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4459,8 +4769,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_4_enemy"
                     }
                 ],
@@ -4470,7 +4780,8 @@
                         "x": 29,
                         "y": 155,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4491,8 +4802,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_5_enemy"
                     }
                 ],
@@ -4502,7 +4813,8 @@
                         "x": 36,
                         "y": 162,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4523,8 +4835,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_6_enemy"
                     }
                 ],
@@ -4534,7 +4846,8 @@
                         "x": 111,
                         "y": 175,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4555,8 +4868,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_7_enemy"
                     }
                 ],
@@ -4566,7 +4879,8 @@
                         "x": 94,
                         "y": 191,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4587,8 +4901,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_8_enemy"
                     }
                 ],
@@ -4598,7 +4912,8 @@
                         "x": 32,
                         "y": 220,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4619,8 +4934,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_9_enemy"
                     }
                 ],
@@ -4630,7 +4945,8 @@
                         "x": 85,
                         "y": 228,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4651,8 +4967,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "131_10_enemy"
                     }
                 ],
@@ -4662,7 +4978,8 @@
                         "x": 79,
                         "y": 221,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4683,8 +5000,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_1_enemy"
                     }
                 ],
@@ -4694,7 +5011,8 @@
                         "x": 144,
                         "y": 143,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4715,8 +5033,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_2_enemy"
                     }
                 ],
@@ -4726,7 +5044,8 @@
                         "x": 240,
                         "y": 146,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4747,8 +5066,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_3_enemy"
                     }
                 ],
@@ -4758,7 +5077,8 @@
                         "x": 192,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4779,8 +5099,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_4_enemy"
                     }
                 ],
@@ -4790,7 +5110,8 @@
                         "x": 170,
                         "y": 210,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4811,8 +5132,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_5_enemy"
                     }
                 ],
@@ -4822,7 +5143,8 @@
                         "x": 209,
                         "y": 210,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4843,8 +5165,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_6_enemy"
                     }
                 ],
@@ -4854,7 +5176,8 @@
                         "x": 164,
                         "y": 236,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4875,8 +5198,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "132_7_enemy"
                     }
                 ],
@@ -4886,7 +5209,8 @@
                         "x": 220,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4907,8 +5231,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_1_enemy"
                     }
                 ],
@@ -4918,7 +5242,8 @@
                         "x": 291,
                         "y": 185,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4939,8 +5264,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_2_enemy"
                     }
                 ],
@@ -4950,7 +5275,8 @@
                         "x": 294,
                         "y": 233,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -4971,8 +5297,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_3_enemy"
                     },
                     {
@@ -4983,7 +5309,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "133_3_enemy"
                     }
                 ],
@@ -4993,7 +5319,8 @@
                         "x": 336,
                         "y": 150,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5014,8 +5341,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_4_enemy"
                     },
                     {
@@ -5026,7 +5353,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "133_4_enemy"
                     }
                 ],
@@ -5036,7 +5363,8 @@
                         "x": 367,
                         "y": 149,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5057,8 +5385,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_5_enemy"
                     },
                     {
@@ -5069,7 +5397,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "133_5_enemy"
                     }
                 ],
@@ -5079,7 +5407,8 @@
                         "x": 350,
                         "y": 159,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5100,8 +5429,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_6_enemy"
                     },
                     {
@@ -5112,7 +5441,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "133_6_enemy"
                     }
                 ],
@@ -5122,7 +5451,8 @@
                         "x": 352,
                         "y": 169,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5143,8 +5473,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_7_enemy"
                     }
                 ],
@@ -5154,7 +5484,8 @@
                         "x": 275,
                         "y": 185,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5175,8 +5506,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_8_enemy"
                     }
                 ],
@@ -5186,7 +5517,8 @@
                         "x": 304,
                         "y": 228,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5207,8 +5539,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_9_enemy"
                     }
                 ],
@@ -5218,7 +5550,8 @@
                         "x": 352,
                         "y": 225,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5239,8 +5572,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "133_10_enemy"
                     }
                 ],
@@ -5250,7 +5583,8 @@
                         "x": 287,
                         "y": 241,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -5282,8 +5616,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "67_1_enemy"
                     }
                 ],
@@ -5293,7 +5627,8 @@
                         "x": 511,
                         "y": 27,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5314,8 +5649,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_1_enemy"
                     }
                 ],
@@ -5325,7 +5660,8 @@
                         "x": 556,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5346,8 +5682,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_2_enemy"
                     }
                 ],
@@ -5357,7 +5693,8 @@
                         "x": 573,
                         "y": 162,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5378,8 +5715,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_3_enemy"
                     }
                 ],
@@ -5389,7 +5726,8 @@
                         "x": 555,
                         "y": 179,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5410,8 +5748,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_4_enemy"
                     }
                 ],
@@ -5421,7 +5759,8 @@
                         "x": 564,
                         "y": 179,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5442,8 +5781,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_5_enemy"
                     }
                 ],
@@ -5453,7 +5792,8 @@
                         "x": 542,
                         "y": 187,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5474,8 +5814,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_6_enemy"
                     },
                     {
@@ -5486,7 +5826,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "83_6_enemy"
                     }
                 ],
@@ -5496,7 +5836,8 @@
                         "x": 479,
                         "y": 211,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5517,8 +5858,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_7_enemy"
                     },
                     {
@@ -5529,7 +5870,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "83_7_enemy"
                     }
                 ],
@@ -5539,7 +5880,8 @@
                         "x": 505,
                         "y": 212,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5560,8 +5902,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_8_enemy"
                     }
                 ],
@@ -5571,7 +5913,8 @@
                         "x": 572,
                         "y": 223,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5592,8 +5935,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_9_enemy"
                     },
                     {
@@ -5604,7 +5947,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "83_9_enemy"
                     }
                 ],
@@ -5614,7 +5957,8 @@
                         "x": 492,
                         "y": 226,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5635,8 +5979,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_10_enemy"
                     },
                     {
@@ -5647,7 +5991,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "83_10_enemy"
                     }
                 ],
@@ -5657,7 +6001,8 @@
                         "x": 482,
                         "y": 238,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5678,8 +6023,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_11_enemy"
                     },
                     {
@@ -5690,7 +6035,7 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_off, enemizer"
                         ],
-                        "clear_as_group": false, 
+                        "clear_as_group": false,
                         "hosted_item": "83_11_enemy"
                     }
                 ],
@@ -5700,7 +6045,8 @@
                         "x": 507,
                         "y": 238,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5721,8 +6067,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_12_enemy"
                     }
                 ],
@@ -5732,7 +6078,8 @@
                         "x": 566,
                         "y": 231,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5753,8 +6100,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "83_13_enemy"
                     }
                 ],
@@ -5764,7 +6111,8 @@
                         "x": 567,
                         "y": 240,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -5785,8 +6133,8 @@
                         "visibility_rules": [
                             "enemy_drop_shuffle_underworld"
                         ],
+                        "clear_as_group": false,
                         "item_count": 1,
-                        "clear_as_group": false, 
                         "hosted_item": "99_1_enemy"
                     }
                 ],
@@ -5796,7 +6144,8 @@
                         "x": 430,
                         "y": 224,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }

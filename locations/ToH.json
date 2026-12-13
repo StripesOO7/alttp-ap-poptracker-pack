@@ -26,7 +26,8 @@
                         "x": 35,
                         "y": 375,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -49,7 +50,8 @@
                         "x": 95,
                         "y": 380,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -72,7 +74,8 @@
                         "x": 190,
                         "y": 305,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -95,7 +98,8 @@
                         "x": 190,
                         "y": 210,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -118,7 +122,8 @@
                         "x": 190,
                         "y": 155,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -199,7 +204,8 @@
                         "x": 195,
                         "y": 70,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -260,7 +266,8 @@
                         "x": 161,
                         "y": 292,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -311,7 +318,8 @@
                         "x": 165,
                         "y": 360,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -362,7 +370,8 @@
                         "x": 221,
                         "y": 360,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -413,7 +422,8 @@
                         "x": 37,
                         "y": 354,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -464,7 +474,8 @@
                         "x": 33,
                         "y": 286,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -515,7 +526,8 @@
                         "x": 93,
                         "y": 218,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -566,7 +578,8 @@
                         "x": 113,
                         "y": 170,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -617,7 +630,8 @@
                         "x": 145,
                         "y": 170,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -668,7 +682,8 @@
                         "x": 241,
                         "y": 170,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -719,7 +734,8 @@
                         "x": 17,
                         "y": 33,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -770,7 +786,8 @@
                         "x": 109,
                         "y": 33,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -821,7 +838,8 @@
                         "x": 237,
                         "y": 33,
                         "size": 8,
-                        "shape": "diamond"
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -856,6 +874,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 33,
+                        "y": 193,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -889,6 +915,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 33,
+                        "y": 215,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             },
             {
@@ -922,6 +956,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 56,
+                        "y": 236,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -955,6 +997,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 73,
+                        "y": 236,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -988,6 +1038,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 56,
+                        "y": 307,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "east"
+                    }
                 ]
             },
             {
@@ -1021,6 +1079,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 73,
+                        "y": 307,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "west"
+                    }
                 ]
             },
             {
@@ -1054,6 +1120,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 96,
+                        "y": 329,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "south"
+                    }
                 ]
             },
             {
@@ -1087,6 +1161,14 @@
                     }
                 ],
                 "map_locations": [
+                    {
+                        "map": "ToH",
+                        "x": 96,
+                        "y": 350,
+                        "size": 8,
+                        "shape": "concave_kite",
+                        "orientation": "north"
+                    }
                 ]
             }
         ]
@@ -1127,7 +1209,8 @@
                         "x": 102,
                         "y": 54,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1158,7 +1241,8 @@
                         "x": 102,
                         "y": 58,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1189,7 +1273,8 @@
                         "x": 102,
                         "y": 62,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1220,7 +1305,8 @@
                         "x": 102,
                         "y": 66,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1251,7 +1337,8 @@
                         "x": 102,
                         "y": 70,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1282,7 +1369,8 @@
                         "x": 102,
                         "y": 74,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1313,7 +1401,8 @@
                         "x": 107,
                         "y": 54,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1344,7 +1433,8 @@
                         "x": 107,
                         "y": 58,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1375,7 +1465,8 @@
                         "x": 107,
                         "y": 62,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1406,7 +1497,8 @@
                         "x": 107,
                         "y": 66,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1437,7 +1529,8 @@
                         "x": 107,
                         "y": 70,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1468,7 +1561,8 @@
                         "x": 107,
                         "y": 74,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1499,7 +1593,8 @@
                         "x": 217,
                         "y": 216,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1530,7 +1625,8 @@
                         "x": 217,
                         "y": 220,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1561,7 +1657,8 @@
                         "x": 169,
                         "y": 220,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1592,7 +1689,8 @@
                         "x": 217,
                         "y": 224,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1623,7 +1721,8 @@
                         "x": 171,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1654,7 +1753,8 @@
                         "x": 175,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1685,7 +1785,8 @@
                         "x": 211,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1716,7 +1817,8 @@
                         "x": 215,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1747,7 +1849,8 @@
                         "x": 232,
                         "y": 207,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1778,7 +1881,8 @@
                         "x": 228,
                         "y": 207,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1809,7 +1913,8 @@
                         "x": 236,
                         "y": 207,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1840,7 +1945,8 @@
                         "x": 169,
                         "y": 224,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1871,7 +1977,8 @@
                         "x": 169,
                         "y": 216,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1902,7 +2009,8 @@
                         "x": 222,
                         "y": 187,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1933,7 +2041,8 @@
                         "x": 163,
                         "y": 189,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1964,7 +2073,8 @@
                         "x": 94,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1995,7 +2105,8 @@
                         "x": 98,
                         "y": 251,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2026,7 +2137,8 @@
                         "x": 14,
                         "y": 319,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2057,7 +2169,8 @@
                         "x": 19,
                         "y": 323,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2088,7 +2201,8 @@
                         "x": 42,
                         "y": 323,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2119,7 +2233,8 @@
                         "x": 34,
                         "y": 323,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2150,7 +2265,8 @@
                         "x": 26,
                         "y": 323,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2181,7 +2297,8 @@
                         "x": 19,
                         "y": 319,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2212,7 +2329,8 @@
                         "x": 79,
                         "y": 355,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2243,7 +2361,8 @@
                         "x": 115,
                         "y": 355,
                         "size": 6,
-                        "shape": "trapezoid"
+                        "shape": "trapezoid",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -2286,7 +2405,8 @@
                         "x": 29,
                         "y": 49,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2318,7 +2438,8 @@
                         "x": 70,
                         "y": 61,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2350,7 +2471,8 @@
                         "x": 26,
                         "y": 70,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2382,7 +2504,8 @@
                         "x": 81,
                         "y": 34,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2414,7 +2537,8 @@
                         "x": 48,
                         "y": 38,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2446,7 +2570,8 @@
                         "x": 28,
                         "y": 92,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2478,7 +2603,8 @@
                         "x": 65,
                         "y": 79,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2510,7 +2636,8 @@
                         "x": 42,
                         "y": 96,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2542,7 +2669,8 @@
                         "x": 91,
                         "y": 104,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2574,7 +2702,8 @@
                         "x": 225,
                         "y": 178,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2606,7 +2735,8 @@
                         "x": 226,
                         "y": 215,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2638,7 +2768,8 @@
                         "x": 238,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2670,7 +2801,8 @@
                         "x": 193,
                         "y": 223,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2702,7 +2834,8 @@
                         "x": 193,
                         "y": 164,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2734,7 +2867,8 @@
                         "x": 154,
                         "y": 194,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2766,7 +2900,8 @@
                         "x": 156,
                         "y": 220,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2798,7 +2933,8 @@
                         "x": 76,
                         "y": 165,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2830,7 +2966,8 @@
                         "x": 26,
                         "y": 166,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2862,7 +2999,8 @@
                         "x": 18,
                         "y": 176,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2894,7 +3032,8 @@
                         "x": 45,
                         "y": 184,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2926,7 +3065,8 @@
                         "x": 16,
                         "y": 220,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2958,7 +3098,8 @@
                         "x": 105,
                         "y": 226,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2990,7 +3131,8 @@
                         "x": 81,
                         "y": 226,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3022,7 +3164,8 @@
                         "x": 25,
                         "y": 238,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3054,7 +3197,8 @@
                         "x": 95,
                         "y": 238,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3086,7 +3230,8 @@
                         "x": 49,
                         "y": 248,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3118,7 +3263,8 @@
                         "x": 192,
                         "y": 321,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3150,7 +3296,8 @@
                         "x": 161,
                         "y": 314,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3182,7 +3329,8 @@
                         "x": 223,
                         "y": 315,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3214,7 +3362,8 @@
                         "x": 80,
                         "y": 295,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3246,7 +3395,8 @@
                         "x": 101,
                         "y": 303,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3278,7 +3428,8 @@
                         "x": 91,
                         "y": 317,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3310,7 +3461,8 @@
                         "x": 36,
                         "y": 377,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3342,7 +3494,8 @@
                         "x": 45,
                         "y": 364,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3374,7 +3527,8 @@
                         "x": 103,
                         "y": 369,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3406,7 +3560,8 @@
                         "x": 17,
                         "y": 381,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3438,7 +3593,8 @@
                         "x": 16,
                         "y": 356,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3470,7 +3626,8 @@
                         "x": 88,
                         "y": 385,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3502,7 +3659,8 @@
                         "x": 173,
                         "y": 297,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -3534,7 +3692,8 @@
                         "x": 213,
                         "y": 297,
                         "size": 6,
-                        "shape": "rect"
+                        "shape": "rect",
+                        "orientation": "north"
                     }
                 ]
             }
