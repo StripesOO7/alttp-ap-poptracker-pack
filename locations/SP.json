@@ -5523,8 +5523,8 @@
                         "x": 604,
                         "y": 88,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5556,8 +5556,8 @@
                         "x": 604,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5589,8 +5589,8 @@
                         "x": 604,
                         "y": 108,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5622,8 +5622,8 @@
                         "x": 581,
                         "y": 105,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5655,8 +5655,8 @@
                         "x": 541,
                         "y": 160,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5688,8 +5688,8 @@
                         "x": 569,
                         "y": 166,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5721,8 +5721,8 @@
                         "x": 621,
                         "y": 166,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5754,8 +5754,8 @@
                         "x": 364,
                         "y": 218,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5787,8 +5787,8 @@
                         "x": 279,
                         "y": 223,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5820,8 +5820,8 @@
                         "x": 297,
                         "y": 223,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5853,8 +5853,8 @@
                         "x": 287,
                         "y": 243,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5886,8 +5886,8 @@
                         "x": 293,
                         "y": 291,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5919,8 +5919,8 @@
                         "x": 345,
                         "y": 292,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5952,8 +5952,8 @@
                         "x": 356,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5985,8 +5985,8 @@
                         "x": 367,
                         "y": 298,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6010,17 +6010,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "40_1_enemy"
-                    },
-                    {
-                        "name": "Enemy #1 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|SP - Entrance Enemy #1"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "40_1_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6029,8 +6018,8 @@
                         "x": 608,
                         "y": 347,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6054,17 +6043,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "40_2_enemy"
-                    },
-                    {
-                        "name": "Enemy #2 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|SP - Entrance Enemy #2"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "40_2_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6073,8 +6051,8 @@
                         "x": 619,
                         "y": 359,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6098,17 +6076,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "40_3_enemy"
-                    },
-                    {
-                        "name": "Enemy #3 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|SP - Entrance Enemy #3"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "40_3_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6117,8 +6084,8 @@
                         "x": 607,
                         "y": 366,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6142,17 +6109,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "40_4_enemy"
-                    },
-                    {
-                        "name": "Enemy #4 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|SP - Entrance Enemy #4"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "40_4_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6161,8 +6117,8 @@
                         "x": 620,
                         "y": 374,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6186,17 +6142,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "40_5_enemy"
-                    },
-                    {
-                        "name": "Enemy #5 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|SP - Entrance Enemy #5"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "40_5_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6205,8 +6150,8 @@
                         "x": 609,
                         "y": 384,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6238,8 +6183,8 @@
                         "x": 64,
                         "y": 378,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6271,8 +6216,8 @@
                         "x": 64,
                         "y": 405,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6304,8 +6249,8 @@
                         "x": 62,
                         "y": 412,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6337,8 +6282,8 @@
                         "x": 101,
                         "y": 419,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6370,8 +6315,8 @@
                         "x": 14,
                         "y": 422,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6403,8 +6348,8 @@
                         "x": 78,
                         "y": 420,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6436,8 +6381,8 @@
                         "x": 96,
                         "y": 432,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6469,8 +6414,8 @@
                         "x": 236,
                         "y": 349,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6502,8 +6447,8 @@
                         "x": 207,
                         "y": 363,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6535,8 +6480,8 @@
                         "x": 232,
                         "y": 370,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6568,8 +6513,8 @@
                         "x": 151,
                         "y": 407,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6601,8 +6546,8 @@
                         "x": 211,
                         "y": 426,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6634,8 +6579,8 @@
                         "x": 233,
                         "y": 426,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6667,8 +6612,8 @@
                         "x": 213,
                         "y": 436,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6700,8 +6645,8 @@
                         "x": 238,
                         "y": 437,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6733,8 +6678,8 @@
                         "x": 302,
                         "y": 366,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6766,8 +6711,8 @@
                         "x": 348,
                         "y": 365,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6799,8 +6744,8 @@
                         "x": 343,
                         "y": 372,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6832,8 +6777,8 @@
                         "x": 337,
                         "y": 401,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6865,8 +6810,8 @@
                         "x": 295,
                         "y": 406,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6898,8 +6843,8 @@
                         "x": 320,
                         "y": 424,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6931,8 +6876,8 @@
                         "x": 428,
                         "y": 348,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6964,8 +6909,8 @@
                         "x": 477,
                         "y": 356,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6997,8 +6942,8 @@
                         "x": 496,
                         "y": 361,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7030,8 +6975,8 @@
                         "x": 426,
                         "y": 367,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7063,8 +7008,8 @@
                         "x": 471,
                         "y": 411,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7096,8 +7041,8 @@
                         "x": 491,
                         "y": 414,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7129,8 +7074,8 @@
                         "x": 466,
                         "y": 428,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7162,8 +7107,8 @@
                         "x": 474,
                         "y": 437,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7195,8 +7140,8 @@
                         "x": 559,
                         "y": 351,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7228,8 +7173,8 @@
                         "x": 543,
                         "y": 360,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7261,8 +7206,8 @@
                         "x": 561,
                         "y": 372,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7294,8 +7239,8 @@
                         "x": 561,
                         "y": 384,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7327,8 +7272,8 @@
                         "x": 542,
                         "y": 403,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7360,8 +7305,8 @@
                         "x": 562,
                         "y": 417,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7393,8 +7338,8 @@
                         "x": 547,
                         "y": 430,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7426,8 +7371,8 @@
                         "x": 337,
                         "y": 476,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7459,8 +7404,8 @@
                         "x": 296,
                         "y": 559,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7492,8 +7437,8 @@
                         "x": 346,
                         "y": 562,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7525,8 +7470,8 @@
                         "x": 61,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7558,8 +7503,8 @@
                         "x": 46,
                         "y": 236,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7591,8 +7536,8 @@
                         "x": 46,
                         "y": 254,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7624,8 +7569,8 @@
                         "x": 62,
                         "y": 254,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7657,8 +7602,8 @@
                         "x": 63,
                         "y": 263,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7690,8 +7635,8 @@
                         "x": 71,
                         "y": 279,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7723,8 +7668,8 @@
                         "x": 59,
                         "y": 285,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7756,8 +7701,8 @@
                         "x": 49,
                         "y": 291,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7789,8 +7734,8 @@
                         "x": 429,
                         "y": 88,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7822,8 +7767,8 @@
                         "x": 483,
                         "y": 86,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7855,8 +7800,8 @@
                         "x": 485,
                         "y": 94,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7888,8 +7833,8 @@
                         "x": 426,
                         "y": 154,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7921,8 +7866,8 @@
                         "x": 461,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7954,8 +7899,8 @@
                         "x": 487,
                         "y": 157,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7987,8 +7932,8 @@
                         "x": 433,
                         "y": 170,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8020,8 +7965,8 @@
                         "x": 457,
                         "y": 168,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8053,8 +7998,8 @@
                         "x": 487,
                         "y": 170,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8086,8 +8031,8 @@
                         "x": 423,
                         "y": 226,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8119,8 +8064,8 @@
                         "x": 421,
                         "y": 253,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8152,8 +8097,8 @@
                         "x": 422,
                         "y": 292,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8185,8 +8130,8 @@
                         "x": 502,
                         "y": 292,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -8218,8 +8163,8 @@
                         "x": 493,
                         "y": 307,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             }

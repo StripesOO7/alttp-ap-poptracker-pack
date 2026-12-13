@@ -4881,8 +4881,8 @@
                         "x": 289,
                         "y": 290,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -4914,8 +4914,8 @@
                         "x": 52,
                         "y": 165,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -4947,8 +4947,8 @@
                         "x": 70,
                         "y": 187,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -4980,8 +4980,8 @@
                         "x": 745,
                         "y": 35,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5013,8 +5013,8 @@
                         "x": 798,
                         "y": 35,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5046,8 +5046,8 @@
                         "x": 816,
                         "y": 45,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5071,17 +5071,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_4_enemy"
-                    },
-                    {
-                        "name": "Enemy #5 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #5"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_4_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5090,8 +5079,8 @@
                         "x": 737,
                         "y": 88,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5115,17 +5104,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_5_enemy"
-                    },
-                    {
-                        "name": "Enemy #6 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #6"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_5_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5134,8 +5112,8 @@
                         "x": 755,
                         "y": 88,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5159,17 +5137,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_6_enemy"
-                    },
-                    {
-                        "name": "Enemy #7 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #7"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_6_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5178,8 +5145,8 @@
                         "x": 743,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5203,17 +5170,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_7_enemy"
-                    },
-                    {
-                        "name": "Enemy #8 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #8"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_7_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5222,8 +5178,8 @@
                         "x": 749,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5247,17 +5203,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_8_enemy"
-                    },
-                    {
-                        "name": "Enemy #9 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #9"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_8_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5266,8 +5211,8 @@
                         "x": 735,
                         "y": 109,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5291,17 +5236,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "11_9_enemy"
-                    },
-                    {
-                        "name": "Enemy #10 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Turtle Party Enemy #10"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "11_9_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5310,8 +5244,8 @@
                         "x": 754,
                         "y": 109,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5343,8 +5277,8 @@
                         "x": 478,
                         "y": 146,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5376,8 +5310,8 @@
                         "x": 501,
                         "y": 170,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5409,8 +5343,8 @@
                         "x": 485,
                         "y": 185,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5442,8 +5376,8 @@
                         "x": 477,
                         "y": 218,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5475,8 +5409,8 @@
                         "x": 554,
                         "y": 164,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5508,8 +5442,8 @@
                         "x": 606,
                         "y": 152,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5541,8 +5475,8 @@
                         "x": 631,
                         "y": 153,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5574,8 +5508,8 @@
                         "x": 607,
                         "y": 175,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5607,8 +5541,8 @@
                         "x": 630,
                         "y": 175,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5640,8 +5574,8 @@
                         "x": 554,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5673,8 +5607,8 @@
                         "x": 614,
                         "y": 215,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5706,8 +5640,8 @@
                         "x": 625,
                         "y": 223,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5739,8 +5673,8 @@
                         "x": 614,
                         "y": 228,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5772,8 +5706,8 @@
                         "x": 623,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5805,8 +5739,8 @@
                         "x": 727,
                         "y": 178,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5830,17 +5764,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "27_2_enemy"
-                    },
-                    {
-                        "name": "Enemy #4 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 2 Enemy #4"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "27_2_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5849,8 +5772,8 @@
                         "x": 745,
                         "y": 219,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5874,17 +5797,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "27_3_enemy"
-                    },
-                    {
-                        "name": "Enemy #5 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 2 Enemy #5"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "27_3_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5893,8 +5805,8 @@
                         "x": 731,
                         "y": 235,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5918,17 +5830,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "27_4_enemy"
-                    },
-                    {
-                        "name": "Enemy #6 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 2 Enemy #6"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "27_4_enemy"
                     }
                 ],
                 "map_locations": [
@@ -5937,8 +5838,8 @@
                         "x": 756,
                         "y": 236,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -5970,8 +5871,8 @@
                         "x": 588,
                         "y": 321,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6002,8 +5903,8 @@
                         "x": 588,
                         "y": 352,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6035,8 +5936,8 @@
                         "x": 579,
                         "y": 293,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6068,8 +5969,8 @@
                         "x": 541,
                         "y": 308,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6101,8 +6002,8 @@
                         "x": 588,
                         "y": 309,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6134,8 +6035,8 @@
                         "x": 579,
                         "y": 323,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6167,8 +6068,8 @@
                         "x": 599,
                         "y": 316,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6200,8 +6101,8 @@
                         "x": 599,
                         "y": 328,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6233,8 +6134,8 @@
                         "x": 744,
                         "y": 348,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6266,8 +6167,8 @@
                         "x": 807,
                         "y": 353,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6299,8 +6200,8 @@
                         "x": 815,
                         "y": 357,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6332,8 +6233,8 @@
                         "x": 734,
                         "y": 357,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6365,8 +6266,8 @@
                         "x": 756,
                         "y": 360,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6398,8 +6299,8 @@
                         "x": 802,
                         "y": 359,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6431,8 +6332,8 @@
                         "x": 160,
                         "y": 193,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6464,8 +6365,8 @@
                         "x": 224,
                         "y": 194,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6497,8 +6398,8 @@
                         "x": 155,
                         "y": 208,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6530,8 +6431,8 @@
                         "x": 180,
                         "y": 207,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6563,8 +6464,8 @@
                         "x": 209,
                         "y": 210,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6596,8 +6497,8 @@
                         "x": 192,
                         "y": 218,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6629,8 +6530,8 @@
                         "x": 332,
                         "y": 153,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6662,8 +6563,8 @@
                         "x": 352,
                         "y": 159,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6695,8 +6596,8 @@
                         "x": 370,
                         "y": 181,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6728,8 +6629,8 @@
                         "x": 346,
                         "y": 184,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6761,8 +6662,8 @@
                         "x": 332,
                         "y": 205,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6794,8 +6695,8 @@
                         "x": 356,
                         "y": 217,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6827,8 +6728,8 @@
                         "x": 372,
                         "y": 234,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6860,8 +6761,8 @@
                         "x": 193,
                         "y": 280,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6893,8 +6794,8 @@
                         "x": 162,
                         "y": 289,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6926,8 +6827,8 @@
                         "x": 232,
                         "y": 302,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -6951,17 +6852,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "75_1_enemy"
-                    },
-                    {
-                        "name": "Enemy #1 Enemizer Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 1 Enemy #1"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "75_1_enemy"
                     }
                 ],
                 "map_locations": [
@@ -6970,8 +6860,8 @@
                         "x": 352,
                         "y": 280,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7003,8 +6893,8 @@
                         "x": 409,
                         "y": 280,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7036,8 +6926,8 @@
                         "x": 430,
                         "y": 299,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7061,17 +6951,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "75_4_enemy"
-                    },
-                    {
-                        "name": "Enemy #4 Enemizer Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 1 Enemy #4"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "75_4_enemy"
                     }
                 ],
                 "map_locations": [
@@ -7080,8 +6959,8 @@
                         "x": 338,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7105,18 +6984,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "75_5_enemy"
-                    },
-                    {
-                        "name": "Enemy #5 Enemizer Enemizer",
-                        "access_rules": [
-                            "^$CanReach|PoD - Mimics 1 Enemy #5"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "item_count": 1,
-                        "hosted_item": "75_5_enemy"
                     }
                 ],
                 "map_locations": [
@@ -7125,8 +6992,8 @@
                         "x": 366,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7158,8 +7025,8 @@
                         "x": 380,
                         "y": 354,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7191,8 +7058,8 @@
                         "x": 365,
                         "y": 357,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7224,8 +7091,8 @@
                         "x": 398,
                         "y": 358,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7257,8 +7124,8 @@
                         "x": 679,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7290,8 +7157,8 @@
                         "x": 686,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7323,8 +7190,8 @@
                         "x": 666,
                         "y": 180,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7356,8 +7223,8 @@
                         "x": 697,
                         "y": 186,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7389,8 +7256,8 @@
                         "x": 679,
                         "y": 197,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -7422,8 +7289,8 @@
                         "x": 686,
                         "y": 197,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             }

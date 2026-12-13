@@ -1729,8 +1729,8 @@
                         "x": 311,
                         "y": 228,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1762,8 +1762,8 @@
                         "x": 303,
                         "y": 280,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1795,8 +1795,8 @@
                         "x": 375,
                         "y": 282,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1828,8 +1828,8 @@
                         "x": 384,
                         "y": 291,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1861,8 +1861,8 @@
                         "x": 373,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1894,8 +1894,8 @@
                         "x": 362,
                         "y": 296,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1919,17 +1919,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_1_enemy"
-                    },
-                    {
-                        "name": "Enemy #1 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Guards Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_1_enemy"
                     }
                 ],
                 "map_locations": [
@@ -1938,8 +1927,8 @@
                         "x": 148,
                         "y": 220,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -1963,17 +1952,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_2_enemy"
-                    },
-                    {
-                        "name": "Enemy #2 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Spears Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_2_enemy"
                     }
                 ],
                 "map_locations": [
@@ -1982,8 +1960,8 @@
                         "x": 221,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2007,17 +1985,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_3_enemy"
-                    },
-                    {
-                        "name": "Enemy #3 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Spears Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_3_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2026,8 +1993,8 @@
                         "x": 228,
                         "y": 222,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2051,17 +2018,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_4_enemy"
-                    },
-                    {
-                        "name": "Enemy #4 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Spears Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_4_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2070,8 +2026,8 @@
                         "x": 217,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2095,17 +2051,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_5_enemy"
-                    },
-                    {
-                        "name": "Enemy #5 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Spears Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_5_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2114,8 +2059,8 @@
                         "x": 235,
                         "y": 237,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2139,17 +2084,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_6_enemy"
-                    },
-                    {
-                        "name": "Enemy #6 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Red Guards Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_6_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2158,8 +2092,8 @@
                         "x": 149,
                         "y": 241,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2191,8 +2125,8 @@
                         "x": 214,
                         "y": 278,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2216,17 +2150,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_8_enemy"
-                    },
-                    {
-                        "name": "Enemy #8 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Circle of Pots Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_8_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2235,8 +2158,8 @@
                         "x": 152,
                         "y": 283,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2260,17 +2183,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_9_enemy"
-                    },
-                    {
-                        "name": "Enemy #9 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Circle of Pots Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_9_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2279,8 +2191,8 @@
                         "x": 169,
                         "y": 284,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2304,17 +2216,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "176_10_enemy"
-                    },
-                    {
-                        "name": "Enemy #10 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Circle of Pots Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "176_10_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2323,8 +2224,8 @@
                         "x": 169,
                         "y": 295,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2356,8 +2257,8 @@
                         "x": 235,
                         "y": 301,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2389,8 +2290,8 @@
                         "x": 214,
                         "y": 301,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2414,17 +2315,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "192_1_enemy"
-                    },
-                    {
-                        "name": "Enemy #1 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Dark Archers Enemy #1"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "192_1_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2433,8 +2323,8 @@
                         "x": 212,
                         "y": 108,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2458,18 +2348,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "192_2_enemy"
-                    },
-                    {
-                        "name": "Enemy #2 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Dark Archers Enemy #2"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "item_count": 1,
-                        "hosted_item": "192_2_enemy"
                     }
                 ],
                 "map_locations": [
@@ -2478,8 +2356,8 @@
                         "x": 237,
                         "y": 108,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2511,8 +2389,8 @@
                         "x": 149,
                         "y": 97,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2544,8 +2422,8 @@
                         "x": 166,
                         "y": 125,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2577,8 +2455,8 @@
                         "x": 145,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2610,8 +2488,8 @@
                         "x": 212,
                         "y": 173,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2643,8 +2521,8 @@
                         "x": 234,
                         "y": 173,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2676,8 +2554,8 @@
                         "x": 45,
                         "y": 84,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2709,8 +2587,8 @@
                         "x": 33,
                         "y": 96,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2742,8 +2620,8 @@
                         "x": 95,
                         "y": 95,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2775,8 +2653,8 @@
                         "x": 84,
                         "y": 100,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2808,8 +2686,8 @@
                         "x": 37,
                         "y": 114,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2841,8 +2719,8 @@
                         "x": 33,
                         "y": 126,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2874,8 +2752,8 @@
                         "x": 15,
                         "y": 136,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2907,8 +2785,8 @@
                         "x": 40,
                         "y": 147,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2940,8 +2818,8 @@
                         "x": 105,
                         "y": 156,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -2973,8 +2851,8 @@
                         "x": 33,
                         "y": 172,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -3006,8 +2884,8 @@
                         "x": 105,
                         "y": 174,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -3031,17 +2909,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "224_1_enemy"
-                    },
-                    {
-                        "name": "Enemy #1 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Gold Knights Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "224_1_enemy"
                     }
                 ],
                 "map_locations": [
@@ -3050,8 +2917,8 @@
                         "x": 20,
                         "y": 216,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -3075,17 +2942,6 @@
                         "clear_as_group": false,
                         "item_count": 1,
                         "hosted_item": "224_2_enemy"
-                    },
-                    {
-                        "name": "Enemy #2 Enemizer",
-                        "access_rules": [
-                            "^$CanReach|AT - Gold Knights Enemy #Enemizer"
-                        ],
-                        "visibility_rules": [
-                            "enemy_drop_shuffle_off, enemizer"
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "224_2_enemy"
                     }
                 ],
                 "map_locations": [
@@ -3094,8 +2950,8 @@
                         "x": 43,
                         "y": 216,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -3127,8 +2983,8 @@
                         "x": 108,
                         "y": 218,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -3160,8 +3016,8 @@
                         "x": 108,
                         "y": 229,
                         "size": 6,
-                        "shape": "rect",
-                        "orientation": "north"
+                        "shape": "triangle",
+                        "orientation": "south"
                     }
                 ]
             }
