@@ -223,7 +223,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "224_2NN_doortype",
+                        "hosted_item": "224_2N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -239,19 +239,19 @@
                 ]
             },
             {
-                "name": "AT dark maze 2N door",
+                "name": "AT Lone Statue 2N door",
                 "access_rules": [],
                 "sections": [
                     {
-                        "name": "AT Dark Maze 2N Door",
+                        "name": "AT Lone Statue 2N Door",
                         "access_rules": [
-                            "^$CanReach|AT_dark_maze_2N_door"
+                            "^$CanReach|AT_lone_statue_2N"
                         ],
                         "visibility_rules": [
                             "doors_enabled"
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "from_AT_dark_maze_2N_door",
+                        "hosted_item": "from_AT_lone_statue_2N_door",
                         "item_size": 128
                     },
                     {
@@ -655,19 +655,19 @@
                 ]
             },
             {
-                "name": "AT Antechamber 2S Door",
+                "name": "AT Antechamber 3S Door",
                 "access_rules": [],
                 "sections": [
                     {
-                        "name": "AT Antechamber 2S Door",
+                        "name": "AT Antechamber 3S Door",
                         "access_rules": [
-                            "^$CanReach|AT_antechamber_2S_door"
+                            "^$CanReach|AT_antechamber_3S_door"
                         ],
                         "visibility_rules": [
                             "doors_enabled"
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "from_AT_antechamber_2S_door",
+                        "hosted_item": "from_AT_antechamber_3S_door",
                         "item_size": 128
                     },
                     {
@@ -679,7 +679,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "48_2_doorpuzzle",
+                        "hosted_item": "48_3_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -691,7 +691,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "48_2S_doortype",
+                        "hosted_item": "48_3S_doortype",
                         "item_size": 128
                     }
                 ],
@@ -851,7 +851,7 @@
                 ]
             },
             {
-                "name": "AT 48 2N",
+                "name": "AT 48 3N",
                 "access_rules": [],
                 "sections": [
                     {
@@ -863,7 +863,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "48_2_doorpuzzle",
+                        "hosted_item": "48_3_doorpuzzle",
                         "item_size": 128
                     },
                     {
@@ -875,7 +875,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "48_2N_doortype",
+                        "hosted_item": "48_3N_doortype",
                         "item_size": 128
                     }
                 ],
@@ -915,7 +915,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "64_13E_doortype",
+                        "hosted_item": "64_3E_doortype",
                         "item_size": 128
                     }
                 ],
@@ -931,7 +931,7 @@
                 ]
             },
             {
-                "name": "AT 64 3W",
+                "name": "AT 64 4W",
                 "access_rules": [],
                 "sections": [
                     {

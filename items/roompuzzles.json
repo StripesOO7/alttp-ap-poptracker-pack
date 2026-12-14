@@ -847,7 +847,7 @@
         "stages": [
             {
                 "img": "images/entrances/doorpuzzles/unknown.png",
-                "codes": "116_13_doorpuzzle"
+                "codes": "116_12_doorpuzzle"
             },
             {
                 "img": "images/entrances/doorpuzzles/killall.png"
@@ -865,7 +865,7 @@
                 "img": "images/entrances/doorpuzzles/lighttorch.png"
             }
         ],
-        "name": "116_13 - Doorpuzzle"
+        "name": "116_12 - Doorpuzzle"
     },
     {
         "type": "progressive",
@@ -875,7 +875,7 @@
         "stages": [
             {
                 "img": "images/entrances/doorpuzzles/unknown.png",
-                "codes": "116_24_doorpuzzle"
+                "codes": "116_34_doorpuzzle"
             },
             {
                 "img": "images/entrances/doorpuzzles/killall.png"
@@ -893,7 +893,7 @@
                 "img": "images/entrances/doorpuzzles/lighttorch.png"
             }
         ],
-        "name": "116_24 - Doorpuzzle"
+        "name": "116_34 - Doorpuzzle"
     },
     {
         "type": "progressive",
@@ -1482,6 +1482,34 @@
             }
         ],
         "name": "184_24 - Doorpuzzle"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doorpuzzles/unknown.png",
+                "codes": "185_0_doorpuzzle"
+            },
+            {
+                "img": "images/entrances/doorpuzzles/killall.png"
+            },
+            {
+                "img": "images/entrances/doorpuzzles/interact.png"
+            },
+            {
+                "img": "images/entrances/doorpuzzles/holdswitch.png"
+            },
+            {
+                "img": "images/entrances/doorpuzzles/pushblock.png"
+            },
+            {
+                "img": "images/entrances/doorpuzzles/lighttorch.png"
+            }
+        ],
+        "name": "185_0 - Doorpuzzle"
     },
     {
         "type": "progressive",
@@ -5327,7 +5355,7 @@
         "stages": [
             {
                 "img": "images/entrances/doorpuzzles/unknown.png",
-                "codes": "6_4_doorpuzzle"
+                "codes": "6_3_doorpuzzle"
             },
             {
                 "img": "images/entrances/doorpuzzles/killall.png"
@@ -5345,7 +5373,7 @@
                 "img": "images/entrances/doorpuzzles/lighttorch.png"
             }
         ],
-        "name": "6_4 - Doorpuzzle"
+        "name": "6_3 - Doorpuzzle"
     },
     {
         "type": "progressive",
