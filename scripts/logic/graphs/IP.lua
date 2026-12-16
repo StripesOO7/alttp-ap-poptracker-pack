@@ -135,8 +135,8 @@ IP_entrance_inside:connect_two_ways(IP_freezor_entrance, function() return CanIn
 IP_freezor_entrance:connect_one_way("IP - Lobby Enemy #1", function() return CanKill("14_1_enemy") end)
 
 IP_freezor_entrance:connect_two_ways(IP_jelly_room,
-    function (keys, Current_Dungeon) return CheckDoor("14_4W_doortype", "14_4", IP_Enemies["14_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("14_3E_doortype", "14_3", IP_Enemies["14_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("14_4W_doortype", "14_4", IP_Enemies["14_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("14_3E_doortype", "14_3", IP_Enemies["14_3"], false, keys) end
 )
 -- , function()
 --     return ANY(
@@ -154,8 +154,8 @@ IP_jelly_room:connect_one_way("IP - Jelly Key Enemy #3", function() return CanKi
 
 IP_jelly_room:connect_two_ways(IP_jelly_room_3N_door)
 IP_jelly_room_3N_door:connect_two_ways_entrance("", IP_floor_switch_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("14_3N_doortype", "14_3", IP_Enemies["14_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("30_3N_doortype", "30_3", IP_Enemies["30_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("14_3N_doortype", "14_3", IP_Enemies["14_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("30_3N_doortype", "30_3", IP_Enemies["30_3"], false, keys) end
 )
 IP_floor_switch_3N_door:connect_two_ways(IP_floor_switch)
 
@@ -163,17 +163,17 @@ IP_floor_switch:connect_one_way("IP - Floor Switch Enemy #6", function() return 
 IP_floor_switch:connect_one_way("IP - Floor Switch Enemy #7", function() return CanKill("30_6_enemy") end)
 
 IP_floor_switch:connect_two_ways(IP_push_cross,
-    function (keys, Current_Dungeon) return CheckDoor("30_3E_doortype", "30_3", IP_Enemies["30_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("30_4W_doortype", "30_4", IP_Enemies["30_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("30_3E_doortype", "30_3", IP_Enemies["30_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("30_4W_doortype", "30_4", IP_Enemies["30_4"], false, keys) end
 )
 IP_push_cross:connect_two_ways(IP_push_cross_4S_door)
 IP_push_cross_4S_door:connect_two_ways_entrance("", IP_compass_room_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("30_4S_doortype", "30_4", IP_Enemies["30_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("46_2N_doortype", "46_2", IP_Enemies["46_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("30_4S_doortype", "30_4", IP_Enemies["30_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("46_2N_doortype", "46_2", IP_Enemies["46_2"], false, keys) end
 )
 IP_compass_room_2N_door:connect_two_ways(IP_compass_room)
 
-IP_compass_room:connect_one_way("IP - Compass Chest", function() return CanKill(IP_Enemies["46_2"]) end)
+IP_compass_room:connect_one_way("IP - Compass Chest", function() return CanKill(IP_Enemies["46_2"]) end, keys)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #1", function() return CanKill("46_1_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #2", function() return CanKill("46_2_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #3", function() return CanKill("46_3_enemy") end)
@@ -183,8 +183,8 @@ IP_compass_room:connect_one_way("IP - Compass Room Enemy #6", function() return 
 
 IP_push_cross:connect_two_ways(IP_push_cross_4E_door)
 IP_push_cross_4E_door:connect_two_ways_entrance("", IP_sliding_switch_room_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("30_4W_doortype", "30_4", IP_Enemies["30_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("31_3E_doortype", "31_3", IP_Enemies["31_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("30_4W_doortype", "30_4", IP_Enemies["30_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("31_3E_doortype", "31_3", IP_Enemies["31_3"], false, keys) end
 )
 IP_sliding_switch_room_3W_door:connect_two_ways(IP_sliding_switch_room)
 
@@ -200,13 +200,13 @@ IP_sliding_switch_room:connect_one_way("IP - Pengator Switch Enemy #7", function
 IP_sliding_switch_room:connect_one_way("IP - Pengator Switch Enemy #8", function() return CanKill("31_8_enemy") end)
 
 IP_sliding_switch_room:connect_two_ways(IP_big_key_room_left,
-    function (keys, Current_Dungeon) return CheckDoor("31_3E_doortype", "31_3", IP_Enemies["31_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("31_4W_doortype", "31_4", IP_Enemies["31_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("31_3E_doortype", "31_3", IP_Enemies["31_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("31_4W_doortype", "31_4", IP_Enemies["31_4"], false, keys) end
 )
 
 IP_push_cross:connect_two_ways(IP_bomb_dropdown,
-    function (keys, Current_Dungeon) return CheckDoor("30_4N_doortype", "30_4", IP_Enemies["30_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("30_2S_doortype", "30_2", IP_Enemies["30_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("30_4N_doortype", "30_4", IP_Enemies["30_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("30_2S_doortype", "30_2", IP_Enemies["30_2"], false, keys) end
 )
 
 IP_bomb_dropdown:connect_one_way("IP - Bomb Drop Pot #1")
@@ -225,8 +225,8 @@ IP_Stalfos_trap:connect_one_way("IP - Stalfos Hint Enemy #2", function() return 
 IP_Stalfos_trap:connect_one_way("IP - Stalfos Hint Enemy #3", function() return CanKill("62_2_enemy") end)
 
 IP_Stalfos_trap:connect_two_ways_stuck(IP_conveyor_room,
-    function (keys, Current_Dungeon) return CheckDoor("62_2S_doortype", "62_2", IP_Enemies["62_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("62_4N_doortype", "62_34", IP_Enemies["62_34"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("62_2S_doortype", "62_2", IP_Enemies["62_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("62_4N_doortype", "62_34", IP_Enemies["62_34"], false, keys) end
 )
 
 IP_conveyor_room:connect_one_way("IP - Conveyor Key Drop", function() return CanKill("62_8_enemy") end)
@@ -240,8 +240,8 @@ IP_conveyor_room:connect_one_way("IP - Conveyor Enemy #12", function() return Ca
 
 IP_conveyor_room:connect_two_ways(IP_conveyor_room_3S_door)
 IP_conveyor_room_3S_door:connect_two_ways_entrance("", IP_firebar_or_bomb_jump_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("62_3S_doortype", "62_34", IP_Enemies["62_34"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("78_1N_doortype", "78_1", IP_Enemies["78_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("62_3S_doortype", "62_34", IP_Enemies["62_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("78_1N_doortype", "78_1", IP_Enemies["78_1"], false, keys) end
 )
 IP_firebar_or_bomb_jump_1N_door:connect_two_ways(IP_firebar_or_bomb_jump)
 
@@ -252,8 +252,8 @@ IP_firebar_or_bomb_jump:connect_one_way("IP - Bomb Jump Catwalk Pot #1")
 IP_firebar_or_bomb_jump:connect_one_way("IP - Bomb Jump Catwalk Enemy #4", function() return CanKill("78_4_enemy") end)
 
 IP_firebar_or_bomb_jump:connect_two_ways(IP_narrow_corridor,
-    function (keys, Current_Dungeon) return CheckDoor("78_1E_doortype", "78_1", IP_Enemies["78_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("78_2W_doortype", "78_2", IP_Enemies["78_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("78_1E_doortype", "78_1", IP_Enemies["78_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("78_2W_doortype", "78_2", IP_Enemies["78_2"], false, keys) end
 )
 
 IP_narrow_corridor:connect_one_way("IP - Narrow Corridor Pot #5")
@@ -263,8 +263,8 @@ IP_narrow_corridor:connect_one_way("IP - Narrow Corridor Enemy #3", function() r
 
 IP_narrow_corridor:connect_two_ways(IP_narrow_corridor_2N_door)
 IP_narrow_corridor_2N_door:connect_two_ways_entrance("", IP_sliding_penguins_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("78_2N_doortype", "78_2", IP_Enemies["78_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("78_2N_doortype", "78_2", IP_Enemies["78_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false, keys) end
 )
 IP_sliding_penguins_2N_door:connect_two_ways(IP_sliding_penguins)
 
@@ -277,16 +277,16 @@ IP_sliding_penguins:connect_one_way("IP - Pengator Trap Enemy #5", function() re
 IP_sliding_penguins:connect_two_ways(IP_sliding_penguins_N_door)
 
 IP_sliding_penguins_N_door:connect_two_ways_entrance("", IP_spike_cross_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("94_4S_doortype", "94_4", IP_Enemies["94_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("94_4S_doortype", "94_4", IP_Enemies["94_4"], false, keys) end
 )
 IP_spike_cross_4S_door:connect_two_ways(IP_spike_cross)
 
 -- IP_spike_cross:connect_one_way("IP - Spike Cross Enemy #4", function() return CanKill("") end)
 
 IP_spike_cross:connect_one_way(IP_falling_floor,
-    function (keys, Current_Dungeon) return CheckDoor("94_4N_doortype", "94_4", IP_Enemies["94_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("94_2S_doortype", "94_2", IP_Enemies["94_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("94_4N_doortype", "94_4", IP_Enemies["94_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("94_2S_doortype", "94_2", IP_Enemies["94_2"], false, keys) end
 )
 
 IP_falling_floor:connect_one_way("IP - Falling Square Pot #1")
@@ -299,16 +299,16 @@ IP_falling_floor:connect_one_way("IP - Falling Square Enemy #3", function() retu
 IP_falling_floor:connect_one_way(IP_ice_hallway)
 
 IP_spike_cross:connect_two_ways(IP_sliding_firebar,
-    function (keys, Current_Dungeon) return CheckDoor("94_4W_doortype", "94_4", IP_Enemies["94_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("94_3E_doortype", "94_3", IP_Enemies["94_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("94_4W_doortype", "94_4", IP_Enemies["94_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("94_3E_doortype", "94_3", IP_Enemies["94_3"], false, keys) end
 )
 
 IP_sliding_firebar:connect_one_way("IP - Firebar Enemy #5", function() return CanKill("94_4_enemy") end)
 
 IP_sliding_firebar:connect_two_ways(IP_sliding_firebar_3S_door)
 IP_sliding_firebar_3S_door:connect_two_ways_entrance("", IP_freezor_room_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("94_3S_doortype", "94_3", IP_Enemies["94_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("126_3N_doortype", "126_3", IP_Enemies["126_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("94_3S_doortype", "94_3", IP_Enemies["94_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("126_3N_doortype", "126_3", IP_Enemies["126_3"], false, keys) end
 )
 IP_freezor_room_3N_door:connect_two_ways(IP_freezor_room)
 
@@ -331,8 +331,8 @@ IP_big_chest_room_left:connect_one_way("IP - Big Chest", function() return Has("
 
 IP_big_chest_room_left:connect_two_ways_stuck(IP_big_chest_room_right, nil, function() return Has("hookshot") end)
 IP_big_chest_room_right:connect_two_ways(IP_crystal_switch_left,
-    function (keys, Current_Dungeon) return CheckDoor("158_3E_doortype", "158_3", IP_Enemies["158_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("158_4W_doortype", "158_4", IP_Enemies["158_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("158_3E_doortype", "158_3", IP_Enemies["158_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("158_4W_doortype", "158_4", IP_Enemies["158_4"], false, keys) end
 )
 
 IP_crystal_switch_left:connect_one_way("IP - Crystal Left Enemy #5", function() return CanKill("158_5_enemy") end)
@@ -348,8 +348,8 @@ IP_pre_boss_hold_switch:connect_one_way("IP - Switch Room Enemy #6", function() 
 IP_pre_boss_hold_switch:connect_one_way("IP - Switch Room Enemy #7", function() return CanKill("190_7_enemy") end)
 
 IP_pre_boss_hold_switch:connect_two_ways(IP_anti_fairy_2_pots,
-    function (keys, Current_Dungeon) return CheckDoor("190_4N_doortype", "190_4", IP_Enemies["190_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("190_2S_doortype", "190_2", IP_Enemies["190_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("190_4N_doortype", "190_4", IP_Enemies["190_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("190_2S_doortype", "190_2", IP_Enemies["190_2"], false, keys) end
 )
 
 IP_pre_boss_refill:connect_one_way("IP - Refill Pot #1")
@@ -364,8 +364,8 @@ IP_anti_fairy_2_pots:connect_one_way("IP - Anti-Fairy Enemy #1", function() retu
 
 IP_anti_fairy_2_pots:connect_two_ways(IP_anti_fairy_2_pots_2N_door)
 IP_anti_fairy_2_pots_2N_door:connect_two_ways_entrance("", IP_backwards_room_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("190_2N_doortype", "190_2", IP_Enemies["190_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("158_2N_doortype", "158_2", IP_Enemies["158_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("190_2N_doortype", "190_2", IP_Enemies["190_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("158_2N_doortype", "158_2", IP_Enemies["158_2"], false, keys) end
 )
 IP_backwards_room_2N_door:connect_two_ways(IP_backwards_room)
 
@@ -375,8 +375,8 @@ IP_backwards_room:connect_one_way("IP - Backwards Room Enemy #3", function() ret
 IP_backwards_room:connect_one_way("IP - Backwards Room Enemy #4", function() return CanKill("158_4_enemy") end)
 
 IP_backwards_room:connect_two_ways_stuck(IP_crystal_switch_right,
-    function (keys, Current_Dungeon) return CheckDoor("158_2S_doortype", "158_2", IP_Enemies["158_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("158_4N_doortype", "158_4", IP_Enemies["158_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("158_2S_doortype", "158_2", IP_Enemies["158_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("158_4N_doortype", "158_4", IP_Enemies["158_4"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     if Tracker:FindObjectForCode("hookshot").Active then
@@ -401,8 +401,8 @@ IP_fairy_dropdown:connect_one_way(IP_anti_fairy_2_pots)
 
 IP_pre_boss_hold_switch:connect_two_ways(IP_pre_boss_hold_switch_4E_door)
 IP_pre_boss_hold_switch_4E_door:connect_two_ways_entrance("", IP_pre_boss_refill_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("190_4E_doortype", "190_4", IP_Enemies["190_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("191_3W_doortype", "191_3", IP_Enemies["191_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("190_4E_doortype", "190_4", IP_Enemies["190_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("191_3W_doortype", "191_3", IP_Enemies["191_3"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     if Tracker:FindObjectForCode("hookshot").Active then
@@ -421,16 +421,16 @@ IP_pre_boss_refill_3W_door:connect_two_ways(IP_pre_boss_refill)
 
 IP_pre_boss_hold_switch:connect_two_ways(IP_pre_boss_hold_switch_4E_door)
 IP_pre_boss_hold_switch_4E_door:connect_two_ways_entrance("", IP_boss_antechamber_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("190_4S_doortype", "190_4", IP_Enemies["190_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("206_2N_doortype", "206_2", IP_Enemies["206_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("190_4S_doortype", "190_4", IP_Enemies["190_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("206_2N_doortype", "206_2", IP_Enemies["206_2"], false, keys) end
 )
 IP_boss_antechamber_2N_door:connect_two_ways(IP_boss_antechamber)
 
 IP_crystal_switch_left:connect_two_ways(IP_crystal_switch_right)
 IP_crystal_switch_right:connect_two_ways(IP_crystal_switch_right_4E_door)
 IP_crystal_switch_right_4E_door:connect_two_ways_entrance("", IP_many_pots_room_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("158_4E_doortype", "158_4", IP_Enemies["158_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("159_3W_doortype", "159_3", IP_Enemies["159_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("158_4E_doortype", "158_4", IP_Enemies["158_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("159_3W_doortype", "159_3", IP_Enemies["159_3"], false, keys) end
 )
 
 IP_many_pots_room_3W_door:connect_two_ways(IP_many_pots_room)
@@ -462,8 +462,8 @@ IP_many_pots_room:connect_one_way("IP - Many Pots Enemy #6", function() return C
 IP_many_pots_room:connect_two_ways(IP_many_pots_room_3S_door)
 
 IP_many_pots_room_3S_door:connect_two_ways_entrance("", IP_ice_catwalk_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("159_3S_doortype", "159_3", IP_Enemies["159_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("175_1N_doortype", "175_1", IP_Enemies["175_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("159_3S_doortype", "159_3", IP_Enemies["159_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("175_1N_doortype", "175_1", IP_Enemies["175_1"], false, keys) end
 )
 IP_ice_catwalk_1N_door:connect_two_ways(IP_ice_catwalk)
 
@@ -472,8 +472,8 @@ IP_ice_catwalk:connect_one_way("IP - Catwalk Enemy #1", function() return CanKil
 IP_ice_catwalk:connect_two_ways(IP_ice_catwalk_1W_door)
 
 IP_ice_catwalk_1W_door:connect_two_ways_entrance("", IP_iced_t_room_2E_door,
-    function (keys, Current_Dungeon) return CheckDoor("175_1W_doortype", "175_1", IP_Enemies["175_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("174_2E_doortype", "174_2", IP_Enemies["174_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("175_1W_doortype", "175_1", IP_Enemies["175_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("174_2E_doortype", "174_2", IP_Enemies["174_2"], false, keys) end
 )
 IP_iced_t_room_2E_door:connect_two_ways(IP_iced_t_room)
 
@@ -484,8 +484,8 @@ IP_iced_t_room:connect_one_way("IP - Iced T Enemy #2", function() return CanKill
 
 IP_iced_t_room:connect_two_ways(IP_iced_t_room_2N_door)
 IP_iced_t_room_2N_door:connect_two_ways_entrance("", IP_lonely_freezor_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("174_2N_doortype", "174_2", IP_Enemies["174_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("142_2E_doortype", "142_2", IP_Enemies["142_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("174_2N_doortype", "174_2", IP_Enemies["174_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("142_2E_doortype", "142_2", IP_Enemies["142_2"], false, keys) end
 )
 IP_lonely_freezor_2N_door:connect_two_ways(IP_lonely_freezor)
 
@@ -502,8 +502,8 @@ IP_lonely_freezor:connect_one_way("IP - Lonely Freezor Enemy #8", function() ret
 
 IP_lonely_freezor:connect_two_ways(IP_lonely_freezor_N_door)
 IP_lonely_freezor_N_door:connect_two_ways_entrance("", IP_ice_hallway_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("142_2N_doortype", "142_2", IP_Enemies["142_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("126_4S_doortype", "126_24", IP_Enemies["126_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("142_2N_doortype", "142_2", IP_Enemies["142_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("126_4S_doortype", "126_24", IP_Enemies["126_24"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     if Tracker:FindObjectForCode("hookshot").Active then
@@ -525,8 +525,8 @@ IP_ice_hallway:connect_one_way("IP - Tall Hint Enemy #7", function() return CanK
 
 IP_ice_hallway:connect_two_ways(IP_ice_hallway_2E_door)
 IP_ice_hallway_2E_door:connect_one_way_entrance("", IP_hookshot_pit_1W_door,
-    function (keys, Current_Dungeon) return CheckDoor("126_2E_doortype", "126_24", IP_Enemies["126_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("127_1W_doortype", "127_1", IP_Enemies["127_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("126_2E_doortype", "126_24", IP_Enemies["126_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("127_1W_doortype", "127_1", IP_Enemies["127_1"], false, keys) end
 )
 IP_hookshot_pit_1W_door:connect_one_way(IP_hookshot_pit_left)
 
@@ -540,8 +540,8 @@ IP_hookshot_pit_bottom:connect_one_way(IP_hookshot_pit)
 
 IP_hookshot_pit_left:connect_two_ways(IP_hookshot_pit_bottom, function() return Has("hookshot") end)
 IP_hookshot_pit_bottom:connect_two_ways(IP_big_spikeballs,
-    function (keys, Current_Dungeon) return CheckDoor("127_1S_doortype", "127_1", IP_Enemies["127_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("127_3N_doortype", "127_3", IP_Enemies["127_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("127_1S_doortype", "127_1", IP_Enemies["127_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("127_3N_doortype", "127_3", IP_Enemies["127_3"], false, keys) end
 )
 
 IP_big_spikeballs:connect_one_way("IP - Spikeball Enemy #5", function() return CanKill("127_5_enemy") end)
@@ -552,8 +552,8 @@ IP_big_spikeballs:connect_one_way("IP - Spikeball Enemy #8", function() return C
 IP_big_spikeballs:connect_two_ways(IP_big_spikeballs_N_door)
 
 IP_big_spikeballs_N_door:connect_one_way_entrance("", IP_spike_room_left_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("127_N_doortype", "127_3", IP_Enemies["127_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("95_3NL_doortype", "95_3", IP_Enemies["95_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("127_N_doortype", "127_3", IP_Enemies["127_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("95_3N_doortype", "95_3", IP_Enemies["95_3"], false, keys) end
 )
 IP_spike_room_left_3N_door:connect_two_ways(IP_spike_room_left)
 
@@ -561,8 +561,8 @@ IP_ice_hallway:connect_two_ways(IP_big_chest_room_right)
 
 IP_spike_cross:connect_two_ways(IP_spike_cross_4E_door)
 IP_spike_cross_4E_door:connect_two_ways_entrance("", IP_spike_room_left_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("94_4E_doortype", "94_4", IP_Enemies["94_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("95_3W_doortype", "95_3", IP_Enemies["95_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("94_4E_doortype", "94_4", IP_Enemies["94_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("95_3W_doortype", "95_3", IP_Enemies["95_3"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     if Tracker:FindObjectForCode("hookshot").Active then
@@ -575,7 +575,7 @@ IP_spike_room_left_3W_door:connect_two_ways(IP_spike_room_left)
 
 IP_spike_room_left:connect_two_ways(IP_spike_room_right)
 
-IP_spike_room_right:connect_one_way("IP - Spike Chest", CheckPuzzle("95_3", IP_Enemies["95_3"], false))
+IP_spike_room_right:connect_one_way("IP - Spike Chest", CheckPuzzle("95_3", IP_Enemies["95_3"], false, keys))
 IP_spike_room_right:connect_one_way("IP - Spike Room Pot #1")
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #1", function() return CanKill("95_1_enemy") end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #2", function() return CanKill("95_2_enemy") end)
@@ -583,8 +583,8 @@ IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #3", function() retur
 
 IP_spike_room_right:connect_two_ways(IP_spike_room_right_3N_door)
 IP_spike_room_right_3N_door:connect_two_ways_entrance("", IP_map_room_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("95_3NR_doortype", "95_3", IP_Enemies["95_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("63_3N_doortype", "63_3", IP_Enemies["63_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("95_3NR_doortype", "95_3", IP_Enemies["95_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("63_3N_doortype", "63_3", IP_Enemies["63_3"], false, keys) end
 )
 
 IP_map_room_3N_door:connect_two_ways(IP_map_room)
@@ -614,15 +614,15 @@ IP_map_room:connect_one_way("IP - Hammer Block Key Drop", function()
 end)
 
 IP_map_room:connect_two_ways(IP_tongue_pull,
-    function (keys, Current_Dungeon) return CheckDoor("63_3E_doortype", "63_3", IP_Enemies["63_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("63_4W_doortype", "63_4", IP_Enemies["63_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("63_3E_doortype", "63_3", IP_Enemies["63_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("63_4W_doortype", "63_4", IP_Enemies["63_4"], false, keys) end
 )
 
 IP_tongue_pull:connect_two_ways(IP_tongue_pull_4N_door)
 
 IP_tongue_pull_4N_door:connect_two_ways_entrance("", IP_big_key_room_right_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("63_4N_doortype", "63_4", IP_Enemies["63_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("31_4S_doortype", "31_4", IP_Enemies["31_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("63_4N_doortype", "63_4", IP_Enemies["63_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("31_4S_doortype", "31_4", IP_Enemies["31_4"], false, keys) end
 )
 IP_big_key_room_right_4S_door:connect_two_ways(IP_big_key_room_right)
 

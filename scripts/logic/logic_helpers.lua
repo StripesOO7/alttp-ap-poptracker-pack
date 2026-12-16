@@ -1759,26 +1759,37 @@ local allowed_dmg_table_values = {
 function CanKillUpdate()
     -- print(Dump_table(NAMED_ENEMIES))
     for enemy_name, _ in pairs(NAMED_ENEMIES) do
+        
         -- print(enemy_name, _)
+        
         local enemy = (Tracker:FindObjectForCode(enemy_name.."_lua") --[[@as LuaItem]]).ItemState
         if enemy then
             if enemy.IgnoreForKillable then
                 ENEMY_KILLABLE[enemy_name] = true
-            else 
+            else
                 for i=1,16 do
-                    if allowed_dmg_table_values[enemy.Damage_table[i]] and (
-                        ANY(table.unpack(DMG_class_items_lookup[i])) > 0
-                        or 
-                        (#enemy.Mendatory_items > 0 and ANY(table.unpack(enemy.Mendatory_items)) > 0)
-                    ) then
-                        ENEMY_KILLABLE[enemy_name] = true
-                        break
+                    if allowed_dmg_table_values[enemy.Damage_table[i]]
+                        and ANY(table.unpack(DMG_class_items_lookup[i])) > 0
+                    then
+                        if #enemy.Mendatory_items > 0
+                        then
+                            if ANY(table.unpack(enemy.Mendatory_items)) > 0
+                            then
+                                ENEMY_KILLABLE[enemy_name] = true
+                                break
+                            else
+                                ENEMY_KILLABLE[enemy_name] = false
+                            end
+                        else
+                            ENEMY_KILLABLE[enemy_name] = true
+                            break
+                        end
                     else
                         ENEMY_KILLABLE[enemy_name] = false
+
                     end
                 end
             end
-        
         else
             error("No enemy found for name: ".. enemy_name.."_enemy")
         end
@@ -1788,6 +1799,12 @@ end
 
 function CanKill(...)
     local enemy_list = { ... }
+    
+    local string_args = "CanKill"..tostring(enemy_list)
+    if CachedValues[string_args] then
+        return CachedValues[string_args]
+    end
+    
     if type(enemy_list[1]) == "table" then
         enemy_list = enemy_list[1]
     end
@@ -1806,6 +1823,7 @@ function CanKill(...)
         -- print(Dump_table(Tracker:FindObjectForCode("Green Archer_lua").ItemState))
         -- return ENEMY_KILLABLE[enemy_name] and ACCESS_NORMAL or ACCESS_NONE
     end
+    CachedValues[string_args] = access
     return access
 end
 
@@ -1826,8 +1844,16 @@ local puzzle_stage_lookup_functions = {
 ---@param statue_present boolean
 ---@return integer
 function CheckPuzzle(puzzle, enemy_table, statue_present)
+    
+    local string_args = "CheckPuzzle"..tostring(puzzle)..tostring(enemy_table)..tostring(statue_present)
+    if CachedValues[string_args] then
+        return CachedValues[string_args]
+    end
+    -- print(puzzle)
     local puzzle_state = Tracker:FindObjectForCode(puzzle).CurrentStage
-    return puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present)
+    local return_value = puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present)
+    CachedValues[string_args] = return_value
+    return return_value
 end
 
 
@@ -1838,7 +1864,7 @@ local door_stage_lookup_functions = {
     [3] = function() return true end, --opendoor
     [4] = function() return ANY("bombs", "boots") end, --dashdoor
     [5] = function() return Has("bombs") end, --bombdoor
-    [6] = function(room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present)end, --trapdoor
+    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present)end, --trapdoor
 }
 
 ---comment
@@ -1846,10 +1872,11 @@ local door_stage_lookup_functions = {
 ---@param room_quadrant string
 ---@param enemy_table nil|string[]
 ---@param statue_present boolean
+---@param keys integer
 ---@return integer
-function CheckDoor(door, room_quadrant, enemy_table, statue_present)
+function CheckDoor(door, room_quadrant, enemy_table, statue_present, keys)
     local door_state = Tracker:FindObjectForCode(door).CurrentStage
-    return door_stage_lookup_functions[door_state](room_quadrant, enemy_table, statue_present)
+    return door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present)
 
 end
 

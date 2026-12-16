@@ -119,8 +119,8 @@ TT_front_bottom_left_2N_door:connect_two_ways_entrance("", TT_front_top_left_4S_
 
 TT_front_bottom_left:connect_two_ways(TT_front_bottom_left_E_door)
 TT_front_bottom_left_E_door:connect_two_ways_entrance("", TT_front_bottom_right_W_door,
-    function (keys, Current_Dungeon) return CheckDoor("219_E_doortype", "219_0", TT_Enemies["219_0"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("220_W_doortype", "220_0", TT_Enemies["220_0"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("219_E_doortype", "219_0", TT_Enemies["219_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("220_W_doortype", "220_0", TT_Enemies["220_0"], false, keys) end
 )
 -- , function() return false end, nil)
 
@@ -150,8 +150,8 @@ TT_front_top_left:connect_two_ways(TT_front_top_left_2E_door)
 TT_front_top_left:connect_two_ways(TT_front_top_left_4E_door)
 
 TT_front_top_left_E_door:connect_two_ways_entrance("" ,TT_front_top_right_rail_ledge_W_door,
-    function (keys, Current_Dungeon) return CheckDoor("203_E_doortype", "203_0", TT_Enemies["203_0"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("204_W_doortype", "204_0", TT_Enemies["204_0"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("203_E_doortype", "203_0", TT_Enemies["203_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("204_W_doortype", "204_0", TT_Enemies["204_0"], false, keys) end
 )
 -- , function() return ANY("boots", "bombs") end)
 TT_front_top_left_2E_door:connect_two_ways_entrance("" ,TT_front_top_right_1W_door)
@@ -190,12 +190,12 @@ TT_front_top_right:connect_two_ways(TT_front_top_right_2N_door, function() retur
 TT_front_top_right_S_door:connect_two_ways_entrance("", TT_front_bottom_right_1N_door)
 TT_front_top_right_3S_door:connect_two_ways_entrance("", TT_front_bottom_right_N_door)
 TT_front_top_right_rail_ledge_1N_door:connect_two_ways_entrance("", TT_pot_alcove_deadend_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("204_1N_doortype", "204_0", TT_Enemies["204_0"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_3S_doortype", "188_3", TT_Enemies["188_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("204_1N_doortype", "204_0", TT_Enemies["204_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("188_3S_doortype", "188_3", TT_Enemies["188_3"], false, keys) end
 )
 TT_front_top_right_2N_door:connect_two_ways_entrance("", TT_back_hallway_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("204_2N_doortype", "204_0", TT_Enemies["204_0"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_4S_doortype", "188_24", TT_Enemies["188_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("204_2N_doortype", "204_0", TT_Enemies["204_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("188_4S_doortype", "188_24", TT_Enemies["188_24"], false, keys) end
 )
 
 TT_front_bottom_right_1N_door:connect_two_ways(TT_front_bottom_right)
@@ -239,8 +239,8 @@ TT_back_hallway:connect_one_way("TT - Hallway Enemy #8", function() return CanKi
 TT_back_hallway:connect_one_way("TT - Hallway Enemy #9", function() return CanKill("188_9_enemy") end)
 
 TT_back_hallway:connect_two_ways(TT_pot_alcove,
-    function (keys, Current_Dungeon) return CheckDoor("188_4W_doortype", "188_24", TT_Enemies["188_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_2E_doortype", "188_3", TT_Enemies["188_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("188_4W_doortype", "188_24", TT_Enemies["188_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("188_2E_doortype", "188_3", TT_Enemies["188_3"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys, 0, keys + 1, 1), KDSreturn(keys, keys + 1)
@@ -248,8 +248,8 @@ TT_back_hallway:connect_two_ways(TT_pot_alcove,
 TT_back_hallway:connect_two_ways(TT_back_hallway_2N_door)
 
 TT_back_hallway_2N_door:connect_two_ways_entrance("", TT_boss_room_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("188_2N_doortype", "188_24", TT_Enemies["188_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("172_4S_doortype", "172_4", TT_Enemies["172_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("188_2N_doortype", "188_24", TT_Enemies["188_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("172_4S_doortype", "172_4", TT_Enemies["172_4"], false, keys) end
 )
 TT_boss_room_4S_door:connect_two_ways(TT_boss_room)
 TT_boss_room:connect_one_way("TT - Boss", function()
@@ -269,8 +269,8 @@ TT_pot_alcove:connect_one_way("TT - Pot Alcove Mid Enemy #12", function() return
 
 TT_pot_alcove:connect_two_ways(TT_pot_alcove_3W_door)
 TT_pot_alcove_3W_door:connect_two_ways_entrance("", TT_short_conveyor_room_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("188_3W_doortype", "188_3", TT_Enemies["188_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("187_4E_doortype", "187_4", TT_Enemies["187_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("188_3W_doortype", "188_3", TT_Enemies["188_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("187_4E_doortype", "187_4", TT_Enemies["187_4"], false, keys) end
 )
 TT_short_conveyor_room_4E_door:connect_two_ways(TT_short_conveyor_room)
 
@@ -279,8 +279,8 @@ TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #10", function() 
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #11", function() return CanKill("187_11_enemy") end)
 
 TT_short_conveyor_room:connect_two_ways(TT_long_conveyor_belt_room,
-    function (keys, Current_Dungeon) return CheckDoor("187_4W_doortype", "187_4", TT_Enemies["187_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("187_3E_doortype", "187_13", TT_Enemies["187_13"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("187_4W_doortype", "187_4", TT_Enemies["187_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("187_3E_doortype", "187_13", TT_Enemies["187_13"], false, keys) end
 )
 
 TT_long_conveyor_belt_room:connect_one_way("TT - Hellway Enemy #2", function() return CanKill("187_2_enemy") end)
@@ -291,15 +291,15 @@ TT_long_conveyor_belt_room:connect_one_way("TT - Hellway Enemy #8", function() r
 
 TT_long_conveyor_belt_room:connect_two_ways(TT_long_conveyor_belt_room_1N_door)
 TT_long_conveyor_belt_room_1N_door:connect_two_ways_entrance("", TT_crystal_switch_room_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("187_1N_doortype", "187_13", TT_Enemies["187_13"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("171_3S_doortype", "171_3", TT_Enemies["171_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("187_1N_doortype", "187_13", TT_Enemies["187_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("171_3S_doortype", "171_3", TT_Enemies["171_3"], false, keys) end
 )
 TT_crystal_switch_room_3S_door:connect_two_ways(TT_crystal_switch_room)
 
 
 TT_pot_alcove:connect_two_ways(TT_blue_blocks_room,
-    function (keys, Current_Dungeon) return CheckDoor("187_1E_doortype", "187_13", TT_Enemies["187_13"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("187_2W_doortype", "187_2", TT_Enemies["187_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("187_1E_doortype", "187_13", TT_Enemies["187_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("187_2W_doortype", "187_2", TT_Enemies["187_2"], false, keys) end
 )
 
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Pot Key")
@@ -313,8 +313,8 @@ TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #8", function() 
 
 TT_crystal_switch_room:connect_two_ways(TT_crystal_switch_room_3N_door)
 TT_crystal_switch_room_3N_door:connect_two_ways_entrance("", TT_attic_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("171_2N_doortype", "171_24", TT_Enemies["171_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("198_4N_doortype", "198_0", TT_Enemies["198_0"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("171_2N_doortype", "171_24", TT_Enemies["171_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("198_4N_doortype", "198_0", TT_Enemies["198_0"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Thieves Town Back/Big Chest/Big Chest"), 0, keys + CountDoneDeadends(1, "@Thieves Town Back/Big Chest/Big Chest"), 3), KDSreturn(keys, keys + 1)
@@ -337,22 +337,22 @@ TT_attic:connect_one_way("TT - Cricket Hall Left Enemy #5", function() return Ca
 TT_attic:connect_one_way("TT - Cricket Hall Left Enemy #6", function() return CanKill("100_6_enemy") end)
 
 TT_attic:connect_two_ways(TT_cricket_hall_left,
-    function (keys, Current_Dungeon) return CheckDoor("100_3E_doortype", "100_3", TT_Enemies["100_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("100_4W_doortype", "100_4", TT_Enemies["100_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("100_3E_doortype", "100_3", TT_Enemies["100_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("100_4W_doortype", "100_4", TT_Enemies["100_4"], false, keys) end
 )
 --add cricket hallway left and right and fix doors
 
 
 TT_cricket_hall_left:connect_two_ways(TT_cricket_hall_left_4E_door)
 TT_cricket_hall_left_4E_door:connect_two_ways_entrance("", TT_cricket_hall_right_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("100_4E_doortype", "100_4", TT_Enemies["100_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("101_3W_doortype", "101_3", TT_Enemies["101_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("100_4E_doortype", "100_4", TT_Enemies["100_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("101_3W_doortype", "101_3", TT_Enemies["101_3"], false, keys) end
 )
 TT_cricket_hall_right_3W_door:connect_two_ways(TT_cricket_hall_right)
 
 TT_cricket_hall_right:connect_two_ways(TT_attic_bomb_floor,
-    function (keys, Current_Dungeon) return CheckDoor("101_3E_doortype", "101_3", TT_Enemies["101_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("101_4W_doortype", "101_4", TT_Enemies["101_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("101_3E_doortype", "101_3", TT_Enemies["101_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("101_4W_doortype", "101_4", TT_Enemies["101_4"], false, keys) end
 )
 
 TT_attic_bomb_floor:connect_one_way("TT - Attic")
@@ -372,8 +372,8 @@ TT_blue_blocks_room:connect_one_way("TT - Triple Bypass Enemy #4", function() re
 
 TT_blue_blocks_room:connect_two_ways(TT_blue_blocks_room_2E_door)
 TT_blue_blocks_room_2E_door:connect_two_ways_entrance("", TT_square_conveyor_room_1W_door,
-    function (keys, Current_Dungeon) return CheckDoor("187_2E_doortype", "187_2", TT_Enemies["187_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_1W_doortype", "188_1", TT_Enemies["188_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("187_2E_doortype", "187_2", TT_Enemies["187_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("188_1W_doortype", "188_1", TT_Enemies["188_1"], false, keys) end
 )
 TT_square_conveyor_room_1W_door:connect_two_ways(TT_square_conveyor_room)
 
@@ -393,13 +393,13 @@ TT_square_conveyor_room:connect_one_way("TT - Pot Alcove Top Pot #11")
 
 TT_square_conveyor_room:connect_two_ways(TT_square_conveyor_room_1N_door)
 TT_square_conveyor_room:connect_one_way(TT_back_hallway,
-    function (keys, Current_Dungeon) return CheckDoor("188_1E_doortype", "188_1", TT_Enemies["188_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_2W_doortype", "188_24", TT_Enemies["188_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("188_1E_doortype", "188_1", TT_Enemies["188_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("188_2W_doortype", "188_24", TT_Enemies["188_24"], false, keys) end
 )
 -- , function() return CanInteract(TT_square_conveyor_room) end)
 TT_square_conveyor_room_1N_door:connect_two_ways_entrance("", TT_big_block_basement_N_door,
-    function (keys, Current_Dungeon) return CheckDoor("188_1N_doortype", "188_1", TT_Enemies["188_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("69_1N_doortype", "69_1", TT_Enemies["69_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("188_1N_doortype", "188_1", TT_Enemies["188_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("69_1N_doortype", "69_1", TT_Enemies["69_1"], false, keys) end
 )
 
 TT_big_block_basement_N_door:connect_two_ways(TT_big_block_basement)
@@ -413,15 +413,15 @@ TT_big_block_basement:connect_one_way("TT - Basement Block Enemy #4", function()
 
 TT_big_block_basement:connect_two_ways(TT_big_block_basement_1W_door)
 TT_big_block_basement:connect_two_ways(TT_big_pot_hall,
-    function (keys, Current_Dungeon) return CheckDoor("69_1S_doortype", "69_1", TT_Enemies["69_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("69_3N_doortype", "69_3", TT_Enemies["69_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("69_1S_doortype", "69_1", TT_Enemies["69_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("69_3N_doortype", "69_3", TT_Enemies["69_3"], false, keys) end
 )
 -- , function() return Has("glove") end)
 TT_big_block_basement_1W_door:connect_two_ways_entrance("", TT_conveyor_catwalk_2E_door,
-    function (keys, Current_Dungeon) return CheckDoor("69_1W_doortype", "69_1", TT_Enemies["69_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("68_2E_doortype", "68_24", TT_Enemies["68_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("69_1W_doortype", "69_1", TT_Enemies["69_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("68_2E_doortype", "68_24", TT_Enemies["68_24"], false, keys) end
 )
--- , function() return CanKill(TT_Enemies["69_1"]) end)
+-- , function() return CanKill(TT_Enemies["69_1"]) end, keys)
 TT_conveyor_catwalk_2E_door:connect_two_ways(TT_conveyor_catwalk)
 
 TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Large Block", function() return ALL(CanInteract(TT_conveyor_catwalk), "glove") end)
@@ -430,15 +430,15 @@ TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Enemy #7", function() 
 TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Enemy #9", function() return CanKill("68_8_enemy") end)
 
 TT_conveyor_catwalk:connect_two_ways_stuck(TT_conveyor_trap,
-    function (keys, Current_Dungeon) return CheckDoor("68_2W_doortype", "68_24", TT_Enemies["68_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("68_1E_doortype", "68_1", TT_Enemies["68_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("68_2W_doortype", "68_24", TT_Enemies["68_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("68_1E_doortype", "68_1", TT_Enemies["68_1"], false, keys) end
 )
 -- , function() return Has("glove") end, 
 -- function() return ALL(CanKill("68_1_enemy","68_2_enemy","68_3_enemy","68_4_enemy","68_6_enemy"), "glove") end)
 
 TT_conveyor_catwalk:connect_two_ways(TT_big_chest_room,
-    function (keys, Current_Dungeon) return CheckDoor("68_4W_doortype", "68_24", TT_Enemies["68_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("68_3E_doortype", "68_3", TT_Enemies["68_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("68_4W_doortype", "68_24", TT_Enemies["68_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("68_3E_doortype", "68_3", TT_Enemies["68_3"], false, keys) end
 )
 -- , function(keys, Current_Dungeon) 
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Thieves Town Back/Attic/Attic"), 0, keys + CountDoneDeadends(1, "@Thieves Town Back/Attic/Attic"), 3), KDSreturn(keys, keys + 1)
@@ -458,16 +458,16 @@ TT_big_chest_room:connect_one_way("TT - Big Chest", function()
     )
 end)
 TT_conveyor_catwalk_4E_door:connect_two_ways_entrance("", TT_big_pot_hall_3W_door,
-    function (keys, Current_Dungeon) return CheckDoor("68_4E_doortype", "68_4", TT_Enemies["68_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("69_3W_doortype", "69_3", TT_Enemies["69_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("68_4E_doortype", "68_4", TT_Enemies["68_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("69_3W_doortype", "69_3", TT_Enemies["69_3"], false, keys) end
 )
 TT_big_pot_hall_3W_door:connect_two_ways(TT_big_pot_hall)
 
 -- TT_big_pot_hall:connect_one_way("TT - Lonely Zazak Enemy #11", function() return CanKill("") end)
 
 TT_big_pot_hall:connect_two_ways(TT_basement_cell,
-    function (keys, Current_Dungeon) return CheckDoor("69_3E_doortype", "69_3", TT_Enemies["69_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("69_4W_doortype", "69_24", TT_Enemies["69_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("69_3E_doortype", "69_3", TT_Enemies["69_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("69_4W_doortype", "69_24", TT_Enemies["69_24"], false, keys) end
 )
 
 TT_basement_cell:connect_one_way("TT - Blind's Cell")

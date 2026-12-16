@@ -95,15 +95,15 @@ EP_lobby:connect_one_way("EP - Lobby Bridge Enemy #2", function() return CanKill
 EP_lobby:connect_one_way("EP - Lobby Bridge Enemy #3", function() return CanKill("201_3_enemy") end)
 
 EP_lobby:connect_two_ways_entrance("", EP_switch_bridge,
-    function (keys, Current_Dungeon) return CheckDoor("201_MN_doortype", "201_34", EP_Enemies["201_34"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("201_MS_doortype", "201_12", EP_Enemies["201_12"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("201_MN_doortype", "201_34", EP_Enemies["201_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("201_MS_doortype", "201_12", EP_Enemies["201_12"], false, keys) end
 )
 -- function() return CanInteract(EP_lobby) end, function() return CanInteract(EP_switch_bridge) end)
 
 EP_switch_bridge:connect_two_ways(EP_switch_bridge_N_door)
 EP_switch_bridge_N_door:connect_two_ways_entrance("", EP_cannonball_room_S_door,
-    function (keys, Current_Dungeon) return CheckDoor("201_N_doortype", "201_12", EP_Enemies["201_12"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("185_S_doortype", "185_34", EP_Enemies["185_34"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("201_N_doortype", "201_12", EP_Enemies["201_12"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("185_S_doortype", "185_34", EP_Enemies["185_34"], false, keys) end
 )
 EP_cannonball_room_S_door:connect_two_ways(EP_cannonball_room)
 
@@ -115,8 +115,8 @@ EP_cannonball_room:connect_one_way("EP - Cannonball Pot #1")
 
 EP_cannonball_room:connect_two_ways(EP_cannonball_room_N_door)
 EP_cannonball_room_N_door:connect_two_ways_entrance("", EP_main_room_top_S_door,
-    function (keys, Current_Dungeon) return CheckDoor("185_N_doortype", "185_34", EP_Enemies["185_34"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("169_S_doortype", "169_34", EP_Enemies["169_34"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("185_N_doortype", "185_34", EP_Enemies["185_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("169_S_doortype", "169_34", EP_Enemies["169_34"], false, keys) end
 )
 EP_main_room_top_S_door:connect_two_ways(EP_main_room_top)
 
@@ -129,14 +129,14 @@ EP_main_room_top:connect_one_way("EP - Courtyard Ledge Pot #5")
 
 EP_main_room_top:connect_two_ways(EP_main_room_top_E_door)
 EP_main_room_top_E_door:connect_two_ways_entrance("", EP_east_wing_top_W_door, 
-    function (keys, Current_Dungeon) return CheckDoor("169_E_doortype", "169_34", EP_Enemies["169_34"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("170_W_doortype", "170_13", EP_Enemies["170_13"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("169_E_doortype", "169_34", EP_Enemies["169_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("170_W_doortype", "170_13", EP_Enemies["170_13"], false, keys) end
 )
 EP_east_wing_top_W_door:connect_two_ways(EP_east_wing_top)
 
 EP_east_wing_top:connect_two_ways(EP_pot_switch,
-    function (keys, Current_Dungeon) return CheckDoor("170_1E_doortype", "170_13", EP_Enemies["170_13"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("170_2W_doortype", "170_2", EP_Enemies["170_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("170_1E_doortype", "170_13", EP_Enemies["170_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("170_2W_doortype", "170_2", EP_Enemies["170_2"], false, keys) end
 )
 
 EP_pot_switch:connect_one_way("EP - Pot Switch Pot #1")
@@ -147,8 +147,8 @@ EP_pot_switch:connect_one_way("EP - Pot Switch Pot #1")
 EP_pot_switch:connect_one_way("EP - Pot Switch Enemy #1", function() return CanKill("170_1_enemy") end)
 
 EP_pot_switch:connect_two_ways(EP_map_chest_room_balcony,
-    function (keys, Current_Dungeon) return CheckDoor("170_2S_doortype", "170_2", EP_Enemies["170_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("170_4N_doortype", "170_4", EP_Enemies["170_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("170_2S_doortype", "170_2", EP_Enemies["170_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("170_4N_doortype", "170_4", EP_Enemies["170_4"], false, keys) end
 )
 EP_map_chest_room_balcony:connect_one_way("EP - Map Chest")
 EP_map_chest_room_balcony:connect_one_way("EP - Map Balcony Pot #6")
@@ -163,14 +163,14 @@ EP_east_wing_top:connect_one_way("EP - East Wing Enemy #5", function() return Ca
 EP_east_wing_top:connect_one_way("EP - East Wing Enemy #6", function() return CanKill("170_6_enemy") end)
 
 EP_east_wing_top:connect_two_ways(EP_map_chest_room,
-    function (keys, Current_Dungeon) return CheckDoor("170_3E_doortype", "170_13", EP_Enemies["170_13"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("170_4W_doortype", "170_4", EP_Enemies["170_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("170_3E_doortype", "170_13", EP_Enemies["170_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("170_4W_doortype", "170_4", EP_Enemies["170_4"], false, keys) end
 )
 
 EP_main_room_top:connect_two_ways(EP_main_room_top_W_door)
 EP_main_room_top_W_door:connect_two_ways_entrance("", EP_west_wing_top_E_door,
-    function (keys, Current_Dungeon) return CheckDoor("169_W_doortype", "169_34", EP_Enemies["169_34"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("168_E_doortype", "168_24", EP_Enemies["168_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("169_W_doortype", "169_34", EP_Enemies["169_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("168_E_doortype", "168_24", EP_Enemies["168_24"], false, keys) end
 )
 EP_west_wing_top_E_door:connect_two_ways(EP_west_wing_top)
 
@@ -180,8 +180,8 @@ EP_west_wing_top:connect_one_way("EP - West Wing Enemy #3", function() return Ca
 EP_west_wing_top:connect_one_way("EP - West Wing Enemy #4", function() return CanKill("168_4_enemy") end)
 
 EP_west_wing_top:connect_two_ways_entrance("", EP_stalfos_spawn,
-    function (keys, Current_Dungeon) return CheckDoor("168_4W_doortype", "168_24", EP_Enemies["168_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("168_3E_doortype", "168_3", EP_Enemies["168_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("168_4W_doortype", "168_24", EP_Enemies["168_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("168_3E_doortype", "168_3", EP_Enemies["168_3"], false, keys) end
 )
 
 EP_stalfos_spawn:connect_one_way("EP - Stalfos Spawn Pot #1")
@@ -191,20 +191,20 @@ EP_stalfos_spawn:connect_one_way("EP - Stalfos Spawn Pot #1")
 -- EP_stalfos_spawn:connect_one_way("EP - Stalfos Spawn Pot #5")
 
 EP_stalfos_spawn:connect_two_ways_entrance("", EP_compass_chest_room,
-    function (keys, Current_Dungeon) return CheckDoor("168_3N_doortype", "168_3", EP_Enemies["168_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("168_1S_doortype", "168_1", EP_Enemies["168_1"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("168_3N_doortype", "168_3", EP_Enemies["168_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("168_1S_doortype", "168_1", EP_Enemies["168_1"], false, keys) end
 )
 
 EP_compass_chest_room:connect_one_way("EP - Compass Chest")
 EP_compass_chest_room:connect_two_ways(EP_west_wing_bottom,
-    function (keys, Current_Dungeon) return CheckDoor("168_1E_doortype", "168_1", EP_Enemies["168_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("168_2W_doortype", "168_24", EP_Enemies["168_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("168_1E_doortype", "168_1", EP_Enemies["168_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("168_2W_doortype", "168_24", EP_Enemies["168_24"], false, keys) end
 )
 
 EP_west_wing_bottom:connect_two_ways(EP_west_wing_bottom_2E_door)
 EP_west_wing_bottom_2E_door:connect_two_ways_entrance("", EP_main_room_bottom_1W_door,
-    function (keys, Current_Dungeon) return CheckDoor("168_4W_doortype", "168_24", EP_Enemies["168_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("169_3E_doortype", "169_12", EP_Enemies["169_12"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("168_4W_doortype", "168_24", EP_Enemies["168_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("169_3E_doortype", "169_12", EP_Enemies["169_12"], false, keys) end
 )
 EP_main_room_bottom_1W_door:connect_two_ways(EP_main_room_bottom)
 
@@ -222,15 +222,15 @@ EP_main_room_bottom:connect_one_way("EP - Fairies Enemy #2", function() return C
 
 EP_main_room_bottom:connect_two_ways(EP_main_room_bottom_2E_door)
 EP_main_room_bottom_2E_door:connect_two_ways_entrance("", EP_east_wing_bottom_1W_door,
-    function (keys, Current_Dungeon) return CheckDoor("169_2E_doortype", "169_12", EP_Enemies["169_12"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("170_1W_doortype", "170_13", EP_Enemies["170_13"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("169_2E_doortype", "169_12", EP_Enemies["169_12"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("170_1W_doortype", "170_13", EP_Enemies["170_13"], false, keys) end
 )
 EP_east_wing_bottom_1W_door:connect_two_ways(EP_east_wing_bottom)
 
 EP_east_wing_bottom:connect_two_ways(EP_east_wing_bottom_3S_door)
 EP_east_wing_bottom_3S_door:connect_two_ways_entrance("", EP_dark_square_room_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("170_3S_doortype", "170_13", EP_Enemies["170_13"], false) end,
-    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_1N_doortype", "186_1", EP_Enemies["186_1"], false)) end
+    function (keys, Current_Dungeon) return CheckDoor("170_3S_doortype", "170_13", EP_Enemies["170_13"], false, keys) end,
+    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_1N_doortype", "186_1", EP_Enemies["186_1"], false, keys)) end
 )
 EP_dark_square_room_1N_door:connect_two_ways(EP_dark_square_room)
 
@@ -239,8 +239,8 @@ EP_dark_square_room:connect_one_way("EP - Dark Square Enemy #4", function() retu
 EP_dark_square_room:connect_one_way("EP - Dark Square Enemy #5", function() return ALL(DarkRooms, CanKill("186_6_enemy")) end)
 EP_dark_square_room:connect_one_way("EP - Dark Square Enemy #7", function() return ALL(DarkRooms, CanKill("186_7_enemy")) end)
 EP_dark_square_room:connect_two_ways(EP_dark_pots,
-    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_1E_doortype", "186_1", EP_Enemies["186_1"], false)) end,
-    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_2W_doortype", "186_2", EP_Enemies["186_2"], false)) end
+    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_1E_doortype", "186_1", EP_Enemies["186_1"], false, keys)) end,
+    function (keys, Current_Dungeon) return ALL(DarkRooms, CheckDoor("186_2W_doortype", "186_2", EP_Enemies["186_2"], false, keys)) end
 )
 
 EP_dark_pots:connect_one_way("EP - Dark Square Key Drop", function() return DarkRooms end)
@@ -258,8 +258,8 @@ EP_dark_pots:connect_one_way("EP - Dark Pots Enemy #6", function() return CanKil
 
 EP_dark_square_room:connect_two_ways(EP_dark_square_room_1W_door, function() return DarkRooms end)
 EP_dark_square_room_1W_door:connect_two_ways_entrance("", EP_cannonball_room_bridge_E_door,
-    function (keys, Current_Dungeon) return CheckDoor("186_1W_doortype", "186_1", EP_Enemies["186_1"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("185_2E_doortype", "185_12", EP_Enemies["185_12"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("186_1W_doortype", "186_1", EP_Enemies["186_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("185_2E_doortype", "185_12", EP_Enemies["185_12"], false, keys) end
 )
 --     function(keys, Current_Dungeon) 
 --     if Has("bigkey") then
@@ -272,8 +272,8 @@ EP_cannonball_room_bridge_E_door:connect_two_ways(EP_cannonball_room_bridge)
 
 EP_cannonball_room_bridge:connect_two_ways(EP_cannonball_room_bridge_W_door)
 EP_cannonball_room_bridge_W_door:connect_two_ways_entrance("", EP_big_key_chest_room_2E_door,
-    function (keys, Current_Dungeon) return CheckDoor("185_1W_doortype", "185_12", EP_Enemies["185_12"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("184_2E_doortype", "184_24", EP_Enemies["184_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("185_1W_doortype", "185_12", EP_Enemies["185_12"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("184_2E_doortype", "184_24", EP_Enemies["184_24"], false, keys) end
 )
 EP_big_key_chest_room_2E_door:connect_two_ways(EP_big_key_chest_room)
 
@@ -287,19 +287,19 @@ EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #4", function() return
 EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #5", function() return CanKill("184_5_enemy") end)
 EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #6", function() return CanKill("184_6_enemy") end)
 
-EP_big_key_chest_room:connect_one_way("EP - Big Key Chest", function() return ALL(CanKill(EP_Enemies["184_24"]), CanInteract(EP_big_key_chest_room)) end)
+EP_big_key_chest_room:connect_one_way("EP - Big Key Chest", function() return ALL(CanKill(EP_Enemies["184_24"]), CanInteract, keys(EP_big_key_chest_room)) end)
 EP_big_key_chest_room:connect_two_ways(EP_big_key_chest_room_2N_door)
 EP_big_key_chest_room_2N_door:connect_two_ways_entrance("", EP_west_wing_bottom_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("184_2N_doortype", "184_24", EP_Enemies["184_24"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("168_4S_doortype", "168_24", EP_Enemies["168_24"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("184_2N_doortype", "184_24", EP_Enemies["184_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("168_4S_doortype", "168_24", EP_Enemies["168_24"], false, keys) end
 )
 EP_west_wing_bottom_4S_door:connect_one_way(EP_west_wing_bottom)
 
 
 EP_main_room_bottom:connect_two_ways(EP_main_room_bottom_N_door)
 EP_main_room_bottom_N_door:connect_two_ways_entrance("", EP_dark_eyegore_room_S_door,
-    function (keys, Current_Dungeon) return CheckDoor("169_N_doortype", "169_12", EP_Enemies["169_12"], false) end,
-    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_S_doortype", "153_34", EP_Enemies["153_34"], false)) end
+    function (keys, Current_Dungeon) return CheckDoor("169_N_doortype", "169_12", EP_Enemies["169_12"], false, keys) end,
+    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_S_doortype", "153_34", EP_Enemies["153_34"], false, keys)) end
 )
 EP_dark_eyegore_room_S_door:connect_two_ways(EP_dark_eyegore_room)
 
@@ -315,8 +315,8 @@ EP_dark_eyegore_room:connect_one_way("EP - Darkness Enemy #9", function() return
 EP_dark_eyegore_room:connect_one_way("EP - Darkness Enemy #10", function() return ALL(DarkRooms, CanKill("153_10_enemy")) end)
 
 EP_dark_eyegore_room:connect_two_ways(EP_rupee_room,
-    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_4N_doortype", "153_34", EP_Enemies["153_34"], false)) end,
-    function (keys, Current_Dungeon) return CheckDoor("153_2S_doortype", "153_2", EP_Enemies["153_2"], false) end
+    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_4N_doortype", "153_34", EP_Enemies["153_34"], false, keys)) end,
+    function (keys, Current_Dungeon) return CheckDoor("153_2S_doortype", "153_2", EP_Enemies["153_2"], false, keys) end
 )
 
 EP_rupee_room:connect_one_way("EP - Rupees Enemy #1", function() return CanKill("153_1_enemy") end)
@@ -324,8 +324,8 @@ EP_rupee_room:connect_one_way("EP - Rupees Enemy #2", function() return CanKill(
 
 EP_dark_eyegore_room:connect_two_ways(EP_dark_eyegore_room_3N_door, function() return DarkRooms(true) end)
 EP_dark_eyegore_room_3N_door:connect_two_ways_entrance("", EP_attic_start_3N_door,
-    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_3N_doortype", "153_34", EP_Enemies["153_34"], false)) end,
-    function (keys, Current_Dungeon) return CheckDoor("218_3N_doortype", "218_3", EP_Enemies["218_3"], false) end
+    function (keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("153_3N_doortype", "153_34", EP_Enemies["153_34"], false, keys)) end,
+    function (keys, Current_Dungeon) return CheckDoor("218_3N_doortype", "218_3", EP_Enemies["218_3"], false, keys) end
 )
 EP_attic_start_3N_door:connect_two_ways(EP_attic_start)
 
@@ -338,8 +338,8 @@ EP_attic_start:connect_one_way("EP - Attic Start Enemy #2", function() return Ca
 
 EP_attic_start:connect_two_ways(EP_attic_start_3W_door)
 EP_attic_start_3W_door:connect_two_ways_entrance("", EP_false_switches_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("218_3W_doortype", "218_3", EP_Enemies["218_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("217_4E_doortype", "217_4", EP_Enemies["217_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("218_3W_doortype", "218_3", EP_Enemies["218_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("217_4E_doortype", "217_4", EP_Enemies["217_4"], false, keys) end
 )
 EP_false_switches_4E_door:connect_two_ways(EP_false_switches)
 
@@ -350,14 +350,14 @@ EP_false_switches:connect_one_way("EP - False Switches Pot #1")
 -- EP_false_switches:connect_one_way("EP - False Switches Pot #2")
 
 EP_false_switches:connect_two_ways(EP_cannoball_hell,
-    function (keys, Current_Dungeon) return CheckDoor("217_4W_doortype", "217_4", EP_Enemies["217_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("217_3E_doortype", "217_3", EP_Enemies["217_3"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("217_4W_doortype", "217_4", EP_Enemies["217_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("217_3E_doortype", "217_3", EP_Enemies["217_3"], false, keys) end
 )
 
 EP_cannoball_hell:connect_two_ways(EP_cannoball_hell_3W_door)
 EP_cannoball_hell_3W_door:connect_two_ways_entrance("", EP_single_eyegore_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("217_3W_doortype", "217_3", EP_Enemies["217_3"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("216_4E_doortype", "216_4", EP_Enemies["216_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("217_3W_doortype", "217_3", EP_Enemies["217_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("216_4E_doortype", "216_4", EP_Enemies["216_4"], false, keys) end
 )
 EP_single_eyegore_4E_door:connect_two_ways(EP_single_eyegore)
 
@@ -367,8 +367,8 @@ EP_single_eyegore:connect_one_way("EP - Single Eyegore Enemy #11", function() re
 EP_single_eyegore:connect_one_way("EP - Single Eyegore Pot #7")
 -- EP_single_eyegore:connect_one_way("EP - Single Eyegore Pot #8")
 EP_single_eyegore:connect_two_ways_entrance("", EP_duo_eyegores,
-    function (keys, Current_Dungeon) return CheckDoor("216_4N_doortype", "216_4", EP_Enemies["216_4"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("216_2S_doortype", "216_2", EP_Enemies["216_2"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("216_4N_doortype", "216_4", EP_Enemies["216_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("216_2S_doortype", "216_2", EP_Enemies["216_2"], false, keys) end
 )
 
 EP_duo_eyegores:connect_one_way("EP - Duo Eyegores Pot #1")
@@ -388,8 +388,8 @@ EP_duo_eyegores:connect_one_way("EP - Duo Eyegores Enemy #8", function() return 
 
 EP_duo_eyegores:connect_two_ways(EP_duo_eyegores_2N_door)
 EP_duo_eyegores_2N_door:connect_two_ways_entrance("", EP_boss_room_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("216_2N_doortype", "216_2", EP_Enemies["216_2"], false) end,
-    function (keys, Current_Dungeon) return CheckDoor("200_4S_doortype", "200_4", EP_Enemies["200_4"], false) end
+    function (keys, Current_Dungeon) return CheckDoor("216_2N_doortype", "216_2", EP_Enemies["216_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("200_4S_doortype", "200_4", EP_Enemies["200_4"], false, keys) end
 )
 EP_boss_room_4S_door:connect_two_ways(EP_boss_room)
 
