@@ -105,9 +105,9 @@ Lightworld_spawns:connect_one_way(Light_spawn_sanctuary)
 Lightworld_spawns:connect_one_way(Light_spawn_Links_house_area)
 Lightworld_spawns:connect_one_way(Light_spawn_old_man, function() return CanReach("Old_man_cave_right_inside") end) --rescued old man
 
-Light_spawn_sanctuary:connect_one_way(Sanctuary_entrance_inside, function() return OpenOrStandard() end)
-Light_spawn_Links_house_area:connect_one_way(Links_house_inside, function() return OpenOrStandard() end)
-Light_spawn_old_man:connect_one_way(Old_man_home_bottom_inside, function() return OpenOrStandard() end)
+Light_spawn_sanctuary:connect_one_way(Sanctuary, function() return OpenOrStandard() end)
+Light_spawn_Links_house_area:connect_one_way(Links_house, function() return OpenOrStandard() end)
+Light_spawn_old_man:connect_one_way(Old_man_home, function() return OpenOrStandard() end)
 
 -- Kakariko_village
 Kakariko_village:connect_one_way(South_of_village)
@@ -544,7 +544,9 @@ North_fairy_drop_inside:connect_one_way(North_fairy_cave_inside)
 -- castle_escape_dropdown_room
 
 Sanctuary_entrance_outside:connect_two_ways_entrance("Santuary", Sanctuary_entrance_inside)
-Sanctuary_entrance_inside:connect_one_way("Sanctuary Chest", function() return CanInteract(Sanctuary_entrance_inside) end)
+Sanctuary_entrance_inside:connect_two_ways_entrance("Santuary", Sanctuary)
+
+Sanctuary:connect_one_way("Sanctuary Chest", function() return CanInteract(Sanctuary) end)
 
 Sanctuary_entrance_outside:connect_two_ways(Sanctuary_area)
 
@@ -1115,8 +1117,9 @@ Links_fairy_fountain_inside:connect_one_way("Links Fairy - Enemy #1", function()
 -- Links_fairy_fountain_inside:connect_one_way("Links Fairy - Enemy #3", function() return DealDamage() end)
 -- Links_fairy_fountain_inside:connect_one_way("Links Fairy - Enemy #4", function() return DealDamage() end)
 
-Links_house_inside:connect_one_way("Link's House Chest", function() return CanInteract(Links_house_inside) end)
-Links_house_inside:connect_one_way("Link's House - Pot #1", function() return CanInteract(Links_house_inside) end)
+Links_house_inside:connect_two_ways(Links_house)
+Links_house:connect_one_way("Link's House Chest", function() return CanInteract(Links_house) end)
+Links_house:connect_one_way("Link's House - Pot #1", function() return CanInteract(Links_house) end)
 -- Links_house_inside:connect_one_way("Link's House - Pot #2", function() return CanInteract(Links_house_inside) end)
 -- Links_house_inside:connect_one_way("Link's House - Pot #3", function() return CanInteract(Links_house_inside) end)
 
@@ -1599,26 +1602,27 @@ Spec_rock_ledge_exit:connect_one_way(Light_death_mountain_left_bottom)
 
 -- cave mide left lightg DM bottom
 
-Old_man_home_bottom_inside:connect_one_way("Old Man House Pot - Pot #1")
+Old_man_home_bottom_inside:connect_two_ways(Old_man_home)
+Old_man_home:connect_one_way("Old Man House Pot - Pot #1")
 -- Old_man_home_bottom_inside:connect_one_way("Old Man House Pot - Pot #2")
-Old_man_home_bottom_inside:connect_one_way("Old Man House Front - Enemy #1", function() return DealDamage end)
+Old_man_home:connect_one_way("Old Man House Front - Enemy #1", function() return DealDamage end)
 -- Old_man_home_bottom_inside:connect_one_way("Old Man House Front - Enemy #2", function() return DealDamage end)
 -- Old_man_home_bottom_inside:connect_one_way("Old Man House Front - Enemy #3", function() return DealDamage end)
 -- Old_man_home_bottom_inside:connect_one_way("Old Man House Front - Enemy #4", function() return DealDamage end)
 
-Old_man_home_bottom_inside:connect_two_ways(Old_man_home_top_inside, function() return DarkRooms end)
+Old_man_home:connect_two_ways(Old_man_home_back, function() return DarkRooms end)
 
-Old_man_home_top_inside:connect_one_way("Old Man House Back - Pot #1", function() return DarkRooms end)
+Old_man_home_back:connect_one_way("Old Man House Back - Pot #1", function() return DarkRooms end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Pot #2", function() return DarkRooms end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Pot #3", function() return DarkRooms end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Pot #4", function() return DarkRooms end)
-Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #1", function() return DealDamage end)
+Old_man_home_back:connect_one_way("Old Man House Back - Enemy #1", function() return DealDamage end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #2", function() return DealDamage end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #3", function() return DealDamage end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #4", function() return DealDamage end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #5", function() return DealDamage end)
 -- Old_man_home_top_inside:connect_one_way("Old Man House Back - Enemy #6", function() return DealDamage end)
-
+Old_man_home_back:connect_two_ways(Old_man_home_top_inside)
 -- Light_death_mountain_left_top
 
 Light_death_mountain_left_top:connect_two_ways(ToH_entrance_outside)

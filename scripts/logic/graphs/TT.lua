@@ -24,6 +24,8 @@ local TT_short_conveyor_room = alttp_location.new("TT_short_conveyor_room", "TT 
 local TT_long_conveyor_belt_room = alttp_location.new("TT_long_conveyor_belt_room", "TT long Conveyor Belt Room")
 local TT_square_conveyor_room = alttp_location.new("TT_square_conveyor_room", "TT Square Conveyor Room")
 local TT_big_block_basement = alttp_location.new("TT_big_block_basement", "TT Big Block Basement")
+local TT_big_block_basement_block = alttp_location.new("TT_big_block_basement_block", "TT Big Block Basement Block")
+local TT_big_block_basement_cage = alttp_location.new("TT_big_block_basement_cage", "TT Big Block Basement Cage")
 local TT_conveyor_catwalk = alttp_location.new("TT_conveyor_catwalk", "TT Conveyor Catwalk")
 local TT_conveyor_trap = alttp_location.new("TT_conveyor_trap", "TT Conveyor Trap")
 local TT_big_pot_hall = alttp_location.new("TT_big_pot_hall", "TT Big Pot Hall")
@@ -70,6 +72,27 @@ TT_conveyor_catwalk_2E_door = alttp_location.new("TT_conveyor_catwalk_2E_door", 
 TT_conveyor_catwalk_4E_door = alttp_location.new("TT_conveyor_catwalk_4E_door", "TT Conveyor Catwalk 4E Door", nil, "", true, "open", 68, 2515, 2570, 2424, 2424, {"Thieves Town Back Doors", "TT Conveyor Catwalk 4E Door", "TT Conveyor Catwalk 4E Door"})
 TT_big_pot_hall_3W_door = alttp_location.new("TT_big_pot_hall_3W_door", "TT Big Pot Hall_3W Door", nil, "", true, "open", 69, 2540, 2600, 2424, 2424, {"Thieves Town Back Doors", "TT Big Pot Hall_3W Door", "TT Big Pot Hall_3W Door"})
 
+
+TT_back_hallway_4W_door = alttp_location.new("TT_back_hallway_4W_door", "TT_back_hallway_4W_door", nil, "", true, "open")
+TT_pot_alcove_3E_door = alttp_location.new("TT_pot_alcove_3E_door", "TT_pot_alcove_3E_door", nil, "", true, "open")
+TT_short_conveyor_room_4W_door = alttp_location.new("TT_short_conveyor_room_4W_door", "TT_short_conveyor_room_4W_door", nil, "", true, "open")
+TT_long_conveyor_belt_room_3E_door = alttp_location.new("TT_long_conveyor_belt_room_3E_door", "TT_long_conveyor_belt_room_3E_door", nil, "", true, "open")
+TT_long_conveyor_belt_room_1E_door = alttp_location.new("TT_long_conveyor_belt_room_1E_door", "TT_long_conveyor_belt_room_1E_door", nil, "", true, "open")
+TT_blue_blocks_room_2W_door = alttp_location.new("TT_blue_blocks_room_2W_door", "TT_blue_blocks_room_2W_door", nil, "", true, "open")
+TT_attic_3E_door = alttp_location.new("TT_attic_3E_door", "TT_attic_3E_door", nil, "", true, "open")
+TT_cricket_hall_left_4W_door = alttp_location.new("TT_cricket_hall_left_4W_door", "TT_cricket_hall_left_4W_door", nil, "", true, "open")
+TT_cricket_hall_right_3E_door = alttp_location.new("TT_cricket_hall_right_3E_door", "TT_cricket_hall_right_3E_door", nil, "", true, "open")
+TT_attic_bomb_floor_4W_door = alttp_location.new("TT_attic_bomb_floor_4W_door", "TT_attic_bomb_floor_4W_door", nil, "", true, "open")
+TT_square_conveyor_room_1E_door = alttp_location.new("TT_square_conveyor_room_1E_door", "TT_square_conveyor_room_1E_door", nil, "", true, "open")
+TT_back_hallway_2W_door = alttp_location.new("TT_back_hallway_2W_door", "TT_back_hallway_2W_door", nil, "", true, "open")
+TT_big_block_basement_cage_1S_door = alttp_location.new("TT_big_block_basement_cage_1S_door", "TT_big_block_basement_cage_1S_door", nil, "", true, "open")
+TT_big_pot_hall_3N_door = alttp_location.new("TT_big_pot_hall_3N_door", "TT_big_pot_hall_3N_door", nil, "", true, "open")
+TT_conveyor_catwalk_2W_door = alttp_location.new("TT_conveyor_catwalk_2W_door", "TT_conveyor_catwalk_2W_door", nil, "", true, "open")
+TT_conveyor_trap_1W_door = alttp_location.new("TT_conveyor_trap_1W_door", "TT_conveyor_trap_1W_door", nil, "", true, "open")
+TT_conveyor_catwalk_4W_door = alttp_location.new("TT_conveyor_catwalk_4W_door", "TT_conveyor_catwalk_4W_door", nil, "", true, "open")
+TT_big_chest_room_3E_door = alttp_location.new("TT_big_chest_room_3E_door", "TT_big_chest_room_3E_door", nil, "", true, "open")
+TT_big_pot_hall_3E_door = alttp_location.new("TT_big_pot_hall_3E_door", "TT_big_pot_hall_3E_door", nil, "", true, "open")
+TT_basement_cell_4W_door = alttp_location.new("TT_basement_cell_4W_door", "TT_basement_cell_4W_door", nil, "", true, "open")
 
 local TT_Enemies = {
     ["68_1"] = {"68_1_enemy", "68_2_enemy", "68_3_enemy", "68_4_enemy", "68_6_enemy"},
@@ -238,10 +261,12 @@ TT_back_hallway:connect_one_way("TT - Hallway Enemy #7", function() return CanKi
 TT_back_hallway:connect_one_way("TT - Hallway Enemy #8", function() return CanKill("188_8_enemy") end)
 TT_back_hallway:connect_one_way("TT - Hallway Enemy #9", function() return CanKill("188_9_enemy") end)
 
-TT_back_hallway:connect_two_ways(TT_pot_alcove,
+TT_back_hallway:connect_two_ways(TT_back_hallway_4W_door)
+TT_back_hallway_4W_door:connect_two_ways_entrance("", TT_pot_alcove_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("188_4W_doortype", "188_24", TT_Enemies["188_24"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("188_2E_doortype", "188_3", TT_Enemies["188_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("188_3E_doortype", "188_3", TT_Enemies["188_3"], false, keys) end
 )
+TT_pot_alcove_3E_door:connect_two_ways(TT_pot_alcove)
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys, 0, keys + 1, 1), KDSreturn(keys, keys + 1)
 -- end)
@@ -278,10 +303,12 @@ TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #9", function() r
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #10", function() return CanKill("187_10_enemy") end)
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #11", function() return CanKill("187_11_enemy") end)
 
-TT_short_conveyor_room:connect_two_ways(TT_long_conveyor_belt_room,
+TT_short_conveyor_room:connect_two_ways(TT_short_conveyor_room_4W_door)
+TT_short_conveyor_room_4W_door:connect_two_ways_entrance("", TT_long_conveyor_belt_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("187_4W_doortype", "187_4", TT_Enemies["187_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("187_3E_doortype", "187_13", TT_Enemies["187_13"], false, keys) end
 )
+TT_long_conveyor_belt_room_3E_door:connect_two_ways(TT_long_conveyor_belt_room)
 
 TT_long_conveyor_belt_room:connect_one_way("TT - Hellway Enemy #2", function() return CanKill("187_2_enemy") end)
 TT_long_conveyor_belt_room:connect_one_way("TT - Hellway Enemy #5", function() return CanKill("187_5_enemy") end)
@@ -297,10 +324,12 @@ TT_long_conveyor_belt_room_1N_door:connect_two_ways_entrance("", TT_crystal_swit
 TT_crystal_switch_room_3S_door:connect_two_ways(TT_crystal_switch_room)
 
 
-TT_pot_alcove:connect_two_ways(TT_blue_blocks_room,
+TT_long_conveyor_belt_room:connect_two_ways(TT_long_conveyor_belt_room_1E_door)
+TT_long_conveyor_belt_room_1E_door:connect_two_ways_entrance("", TT_blue_blocks_room_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("187_1E_doortype", "187_13", TT_Enemies["187_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("187_2W_doortype", "187_2", TT_Enemies["187_2"], false, keys) end
 )
+TT_blue_blocks_room_2W_door:connect_two_ways(TT_blue_blocks_room)
 
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Pot Key")
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #2", function() return CanKill("171_2_enemy") end)
@@ -336,10 +365,12 @@ TT_attic:connect_one_way("TT - Attic Enemy #7", function() return CanKill("100_7
 TT_attic:connect_one_way("TT - Cricket Hall Left Enemy #5", function() return CanKill("100_5_enemy") end)
 TT_attic:connect_one_way("TT - Cricket Hall Left Enemy #6", function() return CanKill("100_6_enemy") end)
 
-TT_attic:connect_two_ways(TT_cricket_hall_left,
+TT_attic:connect_two_ways(TT_attic_3E_door)
+TT_attic_3E_door:connect_two_ways_entrance("", TT_cricket_hall_left_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("100_3E_doortype", "100_3", TT_Enemies["100_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("100_4W_doortype", "100_4", TT_Enemies["100_4"], false, keys) end
 )
+TT_cricket_hall_left_4W_door:connect_two_ways(TT_cricket_hall_left)
 --add cricket hallway left and right and fix doors
 
 
@@ -350,10 +381,12 @@ TT_cricket_hall_left_4E_door:connect_two_ways_entrance("", TT_cricket_hall_right
 )
 TT_cricket_hall_right_3W_door:connect_two_ways(TT_cricket_hall_right)
 
-TT_cricket_hall_right:connect_two_ways(TT_attic_bomb_floor,
+TT_cricket_hall_right:connect_two_ways(TT_cricket_hall_right_3E_door)
+TT_cricket_hall_right_3E_door:connect_two_ways_entrance("", TT_attic_bomb_floor_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("101_3E_doortype", "101_3", TT_Enemies["101_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("101_4W_doortype", "101_4", TT_Enemies["101_4"], false, keys) end
 )
+TT_attic_bomb_floor_4W_door:connect_two_ways(TT_attic_bomb_floor)
 
 TT_attic_bomb_floor:connect_one_way("TT - Attic")
 TT_attic_bomb_floor:connect_one_way("TT - Attic Window Pot #1")
@@ -392,10 +425,14 @@ TT_square_conveyor_room:connect_one_way("TT - Pot Alcove Top Pot #11")
 -- TT_square_conveyor_room:connect_one_way("TT - Pot Alcove Top Pot #12")
 
 TT_square_conveyor_room:connect_two_ways(TT_square_conveyor_room_1N_door)
-TT_square_conveyor_room:connect_one_way(TT_back_hallway,
+
+
+TT_square_conveyor_room:connect_one_way(TT_square_conveyor_room_1E_door)
+TT_square_conveyor_room_1E_door:connect_one_way_entrance("", TT_back_hallway_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("188_1E_doortype", "188_1", TT_Enemies["188_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("188_2W_doortype", "188_24", TT_Enemies["188_24"], false, keys) end
 )
+TT_back_hallway_2W_door:connect_one_way(TT_back_hallway)
 -- , function() return CanInteract(TT_square_conveyor_room) end)
 TT_square_conveyor_room_1N_door:connect_two_ways_entrance("", TT_big_block_basement_N_door,
     function (keys, Current_Dungeon) return CheckDoor("188_1N_doortype", "188_1", TT_Enemies["188_1"], false, keys) end,
@@ -404,7 +441,10 @@ TT_square_conveyor_room_1N_door:connect_two_ways_entrance("", TT_big_block_basem
 
 TT_big_block_basement_N_door:connect_two_ways(TT_big_block_basement)
 
-TT_big_block_basement:connect_one_way("TT - Basement Block Large Block", function() return ALL(CanInteract(TT_big_block_basement), "glove") end)
+TT_big_block_basement:connect_two_ways(TT_big_block_basement_block, function() return ALL(CanInteract(TT_big_block_basement), "glove") end, nil)
+TT_big_block_basement_block:connect_two_ways(TT_big_block_basement_cage, function() return ALL(CanInteract(TT_big_block_basement), "glove") end, nil)
+
+TT_big_block_basement_block:connect_one_way("TT - Basement Block Large Block", function() return ALL(CanInteract(TT_big_block_basement), "glove") end)
 TT_big_block_basement:connect_one_way("TT - Basement Block Pot #1")
 -- TT_big_block_basement:connect_one_way("TT - Basement Block Pot #2")
 TT_big_block_basement:connect_one_way("TT - Basement Block Enemy #2", function() return CanKill("69_1_enemy") end)
@@ -412,10 +452,14 @@ TT_big_block_basement:connect_one_way("TT - Basement Block Enemy #3", function()
 TT_big_block_basement:connect_one_way("TT - Basement Block Enemy #4", function() return CanKill("69_3_enemy") end)
 
 TT_big_block_basement:connect_two_ways(TT_big_block_basement_1W_door)
-TT_big_block_basement:connect_two_ways(TT_big_pot_hall,
+
+
+TT_big_block_basement_cage:connect_two_ways(TT_big_block_basement_cage_1S_door)
+TT_big_block_basement_cage_1S_door:connect_two_ways_entrance("", TT_big_pot_hall_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("69_1S_doortype", "69_1", TT_Enemies["69_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("69_3N_doortype", "69_3", TT_Enemies["69_3"], false, keys) end
 )
+TT_big_pot_hall_3N_door:connect_two_ways(TT_big_pot_hall)
 -- , function() return Has("glove") end)
 TT_big_block_basement_1W_door:connect_two_ways_entrance("", TT_conveyor_catwalk_2E_door,
     function (keys, Current_Dungeon) return CheckDoor("69_1W_doortype", "69_1", TT_Enemies["69_1"], false, keys) end,
@@ -429,17 +473,22 @@ TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Enemy #5", function() 
 TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Enemy #7", function() return CanKill("68_7_enemy") end)
 TT_conveyor_catwalk:connect_one_way("TT - Conveyor Bridge Enemy #9", function() return CanKill("68_8_enemy") end)
 
-TT_conveyor_catwalk:connect_two_ways_stuck(TT_conveyor_trap,
+TT_conveyor_catwalk:connect_two_ways(TT_conveyor_catwalk_2W_door)
+TT_conveyor_catwalk_2W_door:connect_two_ways_entrance("", TT_conveyor_trap_1W_door,
     function (keys, Current_Dungeon) return CheckDoor("68_2W_doortype", "68_24", TT_Enemies["68_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("68_1E_doortype", "68_1", TT_Enemies["68_1"], false, keys) end
 )
+TT_conveyor_trap_1W_door:connect_two_ways(TT_conveyor_trap)
 -- , function() return Has("glove") end, 
 -- function() return ALL(CanKill("68_1_enemy","68_2_enemy","68_3_enemy","68_4_enemy","68_6_enemy"), "glove") end)
 
-TT_conveyor_catwalk:connect_two_ways(TT_big_chest_room,
+
+TT_conveyor_catwalk:connect_two_ways(TT_conveyor_catwalk_4W_door)
+TT_conveyor_catwalk_4W_door:connect_two_ways(TT_big_chest_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("68_4W_doortype", "68_24", TT_Enemies["68_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("68_3E_doortype", "68_3", TT_Enemies["68_3"], false, keys) end
 )
+TT_big_chest_room_3E_door:connect_two_ways(TT_big_chest_room)
 -- , function(keys, Current_Dungeon) 
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Thieves Town Back/Attic/Attic"), 0, keys + CountDoneDeadends(1, "@Thieves Town Back/Attic/Attic"), 3), KDSreturn(keys, keys + 1)
 -- end)
@@ -465,10 +514,12 @@ TT_big_pot_hall_3W_door:connect_two_ways(TT_big_pot_hall)
 
 -- TT_big_pot_hall:connect_one_way("TT - Lonely Zazak Enemy #11", function() return CanKill("") end)
 
-TT_big_pot_hall:connect_two_ways(TT_basement_cell,
+TT_big_pot_hall:connect_two_ways(TT_big_pot_hall_3E_door)
+TT_big_pot_hall_3E_door:connect_two_ways(TT_basement_cell_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("69_3E_doortype", "69_3", TT_Enemies["69_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("69_4W_doortype", "69_24", TT_Enemies["69_24"], false, keys) end
 )
+TT_basement_cell_4W_door:connect_two_ways(TT_basement_cell)
 
 TT_basement_cell:connect_one_way("TT - Blind's Cell")
 TT_basement_cell:connect_one_way("TT - Blinds Cell Interior Pot #3")

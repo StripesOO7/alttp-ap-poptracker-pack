@@ -52,6 +52,7 @@ local MM_block_X = alttp_location.new("MM_block_X", "MM block_X")
 local MM_tall_dark_and_roomy = alttp_location.new("MM_tall_dark_and_roomy", "MM tall dark and roomy")
 local MM_crystal_right = alttp_location.new("MM_crystal_right", "MM crystal right")
 local MM_crystal_middle = alttp_location.new("MM_crystal_middle", "MM crystal middle")
+local MM_crystal_middle_switch = alttp_location.new("MM_crystal_middle_switch", "MM crystal middle switch")
 local MM_crystal_left = alttp_location.new("MM_crystal_left", "MM crystal Left")
 local MM_shooter_rupees = alttp_location.new("MM_shooter_rupees", "MM Shooter rupees")
 local MM_falling_foes = alttp_location.new("MM_falling_foes", "MM fallin _foes")
@@ -113,6 +114,46 @@ MM_antechamber_left_1N_door = alttp_location.new("MM_antechamber_left_1N_door", 
 MM_antechamber_right_2N_door = alttp_location.new("MM_antechamber_right_2N_door", "MM antechamber right 2N door", nil, "", true, "open", 160, 120, 120, 5150, 5210, {"Misery Mire Doors", "MM antechamber right 2N door", "MM antechamber right 2N door"})
 MM_boss_room_3S_door = alttp_location.new("MM_boss_room_3S_door", "MM boss room 3S door", nil, "", true, "open", 144, 120, 120, 5130, 5190, {"Misery Mire Doors", "MM boss room 3S door", "MM boss room 3S door"})
 
+
+MM_2_torches_hidden_shooter_4W_door = alttp_location.new("MM_2_torches_hidden_shooter_4W_door", "MM_2_torches_hidden_shooter_4W_door", nil, "", true, "open")
+MM_bomb_slug_room_3E_door = alttp_location.new("MM_bomb_slug_room_3E_door", "MM_bomb_slug_room_3E_door", nil, "", true, "open")
+MM_2_torches_hidden_shooter_4N_door = alttp_location.new("MM_2_torches_hidden_shooter_4N_door", "MM_2_torches_hidden_shooter_4N_door", nil, "", true, "open")
+MM_big_key_door_room_bridge_NS_2S_door = alttp_location.new("MM_big_key_door_room_bridge_NS_2S_door", "MM_big_key_door_room_bridge_NS_2S_door", nil, "", true, "open")
+MM_neglected_room_2S_door = alttp_location.new("MM_neglected_room_2S_door", "MM_neglected_room_2S_door", nil, "", true, "open")
+MM_chest_view_4N_door = alttp_location.new("MM_chest_view_4N_door", "MM_chest_view_4N_door", nil, "", true, "open")
+MM_conveyor_crystal_room_4W_door = alttp_location.new("MM_conveyor_crystal_room_4W_door", "MM_conveyor_crystal_room_4W_door", nil, "", true, "open")
+MM_four_torches_tile_room_3E_door = alttp_location.new("MM_four_torches_tile_room_3E_door", "MM_four_torches_tile_room_3E_door", nil, "", true, "open")
+MM_four_torches_tile_room_3E_door = alttp_location.new("MM_four_torches_tile_room_3E_door", "MM_four_torches_tile_room_3E_door", nil, "", true, "open")
+MM_compass_room_1S_door = alttp_location.new("MM_compass_room_1S_door", "MM_compass_room_1S_door", nil, "", true, "open")
+MM_compass_room_1E_door = alttp_location.new("MM_compass_room_1E_door", "MM_compass_room_1E_door", nil, "", true, "open")
+MM_wizzrobe_bypass_2W_door = alttp_location.new("MM_wizzrobe_bypass_2W_door", "MM_wizzrobe_bypass_2W_door", nil, "", true, "open")
+MM_torches_top_1S_door = alttp_location.new("MM_torches_top_1S_door", "MM_torches_top_1S_door", nil, "", true, "open")
+MM_torches_bottom_3N_door = alttp_location.new("MM_torches_bottom_3N_door", "MM_torches_bottom_3N_door", nil, "", true, "open")
+MM_torches_bottom_3E_door = alttp_location.new("MM_torches_bottom_3E_door", "MM_torches_bottom_3E_door", nil, "", true, "open")
+MM_cutscene_room_4W_door = alttp_location.new("MM_cutscene_room_4W_door", "MM_cutscene_room_4W_door", nil, "", true, "open")
+MM_square_rail_3E_door = alttp_location.new("MM_square_rail_3E_door", "MM_square_rail_3E_door", nil, "", true, "open")
+MM_hourglas_room_4W_door = alttp_location.new("MM_hourglas_room_4W_door", "MM_hourglas_room_4W_door", nil, "", true, "open")
+MM_square_rail_3N_door = alttp_location.new("MM_square_rail_3N_door", "MM_square_rail_3N_door", nil, "", true, "open")
+MM_lonely_teleporter_room_1S_door = alttp_location.new("MM_lonely_teleporter_room_1S_door", "MM_lonely_teleporter_room_1S_door", nil, "", true, "open")
+MM_map_room_bottom_3E_door = alttp_location.new("MM_map_room_bottom_3E_door", "MM_map_room_bottom_3E_door", nil, "", true, "open")
+MM_big_chest_room_bottom_4W_door = alttp_location.new("MM_big_chest_room_bottom_4W_door", "MM_big_chest_room_bottom_4W_door", nil, "", true, "open")
+MM_big_chest_room_top_2W_door = alttp_location.new("MM_big_chest_room_top_2W_door", "MM_big_chest_room_top_2W_door", nil, "", true, "open")
+MM_map_room_top_right_1E_door = alttp_location.new("MM_map_room_top_right_1E_door", "MM_map_room_top_right_1E_door", nil, "", true, "open")
+MM_map_room_center_bridge_ME = alttp_location.new("MM_map_room_center_bridge_ME", "MM_map_room_center_bridge_ME", nil, "", true, "open")
+MM_big_chest_room_bottom_MW_door = alttp_location.new("MM_big_chest_room_bottom_MW_door", "MM_big_chest_room_bottom_MW_door", nil, "", true, "open")
+MM_dark_shooters_2S_door = alttp_location.new("MM_dark_shooters_2S_door", "MM_dark_shooters_2S_door", nil, "", true, "open")
+MM_dark_key_rupees_4N_door = alttp_location.new("MM_dark_key_rupees_4N_door", "MM_dark_key_rupees_4N_door", nil, "", true, "open")
+MM_dark_shooters_1S_door = alttp_location.new("MM_dark_shooters_1S_door", "MM_dark_shooters_1S_door", nil, "", true, "open")
+MM_block_X_3N_door = alttp_location.new("MM_block_X_3N_door", "MM_block_X_3N_door", nil, "", true, "open")
+MM_tall_dark_and_roomy_2W_door = alttp_location.new("MM_tall_dark_and_roomy_2W_door", "MM_tall_dark_and_roomy_2W_door", nil, "", true, "open")
+MM_shooter_rupees_1E_door = alttp_location.new("MM_shooter_rupees_1E_door", "MM_shooter_rupees_1E_door", nil, "", true, "open")
+MM_tall_dark_and_roomy_4W_door = alttp_location.new("MM_tall_dark_and_roomy_4W_door", "MM_tall_dark_and_roomy_4W_door", nil, "", true, "open")
+MM_crystal_right_3E_door = alttp_location.new("MM_crystal_right_3E_door", "MM_crystal_right_3E_door", nil, "", true, "open")
+MM_crystal_middle_3N_door = alttp_location.new("MM_crystal_middle_3N_door", "MM_crystal_middle_3N_door", nil, "", true, "open")
+MM_crystal_middle_switch_1S_door = alttp_location.new("MM_crystal_middle_switch_1S_door", "MM_crystal_middle_switch_1S_door", nil, "", true, "open")
+
+
+---
 
 local MM_Enemies = {
     ["144_3"] = nil,
@@ -261,10 +302,13 @@ MM_2_torches_hidden_shooter:connect_one_way("MM - Hidden Shooters Enemy #10", fu
 MM_2_torches_hidden_shooter:connect_one_way("MM - Hidden Shooters Enemy #13", function() return CanKill("178_13_enemy") end)
 MM_2_torches_hidden_shooter:connect_one_way("MM - Hidden Shooters Enemy #14", function() return CanKill("178_14_enemy") end)
 
-MM_2_torches_hidden_shooter:connect_two_ways_stuck(MM_bomb_slug_room,
+MM_2_torches_hidden_shooter:connect_two_ways(MM_2_torches_hidden_shooter_4W_door)
+MM_2_torches_hidden_shooter_4W_door:connect_two_ways_entrance("", MM_bomb_slug_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("178_4W_doortype", "178_4", MM_Enemies["178_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("178_3E_doortype", "178_3", MM_Enemies["178_3"], false, keys) end
 )
+MM_bomb_slug_room_3E_door:connect_two_ways(MM_bomb_slug_room)
+
 MM_2_torches_hidden_shooter:connect_two_ways(MM_2_torches_hidden_shooter_4E_door)
 MM_2_torches_hidden_shooter_4E_door:connect_two_ways_entrance("", MM_spike_room_3W_door,
     function (keys, Current_Dungeon) return CheckDoor("178_4E_doortype", "178_4", MM_Enemies["178_4"], false, keys) end,
@@ -305,10 +349,12 @@ MM_spike_room:connect_one_way("MM - Spike Chest", function()
     )
 end)
 
-MM_2_torches_hidden_shooter:connect_two_ways(MM_big_key_door_room_bridge_NS,
+MM_2_torches_hidden_shooter:connect_two_ways(MM_2_torches_hidden_shooter_4N_door)
+MM_2_torches_hidden_shooter_4N_door:connect_two_ways_entrance("", MM_big_key_door_room_bridge_NS_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("178_4N_doortype", "178_4", MM_Enemies["178_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("178_2S_doortype", "178_2", MM_Enemies["178_2"], false, keys) end
 )
+MM_big_key_door_room_bridge_NS_2S_door:connect_two_ways(MM_big_key_door_room_bridge_NS)
 
 MM_big_key_door_room_bridge_NS:connect_two_ways(MM_big_keydoor_room_bridge_NS_2N_door)
 MM_big_keydoor_room_bridge_NS_2N_door:connect_two_ways_entrance("", MM_bridge_right_4S_door,
@@ -359,15 +405,19 @@ MM_neglected_room:connect_one_way("MM - Neglected Room Pot #3")
 MM_neglected_room:connect_one_way("MM - Neglected Room Enemy #1", function() return CanKill("209_1_enemy") end)
 MM_neglected_room:connect_one_way("MM - Neglected Room Enemy #2", function() return CanKill("209_2_enemy") end)
 
-MM_neglected_room:connect_two_ways(MM_chest_view,
+MM_neglected_room:connect_two_ways(MM_neglected_room_2S_door)
+MM_neglected_room_2S_door:connect_two_ways_entrance("", MM_chest_view_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("209_2S_doortype", "209_2", MM_Enemies["209_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("209_4N_doortype", "209_4", MM_Enemies["209_4"], false, keys) end
 )
+MM_chest_view_4N_door:connect_two_ways(MM_chest_view)
 
-MM_conveyor_crystal_room:connect_two_ways(MM_four_torches_tile_room,
+MM_conveyor_crystal_room:connect_two_ways(MM_conveyor_crystal_room_4W_door)
+MM_conveyor_crystal_room_4W_door:connect_two_ways_entrance("", MM_four_torches_tile_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("193_4W_doortype", "193_4", MM_Enemies["193_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("193_3E_doortype", "193_3", MM_Enemies["193_3"], false, keys) end
 )
+MM_four_torches_tile_room_3E_door:connect_two_ways(MM_four_torches_tile_room)
 -- , function(keys, Current_Dungeon)
 --     if Has("bigkey") then
 --         return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Boss/Boss Item"), 3, keys + CountDoneDeadends(1, "@Misery Mire/Boss/Boss Item"), 6), KDSreturn(keys, keys + 1)
@@ -375,18 +425,22 @@ MM_conveyor_crystal_room:connect_two_ways(MM_four_torches_tile_room,
 --         return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Boss/Boss Item"), 2, keys + CountDoneDeadends(1, "@Misery Mire/Boss/Boss Item"), 5), KDSreturn(keys, keys + 1)
 --     end
 -- end)
-MM_four_torches_tile_room:connect_two_ways(MM_compass_room,
+MM_four_torches_tile_room:connect_two_ways(MM_four_torches_tile_room_3E_door)
+MM_four_torches_tile_room_3E_door:connect_two_ways_entrance("", MM_compass_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("193_3N_doortype", "193_3", MM_Enemies["193_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("193_1S_doortype", "193_1d", MM_Enemies["193_1"], false, keys) end
 )
+MM_compass_room_1S_door:connect_two_ways(MM_compass_room)
 -- , function() return Has("firesource") end)
 
 MM_compass_room:connect_one_way("MM - Compass Room Enemy #4", function() return CanKill("193_3_enemy") end)
 
-MM_compass_room:connect_one_way(MM_wizzrobe_bypass,
+MM_compass_room:connect_two_ways(MM_compass_room_1E_door)
+MM_compass_room_1E_door:connect_two_ways_entrance("", MM_wizzrobe_bypass_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("193_1E_doortype", "193_1", MM_Enemies["193_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("193_2W_doortype", "193_2", MM_Enemies["193_2"], false, keys) end
 )
+MM_wizzrobe_bypass_2W_door:connect_two_ways(MM_wizzrobe_bypass)
 
 MM_four_torches_tile_room:connect_two_ways(MM_four_torches_tile_room_3S_door)
 
@@ -414,16 +468,23 @@ MM_conveyor_bomb_slug_room_N_door:connect_two_ways_entrance("", MM_torches_top_N
 MM_torches_top_N_door:connect_two_ways(MM_torches_top)
 
 MM_torches_top:connect_one_way(MM_conveyor_bomb_slug_room) --drop down
-MM_torches_top:connect_two_ways(MM_torches_bottom,
+
+
+MM_torches_top:connect_two_ways(MM_torches_top_1S_door)
+MM_torches_top_1S_door:connect_two_ways_entrance("", MM_torches_bottom_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("151_1S_doortype", "151_1", MM_Enemies["151_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("151_3N_doortype", "151_3", MM_Enemies["151_3"], false, keys) end
 )
+MM_torches_bottom_3N_door:connect_two_ways(MM_torches_bottom)
 
 MM_torches_bottom:connect_one_way(MM_big_key_chest_teleporter_room) --drop down
-MM_torches_bottom:connect_two_ways(MM_cutscene_room,
+
+MM_torches_bottom:connect_two_ways(MM_torches_bottom_3E_door)
+MM_torches_bottom_3E_door:connect_two_ways_entrance("", MM_cutscene_room_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("151_3E_doortype", "151_3", MM_Enemies["151_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("151_4W_doortype", "151_24", MM_Enemies["151_24"], false, keys) end
 )
+MM_cutscene_room_4W_door:connect_two_ways(MM_cutscene_room)
 -- , function() return Has("firesource") end)
 
 MM_cutscene_room:connect_one_way("MM - Hint Pot #1")
@@ -446,14 +507,19 @@ MM_square_rail:connect_one_way("MM - Square Rail Enemy #7", function() return Ca
 MM_square_rail:connect_one_way("MM - Square Rail Enemy #8", function() return CanKill("177_7_enemy") end)
 MM_square_rail:connect_one_way("MM - Square Rail Enemy #10", function() return CanKill("177_9_enemy") end)
 
-MM_square_rail:connect_two_ways(MM_hourglas_room,
+MM_square_rail:connect_two_ways(MM_square_rail_3E_door)
+MM_square_rail_3E_door:connect_two_ways_entrance("", MM_hourglas_room_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("177_3E_doortype", "177_3", MM_Enemies["177_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("177_3W_doortype", "177_24", MM_Enemies["177_24"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("177_4W_doortype", "177_24", MM_Enemies["177_24"], false, keys) end
 )
-MM_square_rail:connect_two_ways(MM_lonely_teleporter_room,
+MM_hourglas_room_4W_door:connect_two_ways(MM_hourglas_room)
+
+MM_square_rail:connect_two_ways(MM_square_rail_3N_door)
+MM_square_rail_3N_door:connect_two_ways_entrance("" ,MM_lonely_teleporter_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("177_3N_doortype", "177_3", MM_Enemies["177_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("177_1S_doortype", "177_1", MM_Enemies["177_1"], false, keys) end
 )
+MM_lonely_teleporter_room_1S_door:connect_two_ways(MM_lonely_teleporter_room)
 -- , function() return Has("bigkey") end)
 
 MM_lonely_teleporter_room:connect_one_way(MM_big_key_door_room)
@@ -469,16 +535,21 @@ MM_map_room_bottom_3W_door:connect_two_ways(MM_map_room_bottom)
 MM_map_room_bottom:connect_one_way("MM - MM - Lone Shooter Enemy #7", function() return CanKill("195_6_enemy") end)
 MM_map_room_bottom:connect_one_way("MM - MM - Lone Shooter Enemy #8", function() return CanKill("195_7_enemy") end)
 
-MM_map_room_bottom:connect_two_ways(MM_big_chest_room_bottom,
+MM_map_room_bottom:connect_two_ways(MM_map_room_bottom_3E_door)
+MM_map_room_bottom_3E_door:connect_two_ways_entrance("", MM_big_chest_room_bottom_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("195_3E_doortype", "195_13", MM_Enemies["195_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("195_4W_doortype", "195_24", MM_Enemies["195_24"], false, keys) end
 )
+MM_big_chest_room_bottom_4W_door:connect_two_ways(MM_big_chest_room_bottom)
+
 MM_big_chest_room_bottom:connect_one_way(MM_big_chest_room_top)
 
-MM_big_chest_room_top:connect_two_ways_stuck(MM_map_room_top_right,
+MM_big_chest_room_top:connect_two_ways(MM_big_chest_room_top_2W_door)
+MM_big_chest_room_top_2W_door:connect_two_ways_entrance("" ,MM_map_room_top_right_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("195_2W_doortype", "195_24", MM_Enemies["195_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("195_1E_doortype", "195_13", MM_Enemies["195_13"], false, keys) end
 )
+MM_map_room_top_right_1E_door:connect_two_ways(MM_map_room_top_right)
 
 MM_map_room_top_right:connect_two_ways(MM_map_room_top_middle)
 
@@ -491,10 +562,13 @@ MM_main_room_E_door:connect_two_ways_entrance("", MM_map_room_center_bridge_W_do
     function (keys, Current_Dungeon) return CheckDoor("195_W_doortype", "195_13", MM_Enemies["195_13"], false, keys) end
 )
 MM_map_room_center_bridge_W_door:connect_two_ways(MM_map_room_center_bridge)
-MM_map_room_center_bridge:connect_two_ways(MM_big_chest_room_bottom,
-    function (keys, Current_Dungeon) return CheckDoor("195_MW_doortype", "195_13", MM_Enemies["195_13"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("195_ME_doortype", "195_24", MM_Enemies["195_24"], false, keys) end
-) 
+
+MM_map_room_center_bridge:connect_two_ways(MM_map_room_center_bridge_ME)
+MM_map_room_center_bridge_ME:connect_two_ways_entrance("", MM_big_chest_room_bottom_MW_door,
+    function (keys, Current_Dungeon) return CheckDoor("195_ME_doortype", "195_13", MM_Enemies["195_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("195_MW_doortype", "195_24", MM_Enemies["195_24"], false, keys) end
+)
+MM_big_chest_room_bottom_MW_door:connect_two_ways(MM_big_chest_room_bottom)
 -- think again about region naming for these bridges and them being separat sections
 
 
@@ -606,10 +680,12 @@ MM_dark_shooters:connect_one_way("MM - Dark Shooters Pot #1")
 -- MM_dark_shooters:connect_one_way("MM - Dark Shooters Pot #3")
 MM_dark_shooters:connect_one_way("MM - Dark Shooters Enemy #5", function() return CanKill("147_5_enemy") end)
 
-MM_dark_shooters:connect_two_ways(MM_dark_key_rupees,
+MM_dark_shooters:connect_two_ways(MM_dark_shooters_2S_door)
+MM_dark_shooters_2S_door:connect_two_ways_entrance("", MM_dark_key_rupees_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("147_2S_doortype", "147_12", MM_Enemies["147_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("147_4N_doortype", "147_4", MM_Enemies["147_4"], false, keys) end
 )
+MM_dark_key_rupees_4N_door:connect_two_ways(MM_dark_key_rupees)
 -- , function(keys, Current_Dungeon)
 --     if Has("bigkey") then
 --         return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Compass Chest/Compass Chest", "@Misery Mire/Boss/Boss Item"), 2, keys + CountDoneDeadends(1, "@Misery Mire/Compass Chest/Compass Chest", "@Misery Mire/Conveyor Crystal Key Drop/Conveyor Crystal Key Drop", "@Misery Mire/Boss/Boss Item", "@Misery Mire/Fishbone Pot Key/Fishbone Pot Key"), 5), KDSreturn(keys, keys + 1)
@@ -617,10 +693,12 @@ MM_dark_shooters:connect_two_ways(MM_dark_key_rupees,
 --         return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Compass Chest/Compass Chest"), 2, keys + CountDoneDeadends(1, "@Misery Mire/Compass Chest/Compass Chest", "@Misery Mire/Conveyor Crystal Key Drop/Conveyor Crystal Key Drop", "@Misery Mire/Fishbone Pot Key/Fishbone Pot Key"), 4), KDSreturn(keys, keys + 1)
 --     end
 -- end)
-MM_dark_shooters:connect_two_ways(MM_block_X,
+MM_dark_shooters:connect_two_ways(MM_dark_shooters_1S_door)
+MM_dark_shooters_1S_door:connect_two_ways_entrance("", MM_block_X_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("147_1S_doortype", "147_12", MM_Enemies["147_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("147_3N_doortype", "147_3", MM_Enemies["147_3"], false, keys) end
 )
+MM_block_X_3N_door:connect_two_ways(MM_block_X)
 -- , function() return Has("somaria") end)
 
 MM_block_X:connect_one_way("MM - Block X Large Block", function() return ALL(CanInteract(MM_block_X), "glove") end)
@@ -649,19 +727,23 @@ MM_tall_dark_and_roomy:connect_one_way("MM - Tall Dark and Roomy Enemy #7", func
 MM_tall_dark_and_roomy:connect_one_way("MM - Tall Dark and Roomy Enemy #9", function() return CanKill("146_6_enemy") end)
 
 
-MM_tall_dark_and_roomy:connect_two_ways(MM_shooter_rupees,
+MM_tall_dark_and_roomy:connect_two_ways(MM_tall_dark_and_roomy_2W_door)
+MM_tall_dark_and_roomy_2W_door:connect_two_ways(MM_shooter_rupees_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("146_2W_doortype", "146_24", MM_Enemies["146_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("146_1E_doortype", "146_1", MM_Enemies["146_1"], false, keys) end
 )
+MM_shooter_rupees_1E_door:connect_two_ways(MM_shooter_rupees)
 -- , function() return Has("bombs") end)
 
 MM_shooter_rupees:connect_one_way("MM - Shooter Rupees Enemy #4", function() return CanKill("146_2_enemy") end)
 MM_shooter_rupees:connect_one_way("MM - Shooter Rupees Enemy #5", function() return CanKill("146_3_enemy") end)
 
-MM_tall_dark_and_roomy:connect_two_ways(MM_crystal_right,
+MM_tall_dark_and_roomy:connect_two_ways(MM_tall_dark_and_roomy_4W_door)
+MM_tall_dark_and_roomy_4W_door:connect_two_ways(MM_crystal_right_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("146_4W_doortype", "146_24", MM_Enemies["146_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("146_3E_doortype", "146_3", MM_Enemies["146_3"], false, keys) end
 )
+MM_crystal_right_3E_door:connect_two_ways(MM_crystal_right)
 -- , function() return HitRanged end)
 
 MM_crystal_right:connect_one_way("MM - Crystal Right Enemy #10", function() return CanKill("146_7_enemy") end)
@@ -670,6 +752,13 @@ MM_crystal_right:connect_one_way("MM - Crystal Right Enemy #12", function() retu
 MM_crystal_right:connect_two_ways(MM_crystal_middle)
 -- MM_crystal_middle:connect_two_ways(MM_crystal_middle)
 MM_crystal_middle:connect_one_way("MM - Crystal Mid Enemy #11", function() return CanKill("146_8_enemy") end)
+
+MM_crystal_middle:connect_two_ways(MM_crystal_middle_3N_door) --crystal switch bombs crack
+MM_crystal_middle_3N_door:connect_two_ways_entrance("", MM_crystal_middle_switch_1S_door,
+    function (keys, Current_Dungeon) return CheckDoor("146_3N_doortype", "146_3", MM_Enemies["146_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("146_1S_doortype", "146_1", MM_Enemies["146_1"], false, keys) end
+) --crystal switch bombs crack
+MM_crystal_middle_switch_1S_door:connect_two_ways(MM_crystal_middle_switch) --crystal switch bombs crack
 
 MM_crystal_middle:connect_two_ways(MM_crystal_left, function() return Has("bombs") end) --needs another room to be defined
 

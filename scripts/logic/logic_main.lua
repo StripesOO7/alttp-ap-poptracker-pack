@@ -184,6 +184,7 @@ function alttp_location.new(name, shortname, origin, map, inside_dungeon, door_t
     self.deadendColorBackup = deadendLocationCheck
     if room ~= nil then
         if door_type then
+            print(room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype")
             DOOR_TYPE_LOOKUP[room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype"] = self
         end
         -- print(name)
@@ -306,15 +307,20 @@ end
 -- acts as a shortcut for 2 connect_one_way_entrance-calls
 ---@param name string arbitrary name for the connection. isnt used anywhere
 ---@param exit string|alttp_location_new_return alttp_location_new_return or code/name
----@param rule? function
-function alttp_location:connect_two_ways_entrance(name, exit, rule)
+---@param rule1? function
+---@param rule2? function
+function alttp_location:connect_two_ways_entrance(name, exit, rule1, rule2)
     -- print(self.name)
     if exit == nil then -- for ER
         return
     end
     -- print(self.name)
-    self:connect_one_way_entrance(name, exit, rule)
-    exit:connect_one_way_entrance(name, self, rule)
+    self:connect_one_way_entrance(name, exit, rule1)
+    if rule2 then
+        exit:connect_one_way_entrance(name, self, rule2)
+    else
+        exit:connect_one_way_entrance(name, self, rule1)
+    end
 end
 
 -- creates a connection between 2 locations that is traversable in both ways but each connection follow different rules.
@@ -410,11 +416,11 @@ function alttp_location:discover(accessibility, keys, worldstate)
     if accessibility > 0 then -- if parent-location was accessible
         if current_dungeon_local ~= nil then
             for _, exit in pairs(self.exits) do
-                -- print(self.name, exit[1].name, exit[1].doortype)
-                -- print(string.sub(exit[1].doortype, 1, 7))
+                print(self.name, exit[1].name, exit[1].doortype)
+                print(string.sub(exit[1].doortype, 1, 7))
                 total_dungeon_doors_local = total_dungeon_doors_local + ((string.sub(exit[1].doortype, 1, 7) == "keydoor") and 1 or 0)
             end
-            -- print(total_dungeon_doors_local)
+            print(total_dungeon_doors_local)
         else
             total_dungeon_doors_local = 0
         end
@@ -595,6 +601,7 @@ function alttp_location:discover(accessibility, keys, worldstate)
                     if Tracker:FindObjectForCode("extra_prints").Active then
                         -- print(self.name, "to", location.name)
                         print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon, "which has ", total_dungeon_doors_local, "keydoors in total")
+                        print(key, keys, Current_Dungeon)
                         -- print("lower:", self.worldstate, worldstate, location.worldstate, Current_Dungeon)
                         -- if Current_Dungeon == nil then
                             -- print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "no current dungeon")--, "with worldstate:", worldstate)

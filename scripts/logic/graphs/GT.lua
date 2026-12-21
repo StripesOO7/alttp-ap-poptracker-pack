@@ -46,7 +46,7 @@ local GT_bottom_big_chest_room_isolated_edge = alttp_location.new("GT_bottom_big
 local GT_bottom_fairy_pit = alttp_location.new("GT_bottom_fairy_pit", "GT Bottom Fairy Pit")
 
 local GT_top_spike_crystal_switch = alttp_location.new("GT_top_spike_crystal_switch", "GT Top Spike Crystal Switch")
-local GT_top_4_mimics = alttp_location.new("GT_top_4_mimics", "GT Top 4 Mimics")
+local GT_top_mimics = alttp_location.new("GT_top_mimics", "GT Top 4 Mimics")
 local GT_top_mimics2 = alttp_location.new("GT_top_mimics2", "GT Top Mimics2")
 local GT_top_big_key_door = alttp_location.new("GT_top_big_key_door", "GT Top Big Key Door", nil, "", true, "open", 1, 1, 1, 1, 1, {"", "GT Top Big Key Door", "GT Top Big Key Door"})
 local GT_top_pinball_crystal_switch = alttp_location.new("GT_top_pinball_crystal_switch", "GT Top Pinball Crystal Switch")
@@ -137,7 +137,61 @@ GT_top_pre_aga2_hallway_2N_door = alttp_location.new("GT_top_pre_aga2_hallway_2N
 GT_top_aga2_3S_door = alttp_location.new("GT_top_aga2_3S_door", "GT Top Aga2 3S Door", nil, "", true, "open", 13, 6776, 6776, 460, 535, {"Ganon's Tower Top Doors", "GT Top Aga2 3S Door", "GT Top Aga2 3S Door"})
 
 
+GT_bottom_conveyor_cross_room_2W_door = alttp_location.new("GT_bottom_conveyor_cross_room_2W_door", "GT_bottom_conveyor_cross_room_2W_door", nil, "", true, "open")
+GT_bottom_bonk_pit_room_east_1E_door = alttp_location.new("GT_bottom_bonk_pit_room_east_1E_door", "GT_bottom_bonk_pit_room_east_1E_door", nil, "", true, "open")
+GT_bottom_bonk_pit_room_bottom_3E_door = alttp_location.new("GT_bottom_bonk_pit_room_bottom_3E_door", "GT_bottom_bonk_pit_room_bottom_3E_door", nil, "", true, "open")
+GT_bottom_map_room_4W_door = alttp_location.new("GT_bottom_map_room_4W_door", "GT_bottom_map_room_4W_door", nil, "", true, "open")
+GT_bottom_double_switch_room_1E_door = alttp_location.new("GT_bottom_double_switch_room_1E_door", "GT_bottom_double_switch_room_1E_door", nil, "", true, "open")
+GT_bottom_after_double_switch_room_2W_door = alttp_location.new("GT_bottom_after_double_switch_room_2W_door", "GT_bottom_after_double_switch_room_2W_door", nil, "", true, "open")
+GT_bottom_firesnake_room_after_pit_1S_door = alttp_location.new("GT_bottom_firesnake_room_after_pit_1S_door", "GT_bottom_firesnake_room_after_pit_1S_door", nil, "", true, "open")
+GT_bottom_teleporter_puzzle_room_A_side_3N_door = alttp_location.new("GT_bottom_teleporter_puzzle_room_A_side_3N_door", "GT_bottom_teleporter_puzzle_room_A_side_3N_door", nil, "", true, "open")
+GT_bottom_big_chest_room_3N_door = alttp_location.new("GT_bottom_big_chest_room_3N_door", "GT_bottom_big_chest_room_3N_door", nil, "", true, "open")
+GT_bottom_bobs_torch_1S_door = alttp_location.new("GT_bottom_bobs_torch_1S_door", "GT_bottom_bobs_torch_1S_door", nil, "", true, "open")
+GT_bottom_ice_fight_4N_door = alttp_location.new("GT_bottom_ice_fight_4N_door", "GT_bottom_ice_fight_4N_door", nil, "", true, "open")
+GT_bottom_big_key_room_2S_door = alttp_location.new("GT_bottom_big_key_room_2S_door", "GT_bottom_big_key_room_2S_door", nil, "", true, "open")
+GT_bottom_ice_fight_4W_door = alttp_location.new("GT_bottom_ice_fight_4W_door", "GT_bottom_ice_fight_4W_door", nil, "", true, "open")
+GT_bottom_four_torches_3E_door = alttp_location.new("GT_bottom_four_torches_3E_door", "GT_bottom_four_torches_3E_door", nil, "", true, "open")
+GT_bottom_four_torches_3N_door = alttp_location.new("GT_bottom_four_torches_3N_door", "GT_bottom_four_torches_3N_door", nil, "", true, "open")
+GT_bottom_fairy_pit_1S_door = alttp_location.new("GT_bottom_fairy_pit_1S_door", "GT_bottom_fairy_pit_1S_door", nil, "", true, "open")
+GT_bottom_tile_room_1E_door = alttp_location.new("GT_bottom_tile_room_1E_door", "GT_bottom_tile_room_1E_door", nil, "", true, "open")
+GT_bottom_torch_puzzle_2W_door = alttp_location.new("GT_bottom_torch_puzzle_2W_door", "GT_bottom_torch_puzzle_2W_door", nil, "", true, "open")
+GT_bottom_torch_puzzle_4W_door = alttp_location.new("GT_bottom_torch_puzzle_4W_door", "GT_bottom_torch_puzzle_4W_door", nil, "", true, "open")
+GT_bottom_pots_n_blocks_3E_door = alttp_location.new("GT_bottom_pots_n_blocks_3E_door", "GT_bottom_pots_n_blocks_3E_door", nil, "", true, "open")
+GT_bottom_gibdo_crystal_switch_room_2W_door = alttp_location.new("GT_bottom_gibdo_crystal_switch_room_2W_door", "GT_bottom_gibdo_crystal_switch_room_2W_door", nil, "", true, "open")
+GT_bottom_compass_room_1E_door = alttp_location.new("GT_bottom_compass_room_1E_door", "GT_bottom_compass_room_1E_door", nil, "", true, "open")
+GT_top_spike_crystal_switch_1S_door = alttp_location.new("GT_top_spike_crystal_switch_1S_door", "GT_top_spike_crystal_switch_1S_door", nil, "", true, "open")
+GT_top_mimics_3N_door = alttp_location.new("GT_top_mimics_3N_door", "GT_top_mimics_3N_door", nil, "", true, "open")
+GT_top_mimics_3E_door = alttp_location.new("GT_top_mimics_3E_door", "GT_top_mimics_3E_door", nil, "", true, "open")
+GT_top_mimics2_4W_door = alttp_location.new("GT_top_mimics2_4W_door", "GT_top_mimics2_4W_door", nil, "", true, "open")
+GT_top_mimics2_4N_door = alttp_location.new("GT_top_mimics2_4N_door", "GT_top_mimics2_4N_door", nil, "", true, "open")
+GT_top_big_key_door_2S_door = alttp_location.new("GT_top_big_key_door_2S_door", "GT_top_big_key_door_2S_door", nil, "", true, "open")
+GT_top_cannonball_bridge_2S_door = alttp_location.new("GT_top_cannonball_bridge_2S_door", "GT_top_cannonball_bridge_2S_door", nil, "", true, "open")
+GT_top_refill_room_4N_door = alttp_location.new("GT_top_refill_room_4N_door", "GT_top_refill_room_4N_door", nil, "", true, "open")
+GT_top_5_blocks_conveyor_2W_door = alttp_location.new("GT_top_5_blocks_conveyor_2W_door", "GT_top_5_blocks_conveyor_2W_door", nil, "", true, "open")
+GT_top_small_circle_conveyor_1E_door = alttp_location.new("GT_top_small_circle_conveyor_1E_door", "GT_top_small_circle_conveyor_1E_door", nil, "", true, "open")
+GT_top_small_circle_conveyor_1S_door = alttp_location.new("GT_top_small_circle_conveyor_1S_door", "GT_top_small_circle_conveyor_1S_door", nil, "", true, "open")
+GT_top_small_circle_conveyor_3N_door = alttp_location.new("GT_top_small_circle_conveyor_3N_door", "GT_top_small_circle_conveyor_3N_door", nil, "", true, "open")
+GT_top_ice_conveyor_1S_door = alttp_location.new("GT_top_ice_conveyor_1S_door", "GT_top_ice_conveyor_1S_door", nil, "", true, "open")
+GT_top_ice_floor_shooter_3N_door = alttp_location.new("GT_top_ice_floor_shooter_3N_door", "GT_top_ice_floor_shooter_3N_door", nil, "", true, "open")
+GT_top_pre_desert_refight_4W_door = alttp_location.new("GT_top_pre_desert_refight_4W_door", "GT_top_pre_desert_refight_4W_door", nil, "", true, "open")
+GT_top_desert_refight_3E_door = alttp_location.new("GT_top_desert_refight_3E_door", "GT_top_desert_refight_3E_door", nil, "", true, "open")
+GT_top_desert_refight_3N_door = alttp_location.new("GT_top_desert_refight_3N_door", "GT_top_desert_refight_3N_door", nil, "", true, "open")
+GT_top_quad_pots_1S_door = alttp_location.new("GT_top_quad_pots_1S_door", "GT_top_quad_pots_1S_door", nil, "", true, "open")
+GT_top_invisible_floor_wizzrobes_1S_door = alttp_location.new("GT_top_invisible_floor_wizzrobes_1S_door", "GT_top_invisible_floor_wizzrobes_1S_door", nil, "", true, "open")
+GT_top_dashing_bridge_EW_3N_door = alttp_location.new("GT_top_dashing_bridge_EW_3N_door", "GT_top_dashing_bridge_EW_3N_door", nil, "", true, "open")
+GT_top_dashing_bridge_EW_4N_door = alttp_location.new("GT_top_dashing_bridge_EW_4N_door", "GT_top_dashing_bridge_EW_4N_door", nil, "", true, "open")
+GT_top_center_conveyor_wizzrobes_2S_door = alttp_location.new("GT_top_center_conveyor_wizzrobes_2S_door", "GT_top_center_conveyor_wizzrobes_2S_door", nil, "", true, "open")
+GT_top_torch_puzzle_3E_door = alttp_location.new("GT_top_torch_puzzle_3E_door", "GT_top_torch_puzzle_3E_door", nil, "", true, "open")
+GT_top_staredown_4W_door = alttp_location.new("GT_top_staredown_4W_door", "GT_top_staredown_4W_door", nil, "", true, "open")
+GT_top_falling_torches_4N_door = alttp_location.new("GT_top_falling_torches_4N_door", "GT_top_falling_torches_4N_door", nil, "", true, "open")
+GT_top_mini_helmasaur_room_2S_door = alttp_location.new("GT_top_mini_helmasaur_room_2S_door", "GT_top_mini_helmasaur_room_2S_door", nil, "", true, "open")
+GT_top_mini_helmasaur_room_2W_door = alttp_location.new("GT_top_mini_helmasaur_room_2W_door", "GT_top_mini_helmasaur_room_2W_door", nil, "", true, "open")
+GT_top_bomb_conveyor_1E_door = alttp_location.new("GT_top_bomb_conveyor_1E_door", "GT_top_bomb_conveyor_1E_door", nil, "", true, "open")
+GT_top_bomb_conveyor_1S_door = alttp_location.new("GT_top_bomb_conveyor_1S_door", "GT_top_bomb_conveyor_1S_door", nil, "", true, "open")
+GT_top_crystal_switch_circles_3N_door = alttp_location.new("GT_top_crystal_switch_circles_3N_door", "GT_top_crystal_switch_circles_3N_door", nil, "", true, "open")
+
 ---
+
 local GT_Enemies = {
     ["12_0"] = nil,
     ["13_3"] = nil,
@@ -244,10 +298,12 @@ GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Pot #1")
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Enemy #1", function() return CanKill("139_1_enemy") end)
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Enemy #4", function() return CanKill("139_2_enemy") end)
 
-GT_bottom_conveyor_cross_room:connect_two_ways_stuck(GT_bottom_bonk_pit_room_east,
+GT_bottom_conveyor_cross_room:connect_two_ways(GT_bottom_conveyor_cross_room_2W_door)
+GT_bottom_conveyor_cross_room_2W_door:connect_two_ways_entrance("", GT_bottom_bonk_pit_room_east_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("139_2W_doortype", "139_2", GT_Enemies["139_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("139_1E_doortype", "139_13", GT_Enemies["139_13"], false, keys) end
 )
+GT_bottom_bonk_pit_room_east_1E_door:connect_two_ways(GT_bottom_bonk_pit_room_east)
 -- , function() return Has("hammer") end, function() return Has("hookshot") end)
 
 GT_bottom_bonk_pit_room_east:connect_two_ways(GT_bottom_bonk_pit_room_top, function() 
@@ -297,10 +353,13 @@ GT_bottom_bonk_pit_room_bottom:connect_one_way("GT - Hookshot South Platform Pot
 GT_bottom_bonk_pit_room_bottom:connect_one_way("GT - Hookshot South Platform Enemy #6", function() return CanKill("139_4_enemy") end)
 
 GT_bottom_bonk_pit_room_bottom:connect_two_ways(GT_bottom_bonk_pit_room_3S_door, function() return ALL(HitRanged, ANY("bombs", "redboomerang", "somaria")) end)
-GT_bottom_bonk_pit_room_bottom:connect_two_ways(GT_bottom_map_room,
+
+GT_bottom_bonk_pit_room_bottom:connect_two_ways(GT_bottom_bonk_pit_room_bottom_3E_door)
+GT_bottom_bonk_pit_room_bottom_3E_door:connect_two_ways_entrance("", GT_bottom_map_room_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("139_3E_doortype", "139_13", GT_Enemies["139_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("139_4W_doortype", "139_4", GT_Enemies["139_4"], false, keys) end
 )
+GT_bottom_map_room_4W_door:connect_two_ways(GT_bottom_map_room)
 -- , function(keys, Current_Dungeon)
 --     return ALL(
 --         Has("smallkey", keys + CountDoneDeadends(0, "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 4, keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Bottom Right/Conveyor Star Pits Pot Key/Conveyor Star Pits Pot Key", "@Ganon's Tower Top/Pre-Moldorm Chest/Pre-Moldorm Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 8)
@@ -322,10 +381,12 @@ GT_bottom_double_switch_room_1N_door:connect_two_ways(GT_bottom_double_switch_ro
 GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Key")
 GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Corners Pot #1")
 
-GT_bottom_double_switch_room:connect_two_ways(GT_bottom_after_double_switch_room,
+GT_bottom_double_switch_room:connect_two_ways(GT_bottom_double_switch_room_1E_door)
+GT_bottom_double_switch_room_1E_door:connect_two_ways_entrance("", GT_bottom_after_double_switch_room_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("155_1E_doortype", "155_1", GT_Enemies["155_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("155_2W_doortype", "155_2", GT_Enemies["155_2"], false, keys) end
 )
+GT_bottom_after_double_switch_room_2W_door:connect_two_ways(GT_bottom_after_double_switch_room)
 -- , function(keys, Current_Dungeon) 
 --     return ALL(
 --         ANY(
@@ -360,10 +421,12 @@ GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #3", function() return CanKill("125_3_enemy") end)
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #4", function() return CanKill("125_4_enemy") end)
 
-GT_bottom_firesnake_room_after_pit:connect_two_ways(GT_bottom_teleporter_puzzle_room_A_side,
+GT_bottom_firesnake_room_after_pit:connect_two_ways(GT_bottom_firesnake_room_after_pit_1S_door)
+GT_bottom_firesnake_room_after_pit_1S_door:connect_two_ways_entrance("", GT_bottom_teleporter_puzzle_room_A_side_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("125_1S_doortype", "125_12", GT_Enemies["125_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("125_3N_doortype", "125_3", GT_Enemies["125_3"], false, keys) end
 )
+GT_bottom_teleporter_puzzle_room_A_side_3N_door:connect_two_ways(GT_bottom_teleporter_puzzle_room_A_side)
 -- , function(keys, Current_Dungeon) return Has("smallkey", keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 4, keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Bottom Right/Conveyor Star Pits Pot Key/Conveyor Star Pits Pot Key", "@Ganon's Tower Top/Pre-Moldorm Chest/Pre-Moldorm Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 8), keys + 1 end)
 
 GT_bottom_teleporter_puzzle_room_A_side:connect_one_way("GT - Warp Maze Pot Rail Pot #4")
@@ -421,7 +484,13 @@ GT_bottom_big_chest_room_3S_door:connect_two_ways(GT_bottom_big_chest_room)
 GT_bottom_big_chest_room:connect_one_way("GT - Big Chest Enemy #11", function() return CanKill("140_5_enemy") end)
 GT_bottom_big_chest_room:connect_one_way("GT - Big Chest Enemy #14", function() return CanKill("140_8_enemy") end)
 GT_bottom_big_chest_room:connect_one_way("GT - Big Chest", function() return Has("bigkey") end)
-GT_bottom_big_chest_room:connect_one_way(GT_bottom_bobs_torch)
+
+GT_bottom_big_chest_room:connect_two_ways(GT_bottom_big_chest_room_3N_door)
+GT_bottom_big_chest_room_3N_door:connect_two_ways_entrance("", GT_bottom_bobs_torch_1S_door,
+    function (keys, Current_Dungeon) return CheckDoor("140_3N_doortype", "140_3", GT_Enemies["140_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("140_1S_doortype", "140_1", GT_Enemies["140_1"], false, keys) end
+)
+GT_bottom_bobs_torch_1S_door:connect_two_ways(GT_bottom_bobs_torch)
 
 GT_bottom_invisibile_bonk_room:connect_two_ways(GT_bottom_invisibile_bonk_room_2N_door)
 GT_bottom_invisibile_bonk_room_2N_door:connect_two_ways_entrance("", GT_bottom_above_ice_fight_4S_door,
@@ -444,26 +513,32 @@ GT_bottom_above_ice_fight:connect_one_way(GT_bottom_ice_fight) --to puzzle
 -- , function() return ALL("bombs", CanInteract(GT_bottom_above_ice_fight)) end)
 -- GT_bottom_above_ice_fight:connect_one_way(GT_bottom_ice_fight, function() return Has("bombs") end)
 
-GT_bottom_ice_fight:connect_two_ways(GT_bottom_big_key_room,
+GT_bottom_ice_fight:connect_two_ways(GT_bottom_ice_fight_4N_door)
+GT_bottom_ice_fight_4N_door:connect_two_ways_entrance("", GT_bottom_big_key_room_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("28_4N_doortype", "28_4", GT_Enemies["28_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("28_2S_doortype", "28_2", GT_Enemies["28_2"], false, keys) end
 )
+GT_bottom_big_key_room_2S_door:connect_two_ways(GT_bottom_big_key_room)
 -- , function() return GetBossRef("gt_ice") end)
 
 GT_bottom_big_key_room:connect_one_way("GT - Big Key Chest")
 GT_bottom_big_key_room:connect_one_way("GT - Big Key Room Left")
 GT_bottom_big_key_room:connect_one_way("GT - Big Key Room Right")
 
-GT_bottom_ice_fight:connect_one_way(GT_bottom_four_torches,
-    function (keys, Current_Dungeon) return CheckDoor("28_4E_doortype", "28_4", GT_Enemies["28_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("28_3W_doortype", "28_3", GT_Enemies["28_3"], false, keys) end
+GT_bottom_ice_fight:connect_two_ways(GT_bottom_ice_fight_4W_door)
+GT_bottom_ice_fight_4W_door:connect_two_ways_entrance("", GT_bottom_four_torches_3E_door,
+    function (keys, Current_Dungeon) return CheckDoor("28_4W_doortype", "28_4", GT_Enemies["28_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("28_3E_doortype", "28_3", GT_Enemies["28_3"], false, keys) end
 )
+GT_bottom_four_torches_3E_door:connect_two_ways(GT_bottom_four_torches)
 -- , function() return GetBossRef("gt_ice") end)
 
-GT_bottom_four_torches:connect_two_ways(GT_bottom_fairy_pit,
+GT_bottom_four_torches:connect_two_ways(GT_bottom_four_torches_3N_door)
+GT_bottom_four_torches_3N_door:connect_two_ways_entrance("", GT_bottom_fairy_pit_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("28_3N_doortype", "28_3", GT_Enemies["28_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("28_1S_doortype", "28_1", GT_Enemies["28_1"], false, keys) end
 )
+GT_bottom_fairy_pit_1S_door:connect_two_ways(GT_bottom_fairy_pit)
 
 GT_bottom_fairy_pit:connect_one_way("GT - Fairy Abyss Enemy #8", function() return CanKill("28_7_enemy") end)
 GT_bottom_fairy_pit:connect_one_way("GT - Fairy Abyss Enemy #9", function() return CanKill("28_8_enemy") end)
@@ -508,10 +583,12 @@ GT_bottom_tile_room:connect_one_way("GT - Tile Room Enemy #3", function() return
 GT_bottom_tile_room:connect_one_way("GT - Tile Room Enemy #4", function() return CanKill("141_3_enemy") end)
 GT_bottom_tile_room:connect_one_way("GT - Tile Room Enemy #5", function() return CanKill("141_4_enemy") end)
 
-GT_bottom_tile_room:connect_two_ways(GT_bottom_torch_puzzle,
+GT_bottom_tile_room:connect_two_ways(GT_bottom_tile_room_1E_door)
+GT_bottom_tile_room_1E_door:connect_two_ways_entrance("", GT_bottom_torch_puzzle_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("141_1E_doortype", "141_0", GT_Enemies["141_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("141_2W_doortype", "141_24", GT_Enemies["141_24"], false, keys) end
 )
+GT_bottom_torch_puzzle_2W_door:connect_two_ways(GT_bottom_torch_puzzle)
 -- , function(keys, Current_Dungeon) 
 --     return Has("smallkey", keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 3, keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Left/Firesnake Room/Firesnake Room", "@Ganon's Tower Bottom Left/Map Chest/Map Chest", "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Top/Pre-Moldorm Chest/Pre-Moldorm Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 7), keys + 1
 -- end)
@@ -540,10 +617,13 @@ GT_bottom_torch_puzzle:connect_one_way("GT - Speed Torch Enemy #11", function() 
 GT_bottom_torch_puzzle:connect_one_way("GT - Speed Torch Enemy #12", function() return CanKill("141_11_enemy") end)
 GT_bottom_torch_puzzle:connect_one_way("GT - Speed Torch Enemy #13", function() return CanKill("141_12_enemy") end)
 
-GT_bottom_torch_puzzle:connect_two_ways(GT_bottom_pots_n_blocks,
+GT_bottom_torch_puzzle:connect_two_ways(GT_bottom_torch_puzzle_4W_door)
+GT_bottom_torch_puzzle_4W_door:connect_two_ways_entrance("", GT_bottom_pots_n_blocks_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("141_4W_doortype", "141_24", GT_Enemies["141_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("141_3E_doortype", "141_3", GT_Enemies["141_3"], false, keys) end
 )
+GT_bottom_pots_n_blocks_3E_door:connect_two_ways(GT_bottom_pots_n_blocks)
+
 GT_bottom_pots_n_blocks:connect_one_way("GT - Pots n Blocks Pot #3")
 -- GT_bottom_pots_n_blocks:connect_one_way("GT - Pots n Blocks Pot #4")
 -- GT_bottom_pots_n_blocks:connect_one_way("GT - Pots n Blocks Pot #5")
@@ -572,10 +652,12 @@ GT_bottom_gibdo_crystal_switch_room:connect_one_way("GT - Crystal Conveyor Left 
 GT_bottom_gibdo_crystal_switch_room:connect_one_way("GT - Crystal Conveyor Enemy #4", function() return CanKill("157_3_enemy") end)
 GT_bottom_gibdo_crystal_switch_room:connect_one_way("GT - Crystal Conveyor Corner Enemy #6", function() return CanKill("157_5_enemy") end)
 
-GT_bottom_gibdo_crystal_switch_room:connect_two_ways(GT_bottom_compass_room,
+GT_bottom_gibdo_crystal_switch_room:connect_two_ways(GT_bottom_gibdo_crystal_switch_room_2W_door)
+GT_bottom_gibdo_crystal_switch_room_2W_door:connect_two_ways_entrance("", GT_bottom_compass_room_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("157_2E_doortype", "157_2", GT_Enemies["157_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("157_1W_doortype", "157_1", GT_Enemies["157_1"], false, keys) end
 )
+GT_bottom_compass_room_1E_door:connect_two_ways(GT_bottom_compass_room)
 
 GT_bottom_compass_room:connect_one_way("GT - Compass Room Top Left")
 GT_bottom_compass_room:connect_one_way("GT - Compass Room Top Right")
@@ -659,22 +741,26 @@ GT_top_spike_crystal_switch:connect_one_way("GT - Crystal Paths Enemy #3", funct
 GT_top_spike_crystal_switch:connect_one_way("GT - Crystal Paths Enemy #4", function() return CanKill("107_2_enemy") end)
 GT_top_spike_crystal_switch:connect_one_way("GT - Crystal Paths Enemy #5", function() return CanKill("107_3_enemy") end)
 
-GT_top_spike_crystal_switch:connect_two_ways_stuck(GT_top_4_mimics,
+GT_top_spike_crystal_switch:connect_two_ways(GT_top_spike_crystal_switch_1S_door)
+GT_top_spike_crystal_switch_1S_door:connect_two_ways_entrance("", GT_top_mimics_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("107_1S_doortype", "107_1", GT_Enemies["107_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("107_3N_doortype", "107_3", GT_Enemies["107_3"], false, keys) end
 )
--- , function() return CanInteract(GT_top_4_mimics) end, function() return CanKill("107_1_enemy","107_2_enemy","107_3_enemy") end, function() return CanInteract(GT_top_4_mimics) end, function() return CanKill("107_4_enemy","107_5_enemy","107_6_enemy","107_7_enemy") end)
+GT_top_mimics_3N_door:connect_two_ways(GT_top_mimics)
+-- , function() return CanInteract(GT_top_mimics) end, function() return CanKill("107_1_enemy","107_2_enemy","107_3_enemy") end, function() return CanInteract(GT_top_mimics) end, function() return CanKill("107_4_enemy","107_5_enemy","107_6_enemy","107_7_enemy") end)
 
--- GT_top_4_mimics:connect_one_way("GT - Mimics 1 Enemy #6", function() return CanKill("") end)
-GT_top_4_mimics:connect_one_way("GT - Mimics 1 Enemy #7", function() return CanKill("107_4_enemy") end)
-GT_top_4_mimics:connect_one_way("GT - Mimics 1 Enemy #8", function() return CanKill("107_5_enemy") end)
-GT_top_4_mimics:connect_one_way("GT - Mimics 1 Enemy #9", function() return CanKill("107_6_enemy") end)
-GT_top_4_mimics:connect_one_way("GT - Mimics 1 Enemy #10", function() return CanKill("107_7_enemy") end)
+-- GT_top_mimics:connect_one_way("GT - Mimics 1 Enemy #6", function() return CanKill("") end)
+GT_top_mimics:connect_one_way("GT - Mimics 1 Enemy #7", function() return CanKill("107_4_enemy") end)
+GT_top_mimics:connect_one_way("GT - Mimics 1 Enemy #8", function() return CanKill("107_5_enemy") end)
+GT_top_mimics:connect_one_way("GT - Mimics 1 Enemy #9", function() return CanKill("107_6_enemy") end)
+GT_top_mimics:connect_one_way("GT - Mimics 1 Enemy #10", function() return CanKill("107_7_enemy") end)
 
-GT_top_4_mimics:connect_two_ways_stuck(GT_top_mimics2,
+GT_top_mimics:connect_two_ways(GT_top_mimics_3E_door)
+GT_top_mimics_3E_door:connect_two_ways_entrance("", GT_top_mimics2_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("107_3E_doortype", "107_3", GT_Enemies["107_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("107_4W_doortype", "107_4", GT_Enemies["107_4"], false, keys) end
 )
+GT_top_mimics2_4W_door:connect_two_ways(GT_top_mimics2)
 -- , function() return CanKill("107_4_enemy","107_5_enemy","107_6_enemy","107_7_enemy") end, function() return CanKill("107_8_enemy","107_9_enemy","107_10_enemy","107_11_enemy") end)
 
 GT_top_mimics2:connect_one_way("GT - Mimics 2 Pot #7")
@@ -684,10 +770,12 @@ GT_top_mimics2:connect_one_way("GT - Mimics 2 Enemy #12", function() return CanK
 GT_top_mimics2:connect_one_way("GT - Mimics 2 Enemy #13", function() return CanKill("107_10_enemy") end)
 GT_top_mimics2:connect_one_way("GT - Mimics 2 Enemy #14", function() return CanKill("107_11_enemy") end)
 
-GT_top_mimics2:connect_two_ways_stuck(GT_top_big_key_door,
+GT_top_mimics2:connect_two_ways(GT_top_mimics2_4N_door)
+GT_top_mimics2_4N_door:connect_two_ways_entrance("", GT_top_big_key_door_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("107_4N_doortype", "107_4", GT_Enemies["107_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("107_2S_doortype", "107_2", GT_Enemies["107_2"], false, keys) end
 )
+GT_top_big_key_door_2S_door:connect_two_ways(GT_top_big_key_door)
 -- , function() return CanKill("107_8_enemy","107_9_enemy","107_10_enemy","107_11_enemy") end)
 
 GT_top_big_key_door:connect_two_ways(GT_top_big_keydoor_2N_door)
@@ -718,10 +806,12 @@ GT_top_pinball_crystal_switch_2E_door:connect_two_ways_entrance("", GT_top_canno
 
 GT_top_cannonball_bridge_1W_door:connect_two_ways(GT_top_cannonball_bridge)
 
-GT_top_cannonball_bridge:connect_two_ways_stuck(GT_top_refill_room,
+GT_top_cannonball_bridge:connect_two_ways(GT_top_cannonball_bridge_2S_door)
+GT_top_cannonball_bridge_2S_door:connect_two_ways_entrance("", GT_top_refill_room_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("92_2S_doortype", "92_12", GT_Enemies["92_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("92_4N_doortype", "92_4", GT_Enemies["92_4"], false, keys) end
 )
+GT_top_refill_room_4N_door:connect_two_ways(GT_top_refill_room)
 -- , function() return ANY("boots", "bombs") end, function() return ANY("bombs", "hookshot") end) -- todo
 
 GT_top_refill_room:connect_one_way("GT - Refill Pot #1")
@@ -748,10 +838,12 @@ GT_top_5_blocks_conveyor:connect_one_way("GT - Gauntlet 1 Enemy #5", function() 
 GT_top_5_blocks_conveyor:connect_one_way("GT - Gauntlet 1 Enemy #6", function() return CanKill("93_6_enemy") end)
 GT_top_5_blocks_conveyor:connect_one_way("GT - Gauntlet 1 Enemy #7", function() return CanKill("93_7_enemy") end)
 
-GT_top_5_blocks_conveyor:connect_two_ways_stuck(GT_top_small_circle_conveyor,
+GT_top_5_blocks_conveyor:connect_two_ways(GT_top_5_blocks_conveyor_2W_door)
+GT_top_5_blocks_conveyor_2W_door:connect_two_ways_entrance("", GT_top_small_circle_conveyor_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("93_2W_doortype", "93_2", GT_Enemies["93_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("93_1E_doortype", "93_1", GT_Enemies["93_1"], false, keys) end
 )
+GT_top_small_circle_conveyor_1E_door:connect_two_ways(GT_top_small_circle_conveyor)
 -- , 
 -- function() return CanKill("93_4_enemy","93_5_enemy","93_6_enemy","93_7_enemy") end, 
 -- function() return CanKill("93_1_enemy","93_2_enemy","93_3_enemy","93_8_enemy") end)
@@ -765,10 +857,12 @@ GT_top_small_circle_conveyor:connect_one_way("GT - Gauntlet 2 Enemy #2", functio
 GT_top_small_circle_conveyor:connect_one_way("GT - Gauntlet 2 Enemy #3", function() return CanKill("93_3_enemy") end)
 GT_top_small_circle_conveyor:connect_one_way("GT - Gauntlet 2 Enemy #8", function() return CanKill("93_8_enemy") end)
 
-GT_top_small_circle_conveyor:connect_two_ways_stuck(GT_top_big_circle_conveyor,
+GT_top_small_circle_conveyor:connect_two_ways(GT_top_small_circle_conveyor_1S_door)
+GT_top_small_circle_conveyor_1S_door:connect_two_ways_entrance("", GT_top_small_circle_conveyor_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("93_1S_doortype", "93_1", GT_Enemies["93_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("93_3N_doortype", "93_3", GT_Enemies["93_3"], false, keys) end
 )
+GT_top_small_circle_conveyor_3N_door:connect_two_ways(GT_top_small_circle_conveyor)
 -- , 
 -- function() return CanKill("93_1_enemy","93_2_enemy","93_3_enemy","93_8_enemy") end, 
 -- function() return CanKill("93_9_enemy","93_10_enemy","93_11_enemy","93_12_enemy","93_13_enemy") end)
@@ -799,10 +893,12 @@ GT_top_ice_conveyor:connect_one_way("GT - Gauntlet 4 Enemy #2", function() retur
 GT_top_ice_conveyor:connect_one_way("GT - Gauntlet 4 Enemy #3", function() return CanKill("109_3_enemy") end)
 GT_top_ice_conveyor:connect_one_way("GT - Gauntlet 4 Enemy #4", function() return CanKill("109_4_enemy") end)
 
-GT_top_ice_conveyor:connect_two_ways_stuck(GT_top_ice_floor_shooter,
+GT_top_ice_conveyor:connect_two_ways(GT_top_ice_conveyor_1S_door)
+GT_top_ice_conveyor_1S_door:connect_two_ways_entrance("", GT_top_ice_floor_shooter_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("109_1S_doortype", "109_1", GT_Enemies["109_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("109_3N_doortype", "109_3", GT_Enemies["109_3"], false, keys) end
 )
+GT_top_ice_floor_shooter_3N_door:connect_two_ways(GT_top_ice_floor_shooter)
 -- , 
 -- function() return CanKill("109_1_enemy","109_2_enemy","109_3_enemy","109_4_enemy") end, 
 -- function() return CanKill("109_5_enemy","109_6_enemy","109_7_enemy","109_8_enemy","109_9_enemy") end)
@@ -827,10 +923,12 @@ GT_top_pre_desert_refight_4E_door:connect_two_ways_stuck(GT_top_pre_desert_refig
 
 GT_top_pre_desert_refight:connect_one_way("GT - Beam Dash Enemy #4", function() return CanKill("108_4_enemy") end)
 
-GT_top_pre_desert_refight:connect_two_ways_stuck(GT_top_desert_refight,
+GT_top_pre_desert_refight:connect_two_ways(GT_top_pre_desert_refight_4W_door)
+GT_top_pre_desert_refight_4W_door:connect_two_ways_entrance("", GT_top_desert_refight_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("108_4W_doortype", "108_4", GT_Enemies["108_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("108_3E_doortype", "108_3", GT_Enemies["108_3"], false, keys) end
 )
+GT_top_desert_refight_3E_door:connect_two_ways(GT_top_desert_refight)
 -- , nil, function() return GetBossRef("gt_lanmo") end)
 
 GT_top_desert_refight:connect_one_way("GT - Lanmolas 2 Enemy #1", function() return CanKill("108_1_enemy") end)
@@ -838,10 +936,12 @@ GT_top_desert_refight:connect_one_way("GT - Lanmolas 2 Enemy #2", function() ret
 GT_top_desert_refight:connect_one_way("GT - Lanmolas 2 Enemy #3", function() return CanKill("108_3_enemy") end)
 GT_top_desert_refight:connect_one_way("GT - Lanmolas 2 Enemy #5", function() return CanKill("108_5_enemy") end)
 
-GT_top_desert_refight:connect_two_ways(GT_top_quad_pots,
+GT_top_desert_refight:connect_two_ways(GT_top_desert_refight_3N_door)
+GT_top_desert_refight_3N_door:connect_two_ways_entrance("", GT_top_quad_pots_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("108_3N_doortype", "108_3", GT_Enemies["108_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("108_1S_doortype", "108_1", GT_Enemies["108_1"], false, keys) end
 )
+GT_top_quad_pots_1S_door:connect_two_ways(GT_top_quad_pots)
 -- , function() return GetBossRef("gt_lanmo") end)
 
 GT_top_quad_pots:connect_one_way("GT - Quad Pot Pot #1")
@@ -861,10 +961,12 @@ GT_top_invisible_floor_wizzrobes:connect_one_way("GT - Wizzrobes 1 Enemy #3", fu
 GT_top_invisible_floor_wizzrobes:connect_one_way("GT - Wizzrobes 1 Enemy #4", function() return CanKill("165_4_enemy") end)
 GT_top_invisible_floor_wizzrobes:connect_one_way("GT - Wizzrobes 1 Enemy #8", function() return CanKill("165_8_enemy") end)
 
-GT_top_invisible_floor_wizzrobes:connect_two_ways_stuck(GT_top_dashing_bridge_EW,
+GT_top_invisible_floor_wizzrobes:connect_two_ways(GT_top_invisible_floor_wizzrobes_1S_door)
+GT_top_invisible_floor_wizzrobes_1S_door:connect_two_ways_entrance("", GT_top_dashing_bridge_EW_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("165_1S_doortype", "165_1", GT_Enemies["165_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("165_3N_doortype", "165_34", GT_Enemies["165_34"], false, keys) end
 )
+GT_top_dashing_bridge_EW_3N_door:connect_two_ways(GT_top_dashing_bridge_EW)
 -- , 
 -- function() return CanKill("165_3_enemy","165_4_enemy","165_8_enemy") end, 
 -- function() return CanKill("165_11_enemy","165_12_enemy") end)
@@ -872,10 +974,12 @@ GT_top_invisible_floor_wizzrobes:connect_two_ways_stuck(GT_top_dashing_bridge_EW
 GT_top_dashing_bridge_EW:connect_one_way("GT - Dashing Bridge Enemy #11", function() return CanKill("165_11_enemy") end)
 GT_top_dashing_bridge_EW:connect_one_way("GT - Dashing Bridge Enemy #12", function() return CanKill("165_12_enemy") end)
 
-GT_top_dashing_bridge_EW:connect_two_ways_stuck(GT_top_center_conveyor_wizzrobes,
+GT_top_dashing_bridge_EW:connect_two_ways(GT_top_dashing_bridge_EW_4N_door)
+GT_top_dashing_bridge_EW_4N_door:connect_two_ways_entrance("", GT_top_center_conveyor_wizzrobes_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("165_4N_doortype", "165_34", GT_Enemies["165_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("165_2S_doortype", "165_2", GT_Enemies["165_2"], false, keys) end
 )
+GT_top_center_conveyor_wizzrobes_2S_door:connect_two_ways(GT_top_center_conveyor_wizzrobes)
 -- , nil, function() return CanKill("165_1_enemy","165_2_enemy","165_5_enemy","165_6_enemy","165_7_enemy") end)
 
 GT_top_center_conveyor_wizzrobes:connect_one_way("GT - Wizzrobes 2 Enemy #1", function() return CanKill("165_1_enemy") end)
@@ -913,10 +1017,12 @@ GT_top_torch_puzzle:connect_one_way("GT - Torch Cross Pot #1")
 -- GT_top_torch_puzzle:connect_one_way("GT - Torch Cross Pot #6")
 GT_top_torch_puzzle:connect_one_way("GT - Torch Cross Enemy #1", function() return CanKill("150_1_enemy") end)
 
-GT_top_torch_puzzle:connect_two_ways_stuck(GT_top_staredown,
+GT_top_torch_puzzle:connect_two_ways(GT_top_torch_puzzle_3E_door)
+GT_top_torch_puzzle_3E_door:connect_two_ways_entrance("", GT_top_staredown_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("150_3E_doortype", "150_13", GT_Enemies["150_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("150_4W_doortype", "150_4", GT_Enemies["150_4"], false, keys) end
 )
+GT_top_staredown_4W_door:connect_two_ways(GT_top_staredown)
 -- , function() return Has("firesource") end, nil)
 
 GT_top_staredown:connect_one_way("GT - Staredown Pot #7")
@@ -933,10 +1039,12 @@ GT_top_falling_torches_4S_door:connect_two_ways(GT_top_falling_torches)
 GT_top_falling_torches:connect_one_way("GT - Falling Torches Enemy #10", function() return CanKill("61_6_enemy") end)
 GT_top_falling_torches:connect_one_way("GT - Falling Torches Enemy #11", function() return CanKill("61_7_enemy") end)
 
-GT_top_falling_torches:connect_two_ways_stuck(GT_top_mini_helmasaur_room,
+GT_top_falling_torches:connect_two_ways(GT_top_falling_torches_4N_door)
+GT_top_falling_torches_4N_door:connect_two_ways_entrance("", GT_top_mini_helmasaur_room_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("61_4N_doortype", "61_4", GT_Enemies["61_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("61_2S_doortype", "61_2", GT_Enemies["61_2"], false, keys) end
 )
+GT_top_mini_helmasaur_room_2S_door:connect_two_ways(GT_top_mini_helmasaur_room)
 -- , function() return Has("firesource") end, nil)
 
 
@@ -949,10 +1057,12 @@ GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Enemy #4", 
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Enemy #5", function() return CanKill("61_3_enemy") end)
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Enemy #6", function() return CanKill("61_4_enemy") end)
 
-GT_top_mini_helmasaur_room:connect_two_ways(GT_top_bomb_conveyor,
+GT_top_mini_helmasaur_room:connect_two_ways(GT_top_mini_helmasaur_room_2W_door)
+GT_top_mini_helmasaur_room_2W_door:connect_two_ways(GT_top_bomb_conveyor_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("61_2W_doortype", "61_2", GT_Enemies["61_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("61_1E_doortype", "61_1", GT_Enemies["61_1"], false, keys) end
 )
+GT_top_bomb_conveyor_1E_door:connect_two_ways(GT_top_bomb_conveyor)
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 3, keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Left/Firesnake Room/Firesnake Room", "@Ganon's Tower Bottom Left/Map Chest/Map Chest", "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Bottom Right/Compass Chest/Compass Chest", "@Ganon's Tower Bottom Right/Conveyor Star Pits Pot Key/Conveyor Star Pits Pot Key", "@Ganon's Tower Top/Pre-Moldorm Chest/Pre-Moldorm Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 7
 --     ), KDSreturn(keys , keys + 1)
@@ -961,10 +1071,12 @@ GT_top_mini_helmasaur_room:connect_two_ways(GT_top_bomb_conveyor,
 GT_top_bomb_conveyor:connect_one_way("GT - Bomb Conveyor Enemy #7", function() return CanKill("61_5_enemy") end)
 -- GT_top_bomb_conveyor:connect_one_way("GT - Bomb Conveyor Enemy #8", function() return CanKill("") end)
 
-GT_top_bomb_conveyor:connect_two_ways(GT_top_crystal_switch_circles,
+GT_top_bomb_conveyor:connect_two_ways(GT_top_bomb_conveyor_1S_door)
+GT_top_bomb_conveyor_1S_door:connect_two_ways(GT_top_crystal_switch_circles_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("61_1S_doortype", "61_1", GT_Enemies["61_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("61_3N_doortype", "61_3", GT_Enemies["61_3"], false, keys) end
 )
+GT_top_crystal_switch_circles_3N_door:connect_two_ways(GT_top_crystal_switch_circles)
 -- , function() return Has("bombs") end)
 
 GT_top_crystal_switch_circles:connect_one_way("GT - Pre Moldorm Chest")

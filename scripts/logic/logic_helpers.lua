@@ -149,7 +149,7 @@ end
 ---function to determine if a given item has been obtained/is active or has the needed amount
 ---@param item string
 ---@return integer
-function CheckKeys(item)
+function CheckKeys(item, amount, amountInLogic)
     local string_args = "CheckKeys"..tostring(item)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
     if CachedValues[string_args] then
         return CachedValues[string_args]
@@ -1858,13 +1858,24 @@ end
 
 
 local door_stage_lookup_functions = {
-    [0] = function() return true end, --unknown
-    [1] = function(keys) return CheckKeys("smallkey"), keys+1 end, --smallkeydoor
-    [2] = function() return CheckKeys("bigkey") end, --bigkeydoor
-    [3] = function() return true end, --opendoor
-    [4] = function() return ANY("bombs", "boots") end, --dashdoor
-    [5] = function() return Has("bombs") end, --bombdoor
-    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present)end, --trapdoor
+    [0] = function(keys) return true, keys end, --unknown
+    [1] = function(keys) 
+        print("------------")
+        print("check door")
+        print("------------")
+        local key_check = CheckKeys("smallkey", keys, keys)
+        if key_check then
+            keys = keys + 1
+            return key_check, keys
+        else
+            return key_check, keys
+        end
+    end, --smallkeydoor
+    [2] = function(keys) return CheckKeys("bigkey", 1, 1), keys end, --bigkeydoor
+    [3] = function(keys) return true, keys end, --opendoor
+    [4] = function(keys) return ANY("bombs", "boots"), keys end, --dashdoor
+    [5] = function(keys) return Has("bombs"), keys end, --bombdoor
+    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present), keys end, --trapdoor
 }
 
 ---comment
@@ -1873,10 +1884,13 @@ local door_stage_lookup_functions = {
 ---@param enemy_table nil|string[]
 ---@param statue_present boolean
 ---@param keys integer
----@return integer
+---@return integer, integer
 function CheckDoor(door, room_quadrant, enemy_table, statue_present, keys)
     local door_state = Tracker:FindObjectForCode(door).CurrentStage
-    return door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present)
+    local key_return
+    local lookup_return
+    lookup_return, key_return =  door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present)
+    return lookup_return, key_return
 
 end
 

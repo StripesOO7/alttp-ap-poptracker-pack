@@ -55,6 +55,37 @@ DP_back_torch_room_1N_door = alttp_location.new("DP_back_torch_room_1N_door", "D
 DP_back_beamos_hallway_2N_door = alttp_location.new("DP_back_beamos_hallway_2N_door", "DP Back Beamos Hallway 2N Door", nil, "", true, "open", 83, 1912, 1912, 2540, 2590, {"Desert Palace Back Doors", "DP Back Beamos Hallway 2N Door", "DP Back Beamos Hallway 2N Door"})
 DP_back_boss_room_3S_door = alttp_location.new("DP_back_boss_room_3S_door", "DP Back Boss Room 3S Door", nil, "", true, "open", 51, 1656, 1656, 2030, 2070, {"Desert Palace Back Doors", "DP Back Boss Room 3S Door", "DP Back Boss Room 3S Door"})
 
+
+DP_west_sandworm_corner_4N_door = alttp_location.new("DP_west_sandworm_corner_4N_door", "DP_west_sandworm_corner_4N_door", nil, "", true, "open")
+DP_torch_room_2S_door = alttp_location.new("DP_torch_room_2S_door", "DP_torch_room_2S_door", nil, "", true, "open")
+DP_west_sandworm_corner_4W_door = alttp_location.new("DP_west_sandworm_corner_4W_door", "DP_west_sandworm_corner_4W_door", nil, "", true, "open")
+DP_pot_circle_3E_door = alttp_location.new("DP_pot_circle_3E_door", "DP_pot_circle_3E_door", nil, "", true, "open")
+DP_pot_circle_3N_door = alttp_location.new("DP_pot_circle_3N_door", "DP_pot_circle_3N_door", nil, "", true, "open")
+DP_big_chest_room_1S_door = alttp_location.new("DP_big_chest_room_1S_door", "DP_big_chest_room_1S_door", nil, "", true, "open")
+DP_west_wing_4W_door = alttp_location.new("DP_west_wing_4W_door", "DP_west_wing_4W_door", nil, "", true, "open")
+DP_left_lobby_3E_door = alttp_location.new("DP_left_lobby_3E_door", "DP_left_lobby_3E_door", nil, "", true, "open")
+DP_left_lobby_3N_door = alttp_location.new("DP_left_lobby_3N_door", "DP_left_lobby_3N_door", nil, "", true, "open")
+DP_left_fairy_fountain_1S_door = alttp_location.new("DP_left_fairy_fountain_1S_door", "DP_left_fairy_fountain_1S_door", nil, "", true, "open")
+DP_north_hallway_3N_door = alttp_location.new("DP_north_hallway_3N_door", "DP_north_hallway_3N_door", nil, "", true, "open")
+DP_map_chest_room_1S_door = alttp_location.new("DP_map_chest_room_1S_door", "DP_map_chest_room_1S_door", nil, "", true, "open")
+DP_north_hallway_4N_door = alttp_location.new("DP_north_hallway_4N_door", "DP_north_hallway_4N_door", nil, "", true, "open")
+DP_map_chest_room_2S_door = alttp_location.new("DP_map_chest_room_2S_door", "DP_map_chest_room_2S_door", nil, "", true, "open")
+DP_east_3_pots_3N_door = alttp_location.new("DP_east_3_pots_3N_door", "DP_east_3_pots_3N_door", nil, "", true, "open")
+DP_trap_room_1S_door = alttp_location.new("DP_trap_room_1S_door", "DP_trap_room_1S_door", nil, "", true, "open")
+DP_east_wing_1E_door = alttp_location.new("DP_east_wing_1E_door", "DP_east_wing_1E_door", nil, "", true, "open")
+DP_compass_room_2W_door = alttp_location.new("DP_compass_room_2W_door", "DP_compass_room_2W_door", nil, "", true, "open")
+DP_east_wing_3E_door = alttp_location.new("DP_east_wing_3E_door", "DP_east_wing_3E_door", nil, "", true, "open")
+DP_right_lobby_4W_door = alttp_location.new("DP_right_lobby_4W_door", "DP_right_lobby_4W_door", nil, "", true, "open")
+DP_back_lobby_3N_door = alttp_location.new("DP_back_lobby_3N_door", "DP_back_lobby_3N_door", nil, "", true, "open")
+DP_back_tiles1_room_1S_door = alttp_location.new("DP_back_tiles1_room_1S_door", "DP_back_tiles1_room_1S_door", nil, "", true, "open")
+DP_back_bridge_room_1S_door = alttp_location.new("DP_back_bridge_room_1S_door", "DP_back_bridge_room_1S_door", nil, "", true, "open")
+DP_back_four_statues_3N_door = alttp_location.new("DP_back_four_statues_3N_door", "DP_back_four_statues_3N_door", nil, "", true, "open")
+DP_back_four_statues_3E_door = alttp_location.new("DP_back_four_statues_3E_door", "DP_back_four_statues_3E_door", nil, "", true, "open")
+DP_back_beamos_hallway_4W_door = alttp_location.new("DP_back_beamos_hallway_4W_door", "DP_back_beamos_hallway_4W_door", nil, "", true, "open")
+DP_back_tiles2_room_4N_door = alttp_location.new("DP_back_tiles2_room_4N_door", "DP_back_tiles2_room_4N_door", nil, "", true, "open")
+DP_back_torch_room_2S_door = alttp_location.new("DP_back_torch_room_2S_door", "DP_back_torch_room_2S_door", nil, "", true, "open")
+
+
 ---
 
 local DP_Enemies = {
@@ -102,10 +133,10 @@ DP_main_room:connect_one_way("DP - Main Lobby Enemy #5", function() return CanKi
 DP_main_room:connect_one_way("DP - Main Lobby Enemy #6", function() return CanKill("132_6_enemy") end)
 DP_main_room:connect_one_way("DP - Main Lobby Enemy #7", function() return CanKill("132_7_enemy") end)
 
-DP_main_room:connect_two_ways_entrance("", DP_main_room_N_door)
-DP_main_room:connect_two_ways_entrance("", DP_main_room_1N_door)
-DP_main_room:connect_two_ways_entrance("", DP_main_room_2N_door)
-DP_main_room:connect_two_ways_entrance("", DP_main_room_E_door)
+DP_main_room:connect_two_ways(DP_main_room_N_door)
+DP_main_room:connect_two_ways(DP_main_room_1N_door)
+DP_main_room:connect_two_ways(DP_main_room_2N_door)
+DP_main_room:connect_two_ways(DP_main_room_E_door)
 
 DP_main_room_N_door:connect_two_ways_entrance("", DP_main_room_deadend_S_door)
 DP_main_room_deadend_S_door:connect_two_ways(DP_main_room_deadend)
@@ -131,10 +162,13 @@ DP_west_sandworm_corner:connect_one_way("DP - Sandworm Corner Enemy #3", functio
 DP_west_sandworm_corner:connect_one_way("DP - Sandworm Corner Enemy #4", function() return CanKill("115_4_enemy") end)
 DP_west_sandworm_corner:connect_one_way("DP - Sandworm Corner Enemy #6", function() return CanKill("115_6_enemy") end)
 
-DP_west_sandworm_corner:connect_two_ways(DP_torch_room,
+DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4N_door)
+DP_west_sandworm_corner_4N_door:connect_two_ways_entrance("", DP_torch_room_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("115_4N_doortype", "115_4", DP_Enemies["115_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("115_2S_doortype", "115_2", DP_Enemies["115_2"], false, keys) end
     )
+DP_torch_room_2S_door:connect_two_ways(DP_torch_room)
+
 DP_torch_room:connect_one_way("DP - Bonk Torch Enemy #2", function() return CanKill("115_2_enemy") end)
 DP_torch_room:connect_one_way("DP - Torch", function()
     return ANY(
@@ -145,10 +179,12 @@ DP_torch_room:connect_one_way("DP - Torch", function()
     ACCESS_INSPECT)
 end)
 
-DP_west_sandworm_corner:connect_two_ways_stuck(DP_pot_circle,
+DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4W_door)
+DP_west_sandworm_corner_4W_door:connect_two_ways_entrance("", DP_pot_circle_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("115_4W_doortype", "115_4", DP_Enemies["115_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("115_3E_doortype", "115_3", DP_Enemies["115_3"], false, keys) end
 )
+DP_pot_circle_3E_door:connect_two_ways(DP_pot_circle)
 
 DP_pot_circle:connect_one_way("DP - Circle of Pots Pot #1")
 -- DP_pot_circle:connect_one_way("DP - Circle of Pots Pot #2")
@@ -162,14 +198,17 @@ DP_pot_circle:connect_one_way("DP - Circle of Pots Pot #1")
 -- DP_pot_circle:connect_one_way("DP - Circle of Pots Pot #10")
 DP_pot_circle:connect_one_way("DP - Circle of Pots Enemy #5", function() return CanKill("115_5_enemy") end)
 
-DP_pot_circle:connect_two_ways_stuck(DP_big_chest_room,
+DP_pot_circle:connect_two_ways(DP_pot_circle_3N_door)
+DP_pot_circle_3N_door:connect_two_ways_entrance("", DP_big_chest_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("115_3N_doortype", "115_3", DP_Enemies["115_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("115_1S_doortype", "115_1", DP_Enemies["115_1"], false, keys) end
 )
+DP_big_chest_room_1S_door:connect_two_ways(DP_big_chest_room)
+
 DP_big_chest_room:connect_one_way("DP - Big Chest", function() return ALL("bigkey", CanInteract(DP_big_chest_room)) end)
 
 DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4S_door)
-DP_west_sandworm_corner_4S_door:connect_two_ways(DP_west_wing_2N_door)
+DP_west_sandworm_corner_4S_door:connect_two_ways_entrance("", DP_west_wing_2N_door)
 DP_west_wing_2N_door:connect_two_ways(DP_west_wing)
 
 DP_west_wing:connect_one_way("DP - West Wing Pot #1")
@@ -184,30 +223,40 @@ DP_west_wing:connect_one_way("DP - West Wing Enemy #7", function() return CanKil
 DP_west_wing:connect_one_way("DP - West Wing Enemy #9", function() return CanKill("131_9_enemy") end)
 DP_west_wing:connect_one_way("DP - West Wing Enemy #10", function() return CanKill("131_10_enemy") end)
 
-DP_west_wing:connect_two_ways(DP_left_lobby,
+DP_west_wing:connect_two_ways(DP_west_wing_4W_door)
+DP_west_wing_4W_door:connect_two_ways_entrance("", DP_left_lobby_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("131_4W_doortype", "131_24", DP_Enemies["131_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("131_3E_doortype", "131_3", DP_Enemies["131_3"], false, keys) end
 )
+DP_left_lobby_3E_door:connect_two_ways(DP_left_lobby)
 
 DP_left_lobby:connect_one_way("DP - West Lobby Enemy #8", function() return CanKill("131_8_enemy") end)
 
 DP_left_lobby:connect_two_ways(DP_left_entrance_inside)
-DP_left_lobby:connect_two_ways(DP_left_fairy_fountain,
+
+DP_left_lobby:connect_two_ways(DP_left_lobby_3N_door)
+DP_left_lobby_3N_door:connect_two_ways_entrance("", DP_left_fairy_fountain_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("131_1S_doortype", "131_1", DP_Enemies["131_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("131_3N_doortype", "131_3", DP_Enemies["131_3"], false, keys) end
 )
+DP_left_fairy_fountain_1S_door:connect_two_ways(DP_left_fairy_fountain)
 
 DP_left_fairy_fountain:connect_one_way("DP - Fairy Fountain Enemy #4", function() return CanKill("131_4_enemy") end)
 DP_left_fairy_fountain:connect_one_way("DP - Fairy Fountain Enemy #5", function() return CanKill("131_5_enemy") end)
 
-DP_north_hallway:connect_two_ways(DP_map_chest_room,
+DP_north_hallway:connect_two_ways(DP_north_hallway_3N_door)
+DP_north_hallway_3N_door:connect_two_ways(DP_map_chest_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("116_1S_doortype", "116_12", DP_Enemies["116_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("116_3N_doortype", "116_34", DP_Enemies["116_34"], false, keys) end
 )
-DP_north_hallway:connect_two_ways(DP_map_chest_room,
+DP_map_chest_room_1S_door:connect_two_ways(DP_map_chest_room)
+
+DP_north_hallway:connect_two_ways(DP_north_hallway_4N_door)
+DP_north_hallway_4N_door:connect_two_ways(DP_map_chest_room_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("116_2S_doortype", "116_12", DP_Enemies["116_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("116_4N_doortype", "116_34", DP_Enemies["116_34"], false, keys) end
 )
+DP_map_chest_room_2S_door:connect_two_ways(DP_map_chest_room)
 
 DP_map_chest_room:connect_one_way("DP - Map Room Pot #1")
 -- DP_map_chest_room:connect_one_way("DP - Map Room Pot #2")
@@ -238,10 +287,12 @@ DP_east_3_pots:connect_one_way("DP - Arrow Pot Corner Enemy #2", function() retu
 DP_east_3_pots:connect_one_way("DP - Arrow Pot Corner Enemy #9", function() return CanKill("117_9_enemy") end)
 DP_east_3_pots:connect_one_way("DP - Arrow Pot Corner Enemy #10", function() return CanKill("117_10_enemy") end)
 
-DP_east_3_pots:connect_two_ways_stuck(DP_trap_room,
+DP_east_3_pots:connect_two_ways(DP_east_3_pots_3N_door)
+DP_east_3_pots_3N_door:connect_two_ways_entrance("", DP_trap_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("117_3N_doortype", "117_3", DP_Enemies["117_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("117_1S_doortype", "117_1", DP_Enemies["117_1"], false, keys) end
 )
+DP_trap_room_1S_door:connect_two_ways(DP_trap_room)
 
 DP_trap_room:connect_one_way("DP - Trap Room Enemy #1", function() return CanKill("117_1_enemy") end)
 DP_trap_room:connect_one_way("DP - Trap Room Enemy #3", function() return CanKill("117_3_enemy") end)
@@ -250,16 +301,18 @@ DP_trap_room:connect_one_way("DP - Trap Room Enemy #5", function() return CanKil
 DP_trap_room:connect_one_way("DP - Trap Room Enemy #6", function() return CanKill("117_6_enemy") end)
 
 DP_east_3_pots:connect_two_ways(DP_east_3_pots_3S_door)
-DP_east_3_pots_3S_door:connect_two_ways(DP_east_wing_1N_door)
+DP_east_3_pots_3S_door:connect_two_ways_entrance("", DP_east_wing_1N_door)
 DP_east_wing_1N_door:connect_two_ways(DP_east_wing)
 
 DP_east_wing:connect_one_way("DP - East Wing Pot #1")
 -- DP_east_wing:connect_one_way("DP - East Wing Pot #2")
 
-DP_east_wing:connect_two_ways(DP_compass_room,
+DP_east_wing:connect_two_ways(DP_east_wing_1E_door)
+DP_east_wing_1E_door:connect_two_ways_entrance("", DP_compass_room_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("133_1E_doortype", "133_1", DP_Enemies["133_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("133_2W_doortype", "133_2", DP_Enemies["133_2"], false, keys) end
 )
+DP_compass_room_2W_door:connect_two_ways(DP_compass_room)
     -- function (keys, Current_Dungeon)
     -- if not KEY_DROP_SHUFFLE_STATE then
     --     return ALL(
@@ -297,10 +350,12 @@ DP_east_wing:connect_one_way("DP - East Wing Enemy #7", function() return CanKil
 DP_east_wing:connect_one_way("DP - East Wing Enemy #8", function() return CanKill("133_8_enemy") end)
 DP_east_wing:connect_one_way("DP - East Wing Enemy #10", function() return CanKill("133_10_enemy") end)
 
-DP_east_wing:connect_two_ways(DP_right_lobby,
+DP_east_wing:connect_two_ways(DP_east_wing_3E_door)
+DP_east_wing_3E_door:connect_two_ways_entrance("", DP_right_lobby_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("133_3E_doortype", "133_3", DP_Enemies["133_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("133_4W_doortype", "133_4", DP_Enemies["133_4"], false, keys) end
 )
+DP_right_lobby_4W_door:connect_two_ways(DP_right_lobby)
 
 DP_right_lobby:connect_one_way("DP - East Lobby Enemy #9", function() return CanKill("133_9_enemy") end)
 
@@ -310,10 +365,13 @@ DP_right_lobby:connect_two_ways(DP_right_entrance_inside)
 
 DP_back_entrance_inside:connect_two_ways(DP_back_lobby)
 DP_back_lobby:connect_one_way("DP - Back Lobby Enemy #2", function () return CanKill("67_1_enemy") end)
-DP_back_lobby:connect_two_ways_stuck(DP_back_tiles1_room,
+
+DP_back_lobby:connect_two_ways(DP_back_lobby_3N_door)
+DP_back_lobby_3N_door:connect_two_ways_entrance("", DP_back_tiles1_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("99_3N_doortype", "99_3", DP_Enemies["99_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("99_1S_doortype", "99_1", DP_Enemies["99_1"], false, keys) end
 )
+DP_back_tiles1_room_1S_door:connect_two_ways(DP_back_tiles1_room)
 
 DP_back_tiles1_room:connect_one_way("DP - Tile 1 Key Drop")
 DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #1")
@@ -332,10 +390,12 @@ DP_back_tiles1_room_1N_door:connect_two_ways_entrance("", DP_back_bridge_room_1N
 -- end)
 DP_back_bridge_room_1N_door:connect_two_ways(DP_back_bridge_room)
 
-DP_back_bridge_room:connect_two_ways_stuck(DP_back_four_statues, 
+DP_back_bridge_room:connect_two_ways(DP_back_bridge_room_1S_door)
+DP_back_bridge_room_1S_door:connect_two_ways_entrance("", DP_back_four_statues_3N_door, 
     function (keys, Current_Dungeon) return CheckDoor("83_1S_doortype", "83_1", DP_Enemies["83_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("83_3N_doortype", "83_3", DP_Enemies["83_3"], false, keys) end
 )
+DP_back_four_statues_3N_door:connect_two_ways(DP_back_four_statues)
 
 DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #6", function() return CanKill("83_6_enemy") end)
 DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #7", function() return CanKill("83_7_enemy") end)
@@ -343,10 +403,12 @@ DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #9", function() re
 DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #10", function() return CanKill("83_10_enemy") end)
 DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #11", function() return CanKill("83_11_enemy") end)
 
-DP_back_four_statues:connect_two_ways_stuck(DP_back_beamos_hallway, 
+DP_back_four_statues:connect_two_ways(DP_back_four_statues_3E_door)
+DP_back_four_statues_3E_door:connect_two_ways_entrance("", DP_back_beamos_hallway_4W_door, 
     function (keys, Current_Dungeon) return CheckDoor("83_3E_doortype", "83_3", DP_Enemies["83_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("83_4W_doortype", "83_24", DP_Enemies["83_24"], false, keys) end
 )
+DP_back_beamos_hallway_4W_door:connect_two_ways(DP_back_beamos_hallway)
 
 DP_back_beamos_hallway:connect_one_way("DP - Beamos Hallway Key Drop")
 DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #1")
@@ -376,10 +438,12 @@ DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #5")
 -- DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #6")
 -- DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #7")
 
-DP_back_tiles2_room:connect_two_ways(DP_back_torch_room, 
+DP_back_tiles2_room:connect_two_ways(DP_back_tiles2_room_4N_door)
+DP_back_tiles2_room_4N_door:connect_two_ways_entrance("", DP_back_torch_room_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("67_4N_doortype", "67_4", DP_Enemies["67_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("67_2S_doortype", "67_12", DP_Enemies["67_12"], false, keys) end
 )
+DP_back_torch_room_2S_door:connect_two_ways(DP_back_torch_room)
 -- function(keys, Current_Dungeon)
     -- return Has("smallkey", keys + CountDoneDeadends(0, "@Desert Palace/Compass Chest/Compass Chest"), 1, keys + CountDoneDeadends(1, "@Desert Palace/Compass Chest/Compass Chest"), 4), KDSreturn(keys, keys + 1)
 -- end)

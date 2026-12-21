@@ -83,6 +83,30 @@ PoD_boss_room_4S_door = alttp_location.new("PoD_boss_room_4S_door", "PoD Boss Ro
 PoD_dark_inner_basement_MN_door = alttp_location.new("PoD_dark_inner_basement_MN_door", "PoD Dark Inner Basement MN Door", nil, "", true, "open", 106, 5496, 5496, 3070, 3110, {"Palace of Darkness Doors", "PoD Dark Inner Basement MN Door", "PoD Dark Inner Basement MN Door"})
 
 
+PoD_lobby_3N_door = alttp_location.new("PoD_lobby_3N_door", "PoD_lobby_3N_door", nil, "", true, "open")
+PoD_three_way_room_left_1S_door = alttp_location.new("PoD_three_way_room_left_1S_door", "PoD_three_way_room_left_1S_door", nil, "", true, "open")
+PoD_lobby_MN_door = alttp_location.new("PoD_lobby_MN_door", "PoD_lobby_MN_door", nil, "", true, "open")
+PoD_three_way_room_middle_MS_door = alttp_location.new("PoD_three_way_room_middle_MS_door", "PoD_three_way_room_middle_MS_door", nil, "", true, "open")
+PoD_lobby_4N_door = alttp_location.new("PoD_lobby_4N_door", "PoD_lobby_4N_door", nil, "", true, "open")
+PoD_three_way_room_right_2S_door = alttp_location.new("PoD_three_way_room_right_2S_door", "PoD_three_way_room_right_2S_door", nil, "", true, "open")
+PoD_teleporter_room_hint_2S_door = alttp_location.new("PoD_teleporter_room_hint_2S_door", "PoD_teleporter_room_hint_2S_door", nil, "", true, "open")
+PoD_bari_hallway_4N_door = alttp_location.new("PoD_bari_hallway_4N_door", "PoD_bari_hallway_4N_door", nil, "", true, "open")
+PoD_bari_hallway_3N_door = alttp_location.new("PoD_bari_hallway_3N_door", "PoD_bari_hallway_3N_door", nil, "", true, "open")
+PoD_mimic_room_1S_door = alttp_location.new("PoD_mimic_room_1S_door", "PoD_mimic_room_1S_door", nil, "", true, "open")
+PoD_switch_room_top_3E_door = alttp_location.new("PoD_switch_room_top_3E_door", "PoD_switch_room_top_3E_door", nil, "", true, "open")
+PoD_fairy_pool_4W_door = alttp_location.new("PoD_fairy_pool_4W_door", "PoD_fairy_pool_4W_door", nil, "", true, "open")
+PoD_collapsing_bridge_back_1E_door = alttp_location.new("PoD_collapsing_bridge_back_1E_door", "PoD_collapsing_bridge_back_1E_door", nil, "", true, "open")
+PoD_compass_room_2W_door = alttp_location.new("PoD_compass_room_2W_door", "PoD_compass_room_2W_door", nil, "", true, "open")
+PoD_compass_room_2S_door = alttp_location.new("PoD_compass_room_2S_door", "PoD_compass_room_2S_door", nil, "", true, "open")
+PoD_harmless_hellway_4N_door = alttp_location.new("PoD_harmless_hellway_4N_door", "PoD_harmless_hellway_4N_door", nil, "", true, "open")
+PoD_mimics_2_3N_door = alttp_location.new("PoD_mimics_2_3N_door", "PoD_mimics_2_3N_door", nil, "", true, "open")
+PoD_bow_statue_1S_door = alttp_location.new("PoD_bow_statue_1S_door", "PoD_bow_statue_1S_door", nil, "", true, "open")
+PoD_dark_pegs_2W_door = alttp_location.new("PoD_dark_pegs_2W_door", "PoD_dark_pegs_2W_door", nil, "", true, "open")
+PoD_lonely_turtle_1E_door = alttp_location.new("PoD_lonely_turtle_1E_door", "PoD_lonely_turtle_1E_door", nil, "", true, "open")
+PoD_lonely_turtle_1S_door = alttp_location.new("PoD_lonely_turtle_1S_door", "PoD_lonely_turtle_1S_door", nil, "", true, "open")
+PoD_turtle_party_3N_door = alttp_location.new("PoD_turtle_party_3N_door", "PoD_turtle_party_3N_door", nil, "", true, "open")
+PoD_turtle_party_3E_door = alttp_location.new("PoD_turtle_party_3E_door", "PoD_turtle_party_3E_door", nil, "", true, "open")
+PoD_basement_teleporter_A_side_4W_door = alttp_location.new("PoD_basement_teleporter_A_side_4W_door", "PoD_basement_teleporter_A_side_4W_door", nil, "", true, "open")
 
 
 ---
@@ -117,20 +141,29 @@ local PoD_Enemies = {
 
 PoD_entrance_inside:connect_two_ways(PoD_lobby)
 
-PoD_lobby:connect_two_ways(PoD_three_way_room_left,
+PoD_lobby:connect_two_ways(PoD_lobby_3N_door)
+PoD_lobby_3N_door:connect_two_ways_entrance("", PoD_three_way_room_left_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("74_3N_doortype", "74_34", PoD_Enemies["74_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("74_1S_doortype", "74_12", PoD_Enemies["74_12"], false, keys) end
 )
+PoD_three_way_room_left_1S_door:connect_two_ways(PoD_three_way_room_left)
+
 --, function() return CanInteract(PoD_lobby) end)
-PoD_lobby:connect_two_ways(PoD_three_way_room_middle,
+PoD_lobby:connect_two_ways(PoD_lobby_MN_door)
+PoD_lobby_MN_door:connect_two_ways_entrance("", PoD_three_way_room_middle_MS_door,
     function (keys, Current_Dungeon) return CheckDoor("74_MN_doortype", "74_34", PoD_Enemies["74_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("74_MS_doortype", "74_12", PoD_Enemies["74_12"], false, keys) end
 )
+PoD_three_way_room_middle_MS_door:connect_two_ways(PoD_three_way_room_middle)
+
 --, function() return CanInteract(PoD_lobby) end)
-PoD_lobby:connect_two_ways(PoD_three_way_room_right,
+PoD_lobby:connect_two_ways(PoD_lobby_4N_door)
+PoD_lobby_4N_door:connect_two_ways_entrance("", PoD_three_way_room_right_2S_door,
     function (keys, Current_Dungeon) return CheckDoor("74_4N_doortype", "74_34", PoD_Enemies["74_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("74_2S_doortype", "74_12", PoD_Enemies["74_12"], false, keys) end
 )
+PoD_three_way_room_right_2S_door:connect_two_ways(PoD_three_way_room_right)
+
 --, function() return CanInteract(PoD_lobby) end)
 
 PoD_three_way_room_left:connect_one_way("PoD - Left Cage Pot #1")
@@ -272,19 +305,23 @@ PoD_teleporter_room:connect_one_way(PoD_teleporter_room_hint)
 PoD_teleporter_room_hint:connect_one_way("PoD - Warp Hint Enemy #2", function() return CanKill("75_2_enemy") end)
 PoD_teleporter_room_hint:connect_one_way("PoD - Warp Hint Enemy #3", function() return CanKill("75_3_enemy") end)
 
-PoD_teleporter_room_hint:connect_two_ways(PoD_bari_hallway,
+PoD_teleporter_room_hint:connect_two_ways(PoD_teleporter_room_hint_2S_door)
+PoD_teleporter_room_hint_2S_door:connect_two_ways_entrance("", PoD_bari_hallway_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("75_2S_doortype", "75_2", PoD_Enemies["75_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("75_4N_doortype", "75_34", PoD_Enemies["75_34"], false, keys) end
 )
+PoD_bari_hallway_4N_door:connect_two_ways(PoD_bari_hallway)
 
 PoD_bari_hallway:connect_one_way("PoD - Jelly Hall Enemy #6", function() return CanKill("75_6_enemy") end)
 PoD_bari_hallway:connect_one_way("PoD - Jelly Hall Enemy #7", function() return CanKill("75_7_enemy") end)
 PoD_bari_hallway:connect_one_way("PoD - Jelly Hall Enemy #8", function() return CanKill("75_8_enemy") end)
 
-PoD_bari_hallway:connect_two_ways(PoD_mimic_room,
+PoD_bari_hallway:connect_two_ways(PoD_bari_hallway_3N_door)
+PoD_bari_hallway_3N_door:connect_two_ways(PoD_mimic_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("75_3N_doortype", "75_34", PoD_Enemies["75_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("75_1S_doortype", "75_1", PoD_Enemies["75_1"], false, keys) end
 )
+PoD_mimic_room_1S_door:connect_two_ways(PoD_mimic_room)
 
 PoD_mimic_room:connect_one_way("PoD - Mimics 1 Pot #1")
 -- PoD_mimic_room:connect_one_way("PoD - Mimics 1 Pot #2")
@@ -325,10 +362,12 @@ PoD_switch_room_top:connect_one_way("PoD - Map Balcony Enemy #3", function() ret
 PoD_switch_room_top:connect_one_way("PoD - Map Balcony Enemy #6", function() return CanKill("43_4_enemy") end)
 PoD_switch_room_top:connect_one_way("PoD - Map Balcony Enemy #7", function() return CanKill("43_5_enemy") end)
 
-PoD_switch_room_top:connect_two_ways(PoD_fairy_pool,
+PoD_switch_room_top:connect_two_ways(PoD_switch_room_top_3E_door)
+PoD_switch_room_top_3E_door:connect_two_ways_entrance("", PoD_fairy_pool_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("43_3E_doortype", "43_13", PoD_Enemies["43_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("43_4W_doortype", "43_4", PoD_Enemies["43_4"], false, keys) end
 )
+PoD_fairy_pool_4W_door:connect_two_ways(PoD_fairy_pool)
 
 PoD_fairy_pool:connect_one_way("PoD - Fairy Pool Enemy #4", function() return CanKill("43_2_enemy") end)
 PoD_fairy_pool:connect_one_way("PoD - Fairy Pool Enemy #5", function() return CanKill("43_3_enemy") end)
@@ -401,10 +440,12 @@ PoD_big_chest_ledge_W_door:connect_two_ways(PoD_big_chest_ledge)
 
 PoD_dark_maze:connect_one_way("PoD - Big Chest", function() return Has("bigkey") end)
 
-PoD_collapsing_bridge_back:connect_two_ways(PoD_compass_room,
+PoD_collapsing_bridge_back:connect_two_ways(PoD_collapsing_bridge_back_1E_door)
+PoD_collapsing_bridge_back_1E_door:connect_two_ways_entrance("", PoD_compass_room_2W_door,
     function (keys, Current_Dungeon) return CheckDoor("26_1E_doortype", "26_13", PoD_Enemies["26_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("26_2W_doortype", "26_2", PoD_Enemies["26_2"], false, keys) end
 )
+PoD_compass_room_2W_door:connect_two_ways(PoD_compass_room)
 
 PoD_compass_room:connect_one_way("PoD - Compass Chest")
 PoD_compass_room:connect_one_way("PoD - Compass Room Enemy #2", function() return CanKill("26_2_enemy") end)
@@ -432,10 +473,12 @@ PoD_compass_room_N_door:connect_two_ways_entrance("", PoD_dark_U_basement_N_door
 )
 PoD_dark_U_basement_N_door:connect_two_ways(PoD_dark_U_basement)
 
-PoD_compass_room:connect_two_ways(PoD_harmless_hellway,
+PoD_compass_room:connect_two_ways(PoD_compass_room_2S_door)
+PoD_compass_room_2S_door:connect_two_ways_entrance("", PoD_harmless_hellway_4N_door,
     function (keys, Current_Dungeon) return CheckDoor("26_2S_doortype", "26_2", PoD_Enemies["26_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("26_4N_doortype", "26_4", PoD_Enemies["26_4"], false, keys) end
 )
+PoD_harmless_hellway_4N_door:connect_two_ways(PoD_harmless_hellway)
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(1, "@Palace of Darkness/Big Key Chest/Big Key Chest", "@Palace of Darkness/Dark Maze Top/Dark Maze Top", "@Palace of Darkness/Boss/Boss Item"), 6, keys + CountDoneDeadends(1, "@Palace of Darkness/Big Key Chest/Big Key Chest", "@Palace of Darkness/Dark Maze Top/Dark Maze Top", "@Palace of Darkness/Boss/Boss Item"), 6), keys + 1
 -- end)
@@ -480,10 +523,12 @@ PoD_mimics_2:connect_one_way("PoD - Mimics 2 Enemy #4", function() return CanKil
 PoD_mimics_2:connect_one_way("PoD - Mimics 2 Enemy #5", function() return CanKill("27_3_enemy") end)
 PoD_mimics_2:connect_one_way("PoD - Mimics 2 Enemy #6", function() return CanKill("27_4_enemy") end)
 
-PoD_mimics_2:connect_two_ways_stuck(PoD_bow_statue,
+PoD_mimics_2:connect_two_ways(PoD_mimics_2_3N_door)
+PoD_mimics_2_3N_door:connect_two_ways_entrance("", PoD_bow_statue_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("27_3N_doortype", "27_3", PoD_Enemies["27_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("27_1S_doortype", "27_12", PoD_Enemies["27_12"], false, keys) end
 )
+PoD_bow_statue_1S_door:connect_two_ways(PoD_bow_statue)
 
 PoD_bow_statue:connect_one_way("PoD - Bow Statue Left Enemy #3", function() return CanKill("27_1_enemy") end)
 
@@ -499,18 +544,22 @@ PoD_dark_pegs:connect_one_way("PoD - Dark Pegs Left Pot #1")
 PoD_dark_pegs:connect_one_way("PoD - Dark Pegs Middle Enemy #3", function() return CanKill("11_2_enemy") end)
 PoD_dark_pegs:connect_one_way("PoD - Dark Pegs Right Enemy #4", function() return CanKill("11_3_enemy") end)
 
-PoD_dark_pegs:connect_two_ways(PoD_lonely_turtle,
+PoD_dark_pegs:connect_two_ways(PoD_dark_pegs_2W_door)
+PoD_dark_pegs_2W_door:connect_two_ways_entrance("", PoD_lonely_turtle_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("11_2W_doortype", "11_2", PoD_Enemies["11_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("11_1E_doortype", "11_1", PoD_Enemies["11_1"], false, keys) end
 )
+PoD_lonely_turtle_1E_door:connect_two_ways(PoD_lonely_turtle)
 -- , function(keys, Current_Dungeon) return ALL("hammer", HitRanged, DarkRooms, "smallkey"), keys + 1 end)
 
 PoD_lonely_turtle:connect_one_way("PoD - Lonely Turtle Enemy #2", function() return CanKill("11_1_enemy") end)
 
-PoD_lonely_turtle:connect_two_ways(PoD_turtle_party,
+PoD_lonely_turtle:connect_two_ways(PoD_lonely_turtle_1S_door)
+PoD_lonely_turtle_1S_door:connect_two_ways_entrance("", PoD_turtle_party_3N_door,
     function (keys, Current_Dungeon) return CheckDoor("11_1S_doortype", "11_1", PoD_Enemies["11_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("11_3N_doortype", "11_3", PoD_Enemies["11_3"], false, keys) end
 )
+PoD_turtle_party_3N_door:connect_two_ways(PoD_turtle_party)
 
 PoD_turtle_party:connect_one_way("PoD - Turtle Party Enemy #5", function() return CanKill("11_4_enemy") end)
 PoD_turtle_party:connect_one_way("PoD - Turtle Party Enemy #6", function() return CanKill("11_5_enemy") end)
@@ -519,10 +568,13 @@ PoD_turtle_party:connect_one_way("PoD - Turtle Party Enemy #8", function() retur
 PoD_turtle_party:connect_one_way("PoD - Turtle Party Enemy #9", function() return CanKill("11_8_enemy") end)
 PoD_turtle_party:connect_one_way("PoD - Turtle Party Enemy #10", function() return CanKill("11_9_enemy") end)
 
-PoD_turtle_party:connect_two_ways(PoD_basement_teleporter_A_side,
+PoD_turtle_party:connect_two_ways(PoD_turtle_party_3E_door)
+PoD_turtle_party_3E_door:connect_two_ways_entrance("", PoD_basement_teleporter_A_side_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("11_3E_doortype", "11_3", PoD_Enemies["11_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("11_4W_doortype", "11_4", PoD_Enemies["11_4"], false, keys) end
 )
+PoD_basement_teleporter_A_side_4W_door:connect_two_ways(PoD_basement_teleporter_A_side)
+
 PoD_basement_teleporter_A_side:connect_two_ways(PoD_dark_inner_basement)
 
 PoD_dark_inner_basement:connect_one_way("PoD - Dark Alley Enemy #1", function() return CanKill("106_1_enemy") end)
