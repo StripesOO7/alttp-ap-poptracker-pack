@@ -116,7 +116,7 @@ end
 ---@field interactable boolean
 ---@field inside_dungeon boolean
 ---@field deadendColorBackup boolean
----@field doortype "unknown"|"open"|"bomb"|"bonk"|"keydoor_small"|"keydoor_big"
+---@field doortype "unknown"|"open"|"bomb"|"bonk"|"smallkey"|"bigkey"|"trap"
 ---@field room integer
 ---@field x integer
 ---@field y integer
@@ -132,7 +132,7 @@ end
 ---@param origin? string
 ---@param map? string
 ---@param inside_dungeon? boolean
----@param door_type? string "unknown"|"open"|"bomb"|"bonk"|"keydoor-small"|"keydoor-big"
+---@param door_type? string "unknown"|"open"|"bomb"|"bonk"|"smallkey"|"bigkey"|"trap"
 ---@param room? integer
 ---@param x? integer
 ---@param yMin? integer
@@ -184,7 +184,7 @@ function alttp_location.new(name, shortname, origin, map, inside_dungeon, door_t
     self.deadendColorBackup = deadendLocationCheck
     if room ~= nil then
         if door_type then
-            print(room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype")
+            -- print(room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype")
             DOOR_TYPE_LOOKUP[room.."_"..shortname:match("(%S+)%s+%S+%s*$").."_doortype"] = self
         end
         -- print(name)
@@ -416,9 +416,9 @@ function alttp_location:discover(accessibility, keys, worldstate)
     if accessibility > 0 then -- if parent-location was accessible
         if current_dungeon_local ~= nil then
             for _, exit in pairs(self.exits) do
-                print(self.name, exit[1].name, exit[1].doortype)
-                print(string.sub(exit[1].doortype, 1, 7))
-                total_dungeon_doors_local = total_dungeon_doors_local + ((string.sub(exit[1].doortype, 1, 7) == "keydoor") and 1 or 0)
+                print(self.name, exit[1].name)
+                print(exit[1].doortype)
+                total_dungeon_doors_local = total_dungeon_doors_local + ((exit[1].doortype == "smallkey") and 1 or 0)
             end
             print(total_dungeon_doors_local)
         else
