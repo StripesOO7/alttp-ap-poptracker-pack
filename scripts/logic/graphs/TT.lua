@@ -342,8 +342,8 @@ TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #8", function() 
 
 TT_crystal_switch_room:connect_two_ways(TT_crystal_switch_room_3N_door)
 TT_crystal_switch_room_3N_door:connect_two_ways_entrance("", TT_attic_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("171_2N_doortype", "171_24", TT_Enemies["171_24"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("198_4N_doortype", "198_0", TT_Enemies["198_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("171_3N_doortype", "171_24", TT_Enemies["171_24"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("100_3N_doortype", "100_0", TT_Enemies["100_0"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Thieves Town Back/Big Chest/Big Chest"), 0, keys + CountDoneDeadends(1, "@Thieves Town Back/Big Chest/Big Chest"), 3), KDSreturn(keys, keys + 1)

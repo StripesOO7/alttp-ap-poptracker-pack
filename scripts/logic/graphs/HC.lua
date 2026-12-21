@@ -31,7 +31,7 @@ HC_left_wing_lobby_E_door = alttp_location.new("HC_left_wing_lobby_E_door", "HC 
 HC_left_wing_lobby_2N_door = alttp_location.new("HC_left_wing_lobby_2N_door", "HC Left Wing Lobby 2N Door", nil, "", true, "open", 96, 376, 376, 3050, 3110, {"Hyrule Castle Doors", "HC Left Wing Lobby 2N Door", "HC Left Wing Lobby 2N Door"})
 HC_left_wing_4S_door = alttp_location.new("HC_left_wing_4S_door", "HC Left Wing 4S Door", nil, "", true, "open", 80, 376, 376, 3030, 3090, {"Hyrule Castle Doors", "HC Left Wing 4S Door", "HC Left Wing 4S Door"})
 HC_left_wing_2E_door = alttp_location.new("HC_left_wing_2E_door", "HC Left Wing 2E Door", nil, "", true, "open", 80, 465, 520, 2680, 2680, {"Hyrule Castle Doors", "HC Left Wing 2E Door", "HC Left Wing 2E Door"})
-HC_right_wing_lobby_3W_door = alttp_location.new("HC_right_wing_lobby_3W_door", "HC Right Wing Lobby 3W Door", nil, "", true, "open", 98, 1005, 1050, 3315, 3320, {"Hyrule Castle Doors", "HC Right Wing Lobby 3W Door", "HC Right Wing Lobby 3W Door"})
+HC_right_wing_lobby_W_door = alttp_location.new("HC_right_wing_lobby_W_door", "HC Right Wing Lobby 3W Door", nil, "", true, "open", 98, 1005, 1050, 3315, 3320, {"Hyrule Castle Doors", "HC Right Wing Lobby 3W Door", "HC Right Wing Lobby 3W Door"})
 HC_right_wing_lobby_1N_door = alttp_location.new("HC_right_wing_lobby_1N_door", "HC Right Wing Lobby 1N Door", nil, "", true, "open", 98, 1144, 1144, 3055, 3115, {"Hyrule Castle Doors", "HC Right Wing Lobby 1N Door", "HC Right Wing Lobby 1N Door"})
 HC_right_wing_lobby_N_door = alttp_location.new("HC_right_wing_lobby_N_door", "HC Right Wing Lobby N Door", nil, "", true, "open", 98, 1272, 1272, 3055, 3115, {"Hyrule Castle Doors", "HC Right Wing Lobby N Door", "HC Right Wing Lobby N Door"})
 HC_right_wing_3S_door = alttp_location.new("HC_right_wing_3S_door", "HC Right Wing 3S Door", nil, "", true, "open", 82, 1144, 1144, 3040, 3090, {"Hyrule Castle Doors", "HC Right Wing 3S Door", "HC Right Wing 3S Door"})
@@ -158,9 +158,10 @@ HC_main_hall_W_door:connect_two_ways_entrance("", HC_left_wing_lobby_E_door,
     function (keys, Current_Dungeon) return CheckDoor("96_E_doortype", "96_24", HC_Enemies["96_24"], false, keys) end
 )
 HC_left_wing_lobby_E_door:connect_two_ways(HC_left_wing_lobby)
+
 HC_main_hall_1W_door:connect_two_ways_entrance("", HC_left_wing_lobby_2E_door,
     function (keys, Current_Dungeon) return CheckDoor("97_1W_doortype", "97_0", HC_Enemies["97_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("96_1E_doortype", "96_24", HC_Enemies["96_24"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("96_2E_doortype", "96_24", HC_Enemies["96_24"], false, keys) end
 )
 HC_left_wing_lobby_2E_door:connect_two_ways(HC_left_wing_lobby)
 
@@ -226,7 +227,7 @@ HC_right_wing_lobby:connect_one_way("HC - East Lobby Enemy #1", function() retur
 HC_right_wing_lobby:connect_one_way("HC - East Lobby Enemy #2", function() return CanKill("98_2_enemy") end)
 HC_right_wing_lobby:connect_one_way("HC - East Lobby Enemy #3", function() return CanKill("98_3_enemy") end)
 
-HC_right_wing_lobby:connect_two_ways(HC_right_wing_lobby_3W_door)
+HC_right_wing_lobby:connect_two_ways(HC_right_wing_lobby_W_door)
 
 ---
 
@@ -234,7 +235,7 @@ HC_right_wing_lobby:connect_two_ways(HC_right_wing_lobby_3W_door)
 HC_right_wing_lobby:connect_two_ways(HC_right_entrance_inside)
 HC_left_wing_lobby:connect_two_ways(HC_left_entrance_inside)
 
-HC_main_hall_E_door:connect_two_ways_entrance("", HC_right_wing_lobby_3W_door,
+HC_main_hall_E_door:connect_two_ways_entrance("", HC_right_wing_lobby_W_door,
     function (keys, Current_Dungeon) return CheckDoor("97_E_doortype", "97_0", HC_Enemies["97_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("98_W_doortype", "98_13", HC_Enemies["98_13"], false, keys) end
 )

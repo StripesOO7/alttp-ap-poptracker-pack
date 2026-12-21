@@ -120,7 +120,7 @@ SW_bottom_left_room:connect_one_way("SW - Left Drop Enemy #9", function() return
 
 SW_bottom_left_room:connect_two_ways(SW_bottom_left_room_3E_door)
 SW_bottom_left_room_3E_door:connect_two_ways_entrance("", SW_compass_room_4W_door,
-    function (keys, Current_Dungeon) return CheckDoor("103_2E_doortype", "103_13", SW_Enemies["103_13"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("103_3E_doortype", "103_13", SW_Enemies["103_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("103_4W_doortype", "103_24", SW_Enemies["103_24"], false, keys) end
 )
 SW_compass_room_4W_door:connect_two_ways(SW_compass_room)

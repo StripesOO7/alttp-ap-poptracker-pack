@@ -228,7 +228,7 @@ PoD_basement_ledge:connect_two_ways(PoD_basement_ledge_N_door)
 
 PoD_basement_ledge_N_door:connect_two_ways_entrance("", PoD_big_key_chest_room_N_door,
     function (keys, Current_Dungeon) return CheckDoor("10_N_doortype", "10_12", PoD_Enemies["10_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("58_S_doortype", "58_0", PoD_Enemies["58_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("58_N_doortype", "58_0", PoD_Enemies["58_0"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(1, "@Palace of Darkness/Boss/Boss Item", "@Palace of Darkness/Harmless Hellway/Harmless Hellway", "@Palace of Darkness/Dark Maze Top/Dark Maze Top"), 6, keys + CountDoneDeadends(1, "@Palace of Darkness/Boss/Boss Item", "@Palace of Darkness/Harmless Hellway/Harmless Hellway", "@Palace of Darkness/Dark Maze Top/Dark Maze Top"), 6), keys + 1

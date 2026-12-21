@@ -104,7 +104,7 @@ IP_narrow_corridor_2W_door = alttp_location.new("IP_narrow_corridor_2W_door", "I
 IP_spike_cross_4N_door = alttp_location.new("IP_spike_cross_4N_door", "IP_spike_cross_4N_door", nil, "", true, "open")
 IP_falling_floor_2S_door = alttp_location.new("IP_falling_floor_2S_door", "IP_falling_floor_2S_door", nil, "", true, "open")
 IP_spike_cross_4W_door = alttp_location.new("IP_spike_cross_4W_door", "IP_spike_cross_4W_door", nil, "", true, "open")
-IP_sliding_firebar_3E = alttp_location.new("IP_sliding_firebar_3E", "IP_sliding_firebar_3E", nil, "", true, "open")
+IP_sliding_firebar_3E_door = alttp_location.new("IP_sliding_firebar_3E_door", "IP_sliding_firebar_3E_door", nil, "", true, "open")
 IP_big_chest_room_right_3E_door = alttp_location.new("IP_big_chest_room_right_3E_door", "IP_big_chest_room_right_3E_door", nil, "", true, "open")
 IP_crystal_switch_left_4W_door = alttp_location.new("IP_crystal_switch_left_4W_door", "IP_crystal_switch_left_4W_door", nil, "", true, "open")
 IP_pre_boss_hold_switch_4N_door = alttp_location.new("IP_pre_boss_hold_switch_4N_door", "IP_pre_boss_hold_switch_4N_door", nil, "", true, "open")
@@ -321,7 +321,7 @@ IP_sliding_penguins:connect_one_way("IP - Pengator Trap Enemy #5", function() re
 IP_sliding_penguins:connect_two_ways(IP_sliding_penguins_N_door)
 
 IP_sliding_penguins_N_door:connect_two_ways_entrance("", IP_spike_cross_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("110_2N_doortype", "110_2", IP_Enemies["110_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("110_N_doortype", "110_2", IP_Enemies["110_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("94_4S_doortype", "94_4", IP_Enemies["94_4"], false, keys) end
 )
 IP_spike_cross_4S_door:connect_two_ways(IP_spike_cross)
@@ -345,11 +345,11 @@ IP_falling_floor:connect_one_way("IP - Falling Square Enemy #3", function() retu
 IP_falling_floor:connect_one_way(IP_ice_hallway)
 
 IP_spike_cross:connect_two_ways(IP_spike_cross_4W_door)
-IP_spike_cross_4W_door:connect_two_ways_entrance("", IP_sliding_firebar_3E,
+IP_spike_cross_4W_door:connect_two_ways_entrance("", IP_sliding_firebar_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("94_4W_doortype", "94_4", IP_Enemies["94_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("94_3E_doortype", "94_3", IP_Enemies["94_3"], false, keys) end
 )
-IP_sliding_firebar_3E:connect_two_ways(IP_sliding_firebar)
+IP_sliding_firebar_3E_door:connect_two_ways(IP_sliding_firebar)
 
 IP_sliding_firebar:connect_one_way("IP - Firebar Enemy #5", function() return CanKill("94_4_enemy") end)
 
@@ -540,7 +540,7 @@ IP_iced_t_room:connect_one_way("IP - Iced T Enemy #2", function() return CanKill
 IP_iced_t_room:connect_two_ways(IP_iced_t_room_2N_door)
 IP_iced_t_room_2N_door:connect_two_ways_entrance("", IP_lonely_freezor_2N_door,
     function (keys, Current_Dungeon) return CheckDoor("174_2N_doortype", "174_2", IP_Enemies["174_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("142_2E_doortype", "142_2", IP_Enemies["142_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("142_2N_doortype", "142_2", IP_Enemies["142_2"], false, keys) end
 )
 IP_lonely_freezor_2N_door:connect_two_ways(IP_lonely_freezor)
 
@@ -557,7 +557,7 @@ IP_lonely_freezor:connect_one_way("IP - Lonely Freezor Enemy #8", function() ret
 
 IP_lonely_freezor:connect_two_ways(IP_lonely_freezor_N_door)
 IP_lonely_freezor_N_door:connect_two_ways_entrance("", IP_ice_hallway_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("142_2N_doortype", "142_2", IP_Enemies["142_2"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("142_N_doortype", "142_2", IP_Enemies["142_2"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("126_4S_doortype", "126_24", IP_Enemies["126_24"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
@@ -617,8 +617,8 @@ IP_spike_room_left_3N_door:connect_two_ways(IP_spike_room_left)
 
 IP_ice_hallway:connect_two_ways(IP_ice_hallway_4W_door)
 IP_ice_hallway_4W_door:connect_two_ways_entrance("", IP_freezor_room_right_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("126_4E_doortype", "126_4", IP_Enemies["126_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("126_3W_doortype", "126_3", IP_Enemies["126_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("126_4W_doortype", "126_4", IP_Enemies["126_4"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("126_3E_doortype", "126_3", IP_Enemies["126_3"], false, keys) end
 )
 IP_freezor_room_right_3E_door:connect_two_ways(IP_freezor_room_right)
 
@@ -650,7 +650,7 @@ IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #3", function() retur
 
 IP_spike_room_right:connect_two_ways(IP_spike_room_right_3N_door)
 IP_spike_room_right_3N_door:connect_two_ways_entrance("", IP_map_room_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("95_3NR_doortype", "95_3", IP_Enemies["95_3"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("95_N_doortype", "95_3", IP_Enemies["95_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("63_3N_doortype", "63_3", IP_Enemies["63_3"], false, keys) end
 )
 

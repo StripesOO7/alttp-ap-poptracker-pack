@@ -282,7 +282,11 @@ AT_antechamber_3N_door:connect_two_ways_entrance("", AT_pre_curtain_1S_door,
 AT_pre_curtain_1S_door:connect_two_ways(AT_pre_curtain)
 
 AT_pre_curtain:connect_two_ways(AT_pre_curtain_1N_door)
-AT_pre_curtain_1N_door:connect_two_ways_entrance("", AT_aga_arena_3S_door, function() return CanRemoveCurtains end) --might need doorcheck a well
+AT_pre_curtain_1N_door:connect_two_ways_entrance("", AT_aga_arena_3S_door,
+-- function() return CanRemoveCurtains end) --might need doorcheck a well
+    function(keys, Current_Dungeon) return ALL(CanRemoveCurtains, CheckDoor("48_1S_doortype", "48_1", AT_Enemies["48_1"], false, keys)) end,
+    function(keys, Current_Dungeon) return CheckDoor("32_3S_doortype", "32_3", AT_Enemies["32_3"], false, keys) end
+)
 AT_aga_arena_3S_door:connect_two_ways(AT_aga1)
 
 

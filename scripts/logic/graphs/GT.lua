@@ -548,7 +548,7 @@ GT_bottom_fairy_pit:connect_one_way("GT - Fairy Abyss Enemy #11", function() ret
 GT_bottom_four_torches:connect_two_ways(GT_bottom_four_torches_edge_N_door)
 GT_bottom_four_torches_edge_N_door:connect_two_ways_entrance("", GT_bottom_big_chest_room_isolated_N_door,
     function (keys, Current_Dungeon) return CheckDoor("28_N_doortype", "28_3", GT_Enemies["28_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("140_N_doortype", "140_3", GT_Enemies["140_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("140_MN_doortype", "140_3", GT_Enemies["140_3"], false, keys) end
 )
 GT_bottom_big_chest_room_isolated_N_door:connect_two_ways(GT_bottom_big_chest_room_isolated_edge)
 GT_bottom_big_chest_room_isolated_edge:connect_one_way(GT_bottom_big_chest_room)

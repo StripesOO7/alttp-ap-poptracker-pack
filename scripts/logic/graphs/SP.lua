@@ -328,7 +328,7 @@ SP_flood_second_trench_room:connect_one_way("SP - Crystal Switch Outer Enemy #5"
 
 SP_main_room:connect_two_ways(SP_main_room_3W_door)
 SP_main_room_3W_door:connect_two_ways_entrance("", SP_second_trench_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("54_2W_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("54_3W_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("53_4E_doortype", "53_34", SP_Enemies["53_34"], false, keys) end
 )
 SP_second_trench_4E_door:connect_two_ways(SP_second_trench)
@@ -382,7 +382,7 @@ SP_shallow_trench:connect_one_way("SP - West Block Path Enemy #5", function() re
 SP_shallow_trench:connect_two_ways(SP_shallow_trench_3N_door)
 
 SP_shallow_trench_3N_door:connect_two_ways_entrance("", SP_shallow_water_attic_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("52_3W_doortype", "52_34", SP_Enemies["52_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("52_3N_doortype", "52_34", SP_Enemies["52_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("84_3N_doortype", "84_0", SP_Enemies["84_0"], false, keys) end
 )
 SP_shallow_water_attic_3N_door:connect_two_ways(SP_shallow_water_attic)
@@ -406,7 +406,7 @@ SP_shallow_trench_big_key_ledge:connect_one_way("SP - Barrier Ledge Pot #1")
 -- SP_shallow_trench_big_key_ledge:connect_one_way("SP - Barrier Ledge Pot #2")
 
 SP_shallow_trench_big_key_ledge:connect_two_ways(SP_shallow_trench_big_key_ledge_2E_door)
-SP_big_key_chest_ledge_1W_door:connect_two_ways_entrance("", SP_big_key_chest_ledge_1W_door,
+SP_shallow_trench_big_key_ledge_2E_door:connect_two_ways_entrance("", SP_big_key_chest_ledge_1W_door,
     function (keys, Current_Dungeon) return CheckDoor("52_2E_doortype", "52_12", SP_Enemies["52_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("53_1W_doortype", "53_12", SP_Enemies["53_12"], false, keys) end
 )
@@ -465,7 +465,7 @@ SP_push_statue_room:connect_one_way("SP - Push Statue Enemy #12", function() ret
 
 SP_push_statue_room:connect_two_ways(SP_push_statue_room_3N_door)
 SP_push_statue_room_3N_door:connect_two_ways_entrance("", SP_shooter_enemy_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_3W_doortype", "38_34", SP_Enemies["38_34"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("38_3N_doortype", "38_34", SP_Enemies["38_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("38_1S_doortype", "38_1", SP_Enemies["38_1"], false, keys) end
 )
 SP_shooter_enemy_room_1S_door:connect_two_ways(SP_shooter_enemy_room)

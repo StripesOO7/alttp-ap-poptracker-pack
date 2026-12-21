@@ -151,7 +151,7 @@ MM_tall_dark_and_roomy_4W_door = alttp_location.new("MM_tall_dark_and_roomy_4W_d
 MM_crystal_right_3E_door = alttp_location.new("MM_crystal_right_3E_door", "MM_crystal_right_3E_door", nil, "", true, "open")
 MM_crystal_middle_3N_door = alttp_location.new("MM_crystal_middle_3N_door", "MM_crystal_middle_3N_door", nil, "", true, "open")
 MM_crystal_middle_switch_1S_door = alttp_location.new("MM_crystal_middle_switch_1S_door", "MM_crystal_middle_switch_1S_door", nil, "", true, "open")
-
+MM_four_torches_tile_room_3N_door = alttp_location.new("MM_four_torches_tile_room_3N_door", "MM_four_torches_tile_room_3N_door", nil, "", true, "open")
 
 ---
 
@@ -279,7 +279,7 @@ MM_wizzrobe_bypass_2N_door:connect_two_ways_entrance("", MM_hourglas_room_4S_doo
 MM_main_room:connect_two_ways(MM_main_room_2E_door)
 MM_main_room_2E_door:connect_two_ways_entrance("", MM_map_room_top_left_1W_door,
     function (keys, Current_Dungeon) return CheckDoor("194_2E_doortype", "194_0", MM_Enemies["194_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("194_1W_doortype", "194_12", MM_Enemies["194_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("195_1W_doortype", "195_12", MM_Enemies["195_12"], false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     if CanReachCrystalSwitches() >= 5 then
@@ -359,7 +359,7 @@ MM_big_key_door_room_bridge_NS_2S_door:connect_two_ways(MM_big_key_door_room_bri
 MM_big_key_door_room_bridge_NS:connect_two_ways(MM_big_keydoor_room_bridge_NS_2N_door)
 MM_big_keydoor_room_bridge_NS_2N_door:connect_two_ways_entrance("", MM_bridge_right_4S_door,
     function (keys, Current_Dungeon) return CheckDoor("178_2N_doortype", "178_2", MM_Enemies["178_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("14_3E_doortype", "14_3", MM_Enemies["14_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("162_4S_doortype", "162_3", MM_Enemies["162_3"], false, keys) end
 )
 MM_bridge_right_4S_door:connect_two_ways(MM_bridge_right)
 
@@ -425,8 +425,8 @@ MM_four_torches_tile_room_3E_door:connect_two_ways(MM_four_torches_tile_room)
 --         return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Boss/Boss Item"), 2, keys + CountDoneDeadends(1, "@Misery Mire/Boss/Boss Item"), 5), KDSreturn(keys, keys + 1)
 --     end
 -- end)
-MM_four_torches_tile_room:connect_two_ways(MM_four_torches_tile_room_3E_door)
-MM_four_torches_tile_room_3E_door:connect_two_ways_entrance("", MM_compass_room_1S_door,
+MM_four_torches_tile_room:connect_two_ways(MM_four_torches_tile_room_3N_door)
+MM_four_torches_tile_room_3N_door:connect_two_ways_entrance("", MM_compass_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("193_3N_doortype", "193_3", MM_Enemies["193_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("193_1S_doortype", "193_1d", MM_Enemies["193_1"], false, keys) end
 )
@@ -463,7 +463,7 @@ MM_conveyor_bomb_slug_room:connect_two_ways(MM_conveyor_bomb_slug_room_N_door)
 
 MM_conveyor_bomb_slug_room_N_door:connect_two_ways_entrance("", MM_torches_top_N_door,
     function (keys, Current_Dungeon) return CheckDoor("209_N_doortype", "209_1", MM_Enemies["209_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("151_1E_doortype", "151_1", MM_Enemies["151_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("151_1N_doortype", "151_1", MM_Enemies["151_1"], false, keys) end
 )
 MM_torches_top_N_door:connect_two_ways(MM_torches_top)
 
@@ -574,7 +574,7 @@ MM_big_chest_room_bottom_MW_door:connect_two_ways(MM_big_chest_room_bottom)
 
 MM_above_spike_room:connect_two_ways(MM_above_spike_room_1N_door)
 MM_above_spike_room_1N_door:connect_two_ways_entrance("", MM_bent_bridge_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("178_1N_doortype", "178_1", MM_Enemies["178_1"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("179_1N_doortype", "179_1", MM_Enemies["179_1"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("163_3S_doortype", "163_13", MM_Enemies["163_13"], false, keys) end
 )
 
@@ -584,8 +584,8 @@ MM_bent_bridge_W_door:connect_two_ways_entrance("", MM_bridge_EW_E_door,
     function (keys, Current_Dungeon) return CheckDoor("163_W_doortype", "163_13", MM_Enemies["163_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("162_E_doortype", "162_0", MM_Enemies["162_0"], false, keys) end
 )
-
 MM_bridge_EW_E_door:connect_two_ways(MM_bridge_EW)
+
 MM_bridge_EW:connect_two_ways(MM_bridge_EW_W_door)
 MM_bridge_EW_W_door:connect_two_ways_entrance("", MM_fishbone_room_E_door,
     function (keys, Current_Dungeon) return CheckDoor("162_W_doortype", "162_0", MM_Enemies["162_0"], false, keys) end,

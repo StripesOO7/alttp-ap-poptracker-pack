@@ -77,7 +77,7 @@ ToH_main_room:connect_one_way("ToH - Back Enemy #6", function() return CanKill("
 
 ToH_main_room:connect_two_ways(ToH_main_room_1N_door)
 ToH_main_room_1N_door:connect_two_ways_entrance("", ToH_tile_room_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("109_1N_doortype", "109_0", ToH_Enemies["109_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("119_1N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("135_1N_doortype", "135_1", ToH_Enemies["135_1"], false, keys) end
 )
 -- , function(keys, Current_Dungeon) return ALL(Has("smallkey", keys + 1, 1, keys + 1, 1), CanInteract(ToH_main_room)), keys + 1 end)
@@ -118,7 +118,7 @@ ToH_big_key_chest:connect_one_way("ToH - Torches Enemy #13", function() return C
 
 ToH_main_room:connect_two_ways(ToH_main_room_3N_door)
 ToH_main_room_3N_door:connect_two_ways_entrance("", ToH_basement_cage_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("109_3N_doortype", "109_0", ToH_Enemies["109_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("119_3N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("135_3N_doortype", "135_3", ToH_Enemies["135_3"], false, keys) end
 )
 ToH_basement_cage_3N_door:connect_two_ways(ToH_basement_cage)
@@ -131,7 +131,7 @@ ToH_basement_cage:connect_one_way("ToH - Basement Cage", function() return CanIn
 
 ToH_main_room:connect_two_ways(ToH_main_room_4N_door)
 ToH_main_room_4N_door:connect_two_ways_entrance("", ToH_3_hard_head_beatles_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("109_4N_doortype", "109_0", ToH_Enemies["109_0"], false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("119_4N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("49_4N_doortype", "49_4", ToH_Enemies["49_4"], false, keys) end
 )
 ToH_3_hard_head_beatles_4N_door:connect_two_ways(ToH_3_hard_head_beatles)

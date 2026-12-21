@@ -457,7 +457,7 @@ DP_back_torch_room:connect_one_way("DP - Wall Slide Pot #1")
 DP_back_torch_room:connect_two_ways(DP_back_torch_room_1N_door)
 DP_back_torch_room_1N_door:connect_two_ways(DP_back_boss_room_3S_door,
     function (keys, Current_Dungeon) return CheckDoor("67_1N_doortype", "67_12", DP_Enemies["67_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("41_3S_doortype", "41_3", DP_Enemies["41_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("51_3S_doortype", "51_3", DP_Enemies["51_3"], false, keys) end
 )
 --     function(keys, Current_Dungeon)
 --     if KEY_DROP_SHUFFLE_STATE then

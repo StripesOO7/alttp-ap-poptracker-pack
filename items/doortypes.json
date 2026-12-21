@@ -441,7 +441,7 @@
         "stages": [
             {
                 "img": "images/entrances/doortypes/unknown.png",
-                "codes": "4_4E_doortype"
+                "codes": "4_4W_doortype"
             },
             {
                 "img": "images/entrances/doortypes/smallkeydoor.png"
@@ -462,7 +462,7 @@
                 "img": "images/entrances/doortypes/trapdoor.png"
             }
         ],
-        "name": "4 4E - Doortype"
+        "name": "4 4W - Doortype"
     },
     {
         "type": "progressive",
@@ -897,6 +897,37 @@
             }
         ],
         "name": "12 2N - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "12_N_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "12 N - Doortype"
     },
     {
         "type": "progressive",
@@ -3067,6 +3098,37 @@
             }
         ],
         "name": "31 4W - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "31_4S_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "31 4S - Doortype"
     },
     {
         "type": "progressive",
@@ -6455,7 +6517,7 @@
         "stages": [
             {
                 "img": "images/entrances/doortypes/unknown.png",
-                "codes": "61_3N_doortype"
+                "codes": "61_4N_doortype"
             },
             {
                 "img": "images/entrances/doortypes/smallkeydoor.png"
@@ -6476,7 +6538,38 @@
                 "img": "images/entrances/doortypes/trapdoor.png"
             }
         ],
-        "name": "61 3N - Doortype"
+        "name": "61 4N - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "61_4S_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "61 4S - Doortype"
     },
     {
         "type": "progressive",
@@ -6663,6 +6756,37 @@
             }
         ],
         "name": "63 4W - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "63_4N_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "63 4N - Doortype"
     },
     {
         "type": "progressive",
@@ -11663,7 +11787,7 @@
         "stages": [
             {
                 "img": "images/entrances/doortypes/unknown.png",
-                "codes": "106_1N_doortype"
+                "codes": "106_MN_doortype"
             },
             {
                 "img": "images/entrances/doortypes/smallkeydoor.png"
@@ -11684,7 +11808,7 @@
                 "img": "images/entrances/doortypes/trapdoor.png"
             }
         ],
-        "name": "106 1N - Doortype"
+        "name": "106 MN - Doortype"
     },
     {
         "type": "progressive",
@@ -16437,6 +16561,37 @@
         "stages": [
             {
                 "img": "images/entrances/doortypes/unknown.png",
+                "codes": "146_3N_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "146 3N - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
                 "codes": "146_3W_doortype"
             },
             {
@@ -17854,6 +18009,37 @@
             }
         ],
         "name": "159 3W - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "159_3S_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "159 3S - Doortype"
     },
     {
         "type": "progressive",
@@ -24674,6 +24860,37 @@
             }
         ],
         "name": "217 4W - Doortype"
+    },
+    {
+        "type": "progressive",
+        "initial_stage_index": 0,
+        "allow_disabled": false,
+        "loop": true,
+        "stages": [
+            {
+                "img": "images/entrances/doortypes/unknown.png",
+                "codes": "217_4E_doortype"
+            },
+            {
+                "img": "images/entrances/doortypes/smallkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bigkeydoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/opendoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/dashdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/bombdoor.png"
+            },
+            {
+                "img": "images/entrances/doortypes/trapdoor.png"
+            }
+        ],
+        "name": "217 4E - Doortype"
     },
     {
         "type": "progressive",
