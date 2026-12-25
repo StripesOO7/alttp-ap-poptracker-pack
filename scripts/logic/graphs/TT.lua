@@ -299,6 +299,11 @@ TT_pot_alcove_3W_door:connect_two_ways_entrance("", TT_short_conveyor_room_4E_do
 )
 TT_short_conveyor_room_4E_door:connect_two_ways(TT_short_conveyor_room)
 
+---
+--add conection to blue pegs room
+---
+
+
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #9", function() return CanKill("187_9_enemy") end)
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #10", function() return CanKill("187_10_enemy") end)
 TT_short_conveyor_room:connect_one_way("TT - Spike Track Enemy #11", function() return CanKill("187_11_enemy") end)

@@ -1720,13 +1720,13 @@
                     {
                         "name": "SP Push Statue Room N Door",
                         "access_rules": [
-                            "^$CanReach|SP_push_statue_room_N_door"
+                            "^$CanReach|SP_push_statue_room_MN_door"
                         ],
                         "visibility_rules": [
                             "doors_enabled"
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "from_SP_push_statue_room_N_door",
+                        "hosted_item": "from_SP_push_statue_room_MN_door",
                         "item_size": 128
                     },
                     {
@@ -1750,7 +1750,7 @@
                             ""
                         ],
                         "clear_as_group": false,
-                        "hosted_item": "38_N_doortype",
+                        "hosted_item": "38_MN_doortype",
                         "item_size": 128
                     }
                 ],

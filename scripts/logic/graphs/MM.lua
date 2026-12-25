@@ -152,6 +152,10 @@ MM_crystal_right_3E_door = alttp_location.new("MM_crystal_right_3E_door", "MM_cr
 MM_crystal_middle_3N_door = alttp_location.new("MM_crystal_middle_3N_door", "MM_crystal_middle_3N_door", nil, "", true, "open")
 MM_crystal_middle_switch_1S_door = alttp_location.new("MM_crystal_middle_switch_1S_door", "MM_crystal_middle_switch_1S_door", nil, "", true, "open")
 MM_four_torches_tile_room_3N_door = alttp_location.new("MM_four_torches_tile_room_3N_door", "MM_four_torches_tile_room_3N_door", nil, "", true, "open")
+MM_spike_room_3N_door = alttp_location.new("MM_spike_room_3N_door", "MM_spike_room_3N_door", nil, "", true, "open")
+MM_above_spike_room_1S_door = alttp_location.new("MM_above_spike_room_1S_door", "MM_above_spike_room_1S_door", nil, "", true, "open")
+MM_big_key_chest_4W_door= alttp_location.new("MM_big_key_chest_4W_door", "MM_big_key_chest_4W_door", nil, "", true, "open")
+MM_big_key_chest_teleporter_room_3E_door= alttp_location.new("MM_big_key_chest_teleporter_room_3E_door", "MM_big_key_chest_teleporter_room_3E_door", nil, "", true, "open")
 
 ---
 
@@ -334,10 +338,12 @@ MM_spike_room:connect_one_way("MM - Spikes Enemy #3", function() return CanKill(
 MM_spike_room:connect_one_way("MM - Spikes Enemy #4", function() return CanKill("179_4_enemy") end)
 MM_spike_room:connect_one_way("MM - Spikes Enemy #5", function() return CanKill("179_5_enemy") end)
 
-MM_spike_room:connect_two_ways(MM_above_spike_room,
+MM_spike_room:connect_two_ways(MM_spike_room_3N_door)
+MM_spike_room_3N_door:connect_two_ways_entrance("", MM_above_spike_room_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("179_3N_doortype", "179_3", MM_Enemies["179_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("179_1S_doortype", "179_1", MM_Enemies["179_1"], false, keys) end
 )
+MM_above_spike_room_1S_door:connect_two_ways(MM_above_spike_room)
 -- , function(keys, Current_Dungeon)
 --     return Has("smallkey", keys + CountDoneDeadends(0, "@Misery Mire/Compass Chest/Compass Chest"), 2, keys + CountDoneDeadends(1, "@Misery Mire/Compass Chest/Compass Chest", "@Misery Mire/Conveyor Crystal Key Drop/Conveyor Crystal Key Drop", "@Misery Mire/Fishbone Pot Key/Fishbone Pot Key", "@Misery Mire/Fishbone Pot Key/Fishbone Pot Key"), 5), KDSreturn(keys, keys + 1)
 -- end)
@@ -495,10 +501,14 @@ MM_cutscene_room:connect_one_way("MM - Hint Pot #1")
 -- MM_cutscene_room:connect_one_way("MM - Hint Pot #6")
 
 MM_cutscene_room:connect_one_way(MM_big_key_chest)
-MM_big_key_chest:connect_one_way(MM_big_key_chest_teleporter_room,
+
+
+MM_big_key_chest:connect_two_ways(MM_big_key_chest_4W_door)
+MM_big_key_chest_4W_door:connect_two_ways_entrance("", MM_big_key_chest_teleporter_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("209_4W_doortype", "209_4", MM_Enemies["209_4"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("209_3E_doortype", "209_3", MM_Enemies["209_3"], false, keys) end
 )
+MM_big_key_chest_teleporter_room_3E_door:connect_two_ways(MM_big_key_chest_teleporter_room)
 
 MM_big_key_chest_teleporter_room:connect_one_way(MM_square_rail)
 
