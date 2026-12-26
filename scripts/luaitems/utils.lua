@@ -32,6 +32,32 @@ function Reset_Doors_settings()
     ForceUpdate()
 end
 
+---function to reset all Doors connections back to their base state for the given ER setting
+function Reset_Doortypes_settings()
+    ScriptHost:RemoveWatchForCode("StateChanged")
+    for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
+        _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
+    end
+    Tracker:FindObjectForCode("reset_doors").Active = false
+    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    ForceUpdate()
+end
+
+---function to reset all Doors connections back to their base state for the given ER setting
+function Reset_Roompuzzles_settings()
+    ScriptHost:RemoveWatchForCode("StateChanged")
+    for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
+        _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
+    end
+    Tracker:FindObjectForCode("reset_doors").Active = false
+    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    ForceUpdate()
+end
+
+function SetLobbyShuffle()
+    LOBBYSHUFFLE = Tracker:FindObjectForCode("lobby_shuffle").Active
+end
+
 ---function to reset all Damag Class Shuffle connections back to their base state for the given ER setting
 function Reset_Dmg_Class_Shuffle_settings()
     ScriptHost:RemoveWatchForCode("StateChanged")
@@ -139,17 +165,21 @@ function ChangeLocationColor(locationname)
     return ACCESS_NONE
 end
 
-
+local ganon_base_img_ref = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png")
+local ganon_crystal_img_ref = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_crystals.png")
+local ganon_dungeons_img_ref = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_dungeons.png")
+local ganon_pedestal_img_ref = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_pedestal.png")
+local ganon_triforce_img_ref = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_triforce.png")
 local ganon_img_lookup = {
-    [0] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_crystals.png"),
-    [1] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
-    [2] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_dungeons.png"),
-    [3] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
-    [4] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_pedestal.png"),
-    [5] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
-    [6] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_triforce.png"),
-    [7] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
-    [8] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+    [0] = ganon_crystal_img_ref,
+    [1] = ganon_base_img_ref,
+    [2] = ganon_dungeons_img_ref,
+    [3] = ganon_base_img_ref,
+    [4] = ganon_pedestal_img_ref,
+    [5] = ganon_base_img_ref,
+    [6] = ganon_triforce_img_ref,
+    [7] = ganon_base_img_ref,
+    [8] = ganon_base_img_ref,
 }
 
 

@@ -390,6 +390,22 @@ local er_check = {
         return NAMED_ER_ENTRANCES["from_" .. location_name] ~= nil end
 }
 
+local dungeon_key_count = {
+    ["at"] = 0,
+    ["hc"] = 0,
+    ["ep"] = 0,
+    ["dp"] = 0,
+    ["toh"] = 0,
+    ["sw"] = 0,
+    ["tt"] = 0,
+    ["sp"] = 0,
+    ["ip"] = 0,
+    ["mm"] = 0,
+    ["tr"] = 0,
+    ["pod"] = 0,
+    ["gt"] = 0,
+}
+
 ---function to start walking the graph them this location
 ---@param accessibility 0|1|2|3|4|5|6|7
 ---@param keys integer
@@ -608,7 +624,7 @@ function alttp_location:discover(accessibility, keys, worldstate)
                         -- else
                         --     print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "in dungeon: ", Current_Dungeon)--, "with worldstate:", worldstate)
                     end
-                    location:discover(access, key, worldstate, Current_Dungeon_Doors)
+                    location:discover(access, key, worldstate)
                 end
             end
         end
@@ -629,6 +645,21 @@ end
 
 ---helperfunction that is used to force a grpah update on every state change within poptracker.
 function StateChanged()
+    dungeon_key_count = {
+        ["at"] = 0,
+        ["hc"] = 0,
+        ["ep"] = 0,
+        ["dp"] = 0,
+        ["toh"] = 0,
+        ["sw"] = 0,
+        ["tt"] = 0,
+        ["sp"] = 0,
+        ["ip"] = 0,
+        ["mm"] = 0,
+        ["tr"] = 0,
+        ["pod"] = 0,
+        ["gt"] = 0,
+    }
     if Archipelago then
         PLAYER_ID = Archipelago.PlayerNumber
     end
@@ -882,7 +913,7 @@ function SetDmgClassShuffle()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil)
     print("finshed discover")
 
     MANUAL_CHECKED = true
@@ -1047,7 +1078,7 @@ function EmptyERLocationTargets()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil)
     print("finshed discover")
     MANUAL_CHECKED = true
 end
@@ -1118,7 +1149,7 @@ function EmptyDoorsTargets()
     end
     print("run discorver")
     Current_Dungeon = nil
-    Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
+    Entry_point:discover(ACCESS_NORMAL, 0, nil)
     print("finshed discover")
     MANUAL_CHECKED = true
 end
