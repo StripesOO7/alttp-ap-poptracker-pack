@@ -84,7 +84,7 @@ function Flute_locations_scope(scope_direction, scope_location_obj, scope_side)
     ---helper function to highlight the first location of a pair that gets selected to signal that something happened
     ---@param location LuaItem
     ---@param highlight integer
-    function MarkFirstERConnectionPart(location, highlight)
+    function MarkFirstFluteConnectionPart(location, highlight)
         local source_location
         local location_itemstate = location.ItemState  --[[@as ERItemState]]
 
@@ -105,10 +105,10 @@ function Flute_locations_scope(scope_direction, scope_location_obj, scope_side)
                 end
                 -- second step of normal new connection
                 _LeftClickMarkHelper(ENTRANCE_SELECTED, self_itemstate.BaseName)
-                MarkFirstERConnectionPart(NAMED_ER_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
+                MarkFirstFluteConnectionPart(NAMED_ER_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
                 ENTRANCE_SELECTED = nil
             else -- ENTRANCE_SELECTED == nil
-                MarkFirstERConnectionPart(self, Highlight.NoPriority)
+                MarkFirstFluteConnectionPart(self, Highlight.NoPriority)
                 ENTRANCE_SELECTED = self_itemstate.BaseName
                 if self_itemstate.Target then -- retarget a connection to new target location
                     _LeftClickUnmarkHelper(self_itemstate.TargetBaseName, ENTRANCE_SELECTED)

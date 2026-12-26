@@ -470,7 +470,7 @@ function OnClear(slot_data)
                 local manual_class_stage = manual_dmg_class_storage.MANUAL_LOCATIONS[ROOM_SEED][dmg_class_code]
                 local dmg_class_item = (Tracker:FindObjectForCode(dmg_class_code) --[[@as JsonItem]])
                 if manual_class_stage then
-                    dmg_class_item.CurrentStage=manual_class_stage
+                    dmg_class_item.CurrentStage = manual_class_stage
                 end
             end
         end

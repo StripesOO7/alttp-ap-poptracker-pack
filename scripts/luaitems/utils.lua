@@ -139,6 +139,29 @@ function ChangeLocationColor(locationname)
     return ACCESS_NONE
 end
 
+
+local ganon_img_lookup = {
+    [0] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_crystals.png"),
+    [1] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+    [2] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_dungeons.png"),
+    [3] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+    [4] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_pedestal.png"),
+    [5] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+    [6] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements_triforce.png"),
+    [7] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+    [8] = ImageReference:FromPackRelativePath("images/settings/ganon_requirements.png"),
+}
+
+
+function AdjustGanonReqs()
+    local requirement_item = Tracker:FindObjectForCode("ganon_killable") --[[@as JsonItem]]
+    local goal_stage = Tracker:FindObjectForCode("goal").CurrentStage
+
+    requirement_item.Icon = ganon_img_lookup[goal_stage]
+    requirement_item:SetOverlayAlign("right")
+end
+
+
 -- ---functions to make clear that a normally useless deadend connections still has an uncollected item and thus has some
 -- ---significance to the player
 -- ---@param locationname string

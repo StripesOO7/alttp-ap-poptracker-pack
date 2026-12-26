@@ -8,7 +8,7 @@
         "min_quantity": 0,
         "max_quantity": 7,
         "initial_quantity": 7,
-        "img": "/images/settings/gt_crystals.png",
+        "img": "/images/settings/gt_requirements_crystals.png",
         "codes": "gt_access"
     },
     {
@@ -19,7 +19,7 @@
         "min_quantity": 0,
         "max_quantity": 7,
         "initial_quantity": 7,
-        "img": "/images/settings/ganon_crystals.png",
+        "img": "/images/settings/ganon_requirements.png",
         "codes": "ganon_killable"
     },
     {
@@ -30,12 +30,12 @@
             {
                 "img": "/images/settings/goal_crystals.png",
                 "inherit_codes": false,
-                "codes": "goal, slow"
+                "codes": "goal, fast"
             },
             {
                 "img": "/images/settings/goal_aga2+ganon.png",
                 "inherit_codes": false,
-                "codes": "goal, fast"
+                "codes": "goal, slow"
             },
             // {
             //     "img": "/images/settings/goal_bosses.png",

@@ -1,6 +1,7 @@
 --logic main
 ScriptHost:AddWatchForCode("ER_Setting_Changed", "er_full", EmptyERLocationTargets)
 ScriptHost:AddWatchForCode("Doors_Setting_Changed", "doors_vanilla", EmptyDoorsTargets)
+ScriptHost:AddWatchForCode("Lobby_Shuffle_Setting_Changed", "lobby_shuffle", SetLobbyShuffle)
 ScriptHost:AddWatchForCode("flute_shuffle changed", "flute_shuffle", ResetFluteSpots)
 ResetFluteSpots()
 -- ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
@@ -60,6 +61,8 @@ ScriptHost:AddWatchForCode("set all autofill", "autofill_all_settings", SetAllAu
 --luaitems
 ScriptHost:AddWatchForCode("ER_reset_triggered", "reset_er", Reset_ER_settings)
 ScriptHost:AddWatchForCode("Doors_reset_triggered", "reset_doors", Reset_Doors_settings)
+ScriptHost:AddWatchForCode("Doortype_reset_triggered", "reset_doortypes", Reset_Doortypes_settings)
+ScriptHost:AddWatchForCode("Roompuzzle_reset_triggered", "reset_roompuzzles", Reset_Roompuzzles_settings)
 ScriptHost:AddWatchForCode("Dmg_Class_shuffle_reset_triggered", "reset_dmg_class_shuffle", Reset_Dmg_Class_Shuffle_settings)
 
 --archipelago
@@ -84,6 +87,9 @@ ScriptHost:AddWatchForCode("change ER Layout", "er_tracking", ChangeERLayout)
 ScriptHost:AddWatchForCode("change Doors Layout", "doors_tracking", ChangeERLayout)
 
 ScriptHost:AddWatchForCode("glitches changed", "glitches", UpdateCanInteract)
+-- ScriptHost:AddWatchForCode("adjust GT requirements", "gt_access", AdjustGTAccess)
+ScriptHost:AddWatchForCode("adjust ganon requirements", "goal", AdjustGanonReqs)
+ScriptHost:AddWatchForCode("adjust ganon requirements", "ganon_killable", AdjustGanonReqs)
 
 for _, code in pairs(MISC_MANUAL_ITEMS) do
     ScriptHost:AddWatchForCode("manual storage watch for " .. code, code, AddManualItemStorage)
