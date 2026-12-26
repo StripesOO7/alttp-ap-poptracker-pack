@@ -1718,7 +1718,7 @@ function ChangePopupLayout()
         ITEM_MAPPING[56] = nil
     end
     ChangeGameVersion(version)
-    
+    Reset_Doortypes_settings()
     ScriptHost:AddWatchForCode("keydropshuffle handler", "key_drop_shuffle", KeyDropLayoutChange)
     ScriptHost:AddWatchForCode("potsanity key handler", "potsanity_keys", KeyDropLayoutChange)
     ScriptHost:AddWatchForCode("enemy drop key handler", "enemy_drop_shuffle_keys", KeyDropLayoutChange)

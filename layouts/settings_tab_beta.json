@@ -229,11 +229,6 @@
                   "type": "item",
                   "max_width": "180",
                   "item": "key_drop_shuffle"
-                },
-                {
-                  "type": "item",
-                  "max_width": "180",
-                  "item": "room_puzzle_shuffle"
                 }
               ]
             },
@@ -340,6 +335,16 @@
                   "type": "item",
                   "max_width": "180",
                   "item": "reduce_maps"
+                },
+                {
+                  "type": "item",
+                  "max_width": "180",
+                  "item": "reset_room_puzzles"
+                },
+                {
+                  "type": "item",
+                  "max_width": "180",
+                  "item": "room_puzzle_shuffle"
                 }
               ]
             }

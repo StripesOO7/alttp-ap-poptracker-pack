@@ -24,7 +24,7 @@ end
 ---function to reset all Doors connections back to their base state for the given ER setting
 function Reset_Doors_settings()
     ScriptHost:RemoveWatchForCode("StateChanged")
-    for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
+    for name, _ in pairs(DOOR_TYPE_ITEM_MAPPING) do
         _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
     end
     Tracker:FindObjectForCode("reset_doors").Active = false
@@ -35,10 +35,15 @@ end
 ---function to reset all Doors connections back to their base state for the given ER setting
 function Reset_Doortypes_settings()
     ScriptHost:RemoveWatchForCode("StateChanged")
-    for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
-        _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
+    ScriptHost:RemoveWatchForCode("Doortype_reset_triggered")
+    for door_code, lookup_table in pairs(DOOR_TYPE_ITEM_MAPPING) do
+        -- print(lookup_table)
+        -- print(lookup_table.Default)
+        Tracker:FindObjectForCode(door_code).CurrentStage = lookup_table.Default
     end
-    Tracker:FindObjectForCode("reset_doors").Active = false
+    Tracker:FindObjectForCode("reset_door_types").Active = false
+    -- print("reset doortype done")
+    ScriptHost:AddWatchForCode("Doortype_reset_triggered", "reset_door_types", Reset_Doortypes_settings)
     ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     ForceUpdate()
 end
@@ -49,7 +54,7 @@ function Reset_Roompuzzles_settings()
     for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
         _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
     end
-    Tracker:FindObjectForCode("reset_doors").Active = false
+    Tracker:FindObjectForCode("reset_room_puzzles").Active = false
     ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     ForceUpdate()
 end

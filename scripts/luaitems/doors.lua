@@ -1689,7 +1689,7 @@ NAMED_DOORS_ENTRANCES = {
     ["to_TT_big_pot_hall_3W_door"] = true,
 }
 
-local door_type_items = {
+DOOR_TYPE_ITEM_MAPPING = {
     ["1_1W_doortype"] = {Item="HC_back_wing_1W_door", Default=3},
     ["1_N_doortype"] = {Item="HC_back_wing_N_door", Default=3},
     ["1_2E_doortype"] = {Item="HC_back_wing_2E_door", Default=3},
@@ -2396,7 +2396,7 @@ local door_type_items = {
     ["188_3S_doortype"] = {Item="TT_pot_alcove_deadend_3S_door", Default=3},
     ["188_4W_doortype"] = {Item="TT_back_hallway_4W_door", Default=1},
     ["188_4S_doortype"] = {Item="TT_back_hallway_4S_door", Default=1},
-    ["190_2N_doortype"] = {Item="IP_anti_fairy_2_pots_2N_door", Defalt=3},
+    ["190_2N_doortype"] = {Item="IP_anti_fairy_2_pots_2N_door", Default=3},
     ["190_2S_doortype"] = {Item="IP_anti_fairy_2_pots_2S_door", Default=3},
     ["190_4N_doortype"] = {Item="IP_pre_boss_hold_switch_4N_door", Default=3},
     ["190_4E_doortype"] = {Item="IP_pre_boss_hold_switch_4E_door", Default=1},
@@ -3401,10 +3401,10 @@ end
 local function testfunc(item_code)
     print(item_code)
     print(Tracker:FindObjectForCode(item_code).CurrentStage)
-    print(door_type_items[item_code][1])
-    print(NAMED_LOCATIONS[door_type_items[item_code].Item])
-    print(NAMED_LOCATIONS[door_type_items[item_code].Item].doortype)
-    local door_node = door_type_items[item_code][1]
+    print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
+    print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
+    print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
+    local door_node = DOOR_TYPE_ITEM_MAPPING[item_code].Item
     if door_node then
         NAMED_LOCATIONS[door_node].doortype = reverse_doortype_lookup[Tracker:FindObjectForCode(item_code).CurrentStage]
     else
@@ -3418,7 +3418,7 @@ CreateLuaItems()
 print("Doors initialized")
 -- print(Dump_table(NAMED_ER_CONNECTIONS))
 -- print(Dump_table(NAMED_DOORS_CONNECTIONS))
-for itemcode,_ in pairs(door_type_items) do
+for itemcode,_ in pairs(DOOR_TYPE_ITEM_MAPPING) do
     -- print(itemcode)
     ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, testfunc)
 end

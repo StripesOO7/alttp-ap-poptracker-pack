@@ -209,7 +209,7 @@ IP_push_cross_4S_door:connect_two_ways_entrance("", IP_compass_room_2N_door,
 )
 IP_compass_room_2N_door:connect_two_ways(IP_compass_room)
 
-IP_compass_room:connect_one_way("IP - Compass Chest", function() return CanKill(IP_Enemies["46_2"]) end, keys)
+IP_compass_room:connect_one_way("IP - Compass Chest", function() return CanKill(IP_Enemies["46_2"]) end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #1", function() return CanKill("46_1_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #2", function() return CanKill("46_2_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #3", function() return CanKill("46_3_enemy") end)

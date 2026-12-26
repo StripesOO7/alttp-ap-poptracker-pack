@@ -948,6 +948,18 @@
         "codes": "reset_dmg_class_shuffle"
     },
     {
+        "name": "Reset Door Types to default",
+        "type": "toggle",
+        "img": "/images/settings/reset_door_types.png",
+        "codes": "reset_door_types"
+    },
+    {
+        "name": "Reset Room Puzzles to default",
+        "type": "toggle",
+        "img": "/images/settings/reset_room_puzzles.png",
+        "codes": "reset_room_puzzles"
+    },
+    {
         "name": "Pot Shuffle",
         "type": "progressive",
         "allow_disabled": false,

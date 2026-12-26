@@ -669,20 +669,20 @@ function AutoFill()
     -- mapRetroBow = {[0]=false, [1]=true} -- false, true
     -- mapRetroCave = {[0]=false, [1]=true} -- false, true
     local mapDungeon = {
-        ["Eastern Palace"] = {"ep_boss", "ep"},
-        ["Desert Palace"] = {"dp_boss", "dp"},
-        ["Tower of Hera"] = {"toh_boss", "toh"},
-        ["Palace of Darkness"] = {"pod_boss", "pod"},
-        ["Swamp Palace"] = {"sp_boss", "sp"},
-        ["Skull Woods"] = {"sw_boss", "sw"},
-        ["Thieves Town"] = {"tt_boss", "tt"},
-        ["Thieves\' Town"] = {"tt_boss", "tt"},
-        ["Ice Palace"] = {"ip_boss", "ip"},
-        ["Misery Mire"] = {"mm_boss", "mm"},
-        ["Turtle Rock"] = {"tr_boss", "tr"},
-        ["Ganons Tower - top"] = {"gt_boss",},
-        ["Ganons Tower - bottom"] = {"gt_ice",},
-        ["Ganons Tower - middle"] = {"gt_lanmo"},
+        ["Eastern Palace"] = {boss="ep_boss", dungeon="ep"},
+        ["Desert Palace"] = {boss="dp_boss", dungeon="dp"},
+        ["Tower of Hera"] = {boss="toh_boss", dungeon="toh"},
+        ["Palace of Darkness"] = {boss="pod_boss", dungeon="pod"},
+        ["Swamp Palace"] = {boss="sp_boss", dungeon="sp"},
+        ["Skull Woods"] = {boss="sw_boss", dungeon="sw"},
+        ["Thieves Town"] = {boss="tt_boss", "tdungeon=t"},
+        ["Thieves\' Town"] = {boss="tt_boss", dungeon="tt"},
+        ["Ice Palace"] = {boss="ip_boss", dungeon="ip"},
+        ["Misery Mire"] = {boss="mm_boss", dungeon="mm"},
+        ["Turtle Rock"] = {boss="tr_boss", dungeon="tr"},
+        ["Ganons Tower - top"] = {boss="gt_boss",},
+        ["Ganons Tower - bottom"] = {boss="gt_ice",},
+        ["Ganons Tower - middle"] = {boss="gt_lanmo"},
     }
     local mapKeyRings = {
         ["Eastern Palace"] = "EP_keyring_setting",
@@ -942,12 +942,12 @@ function AutoFill()
                     if Tracker:FindObjectForCode("autofill_dungeon_settings").Active then
                         SKIP_BOSSSHUFFLE = true
                         for dungeon, boss in pairs(settings_value) do
-                            Tracker:FindObjectForCode(mapDungeon[dungeon][1]).CurrentStage = mapBoss[boss]
+                            Tracker:FindObjectForCode(mapDungeon[dungeon].boss).CurrentStage = mapBoss[boss]
                         end
                     end
                 elseif settings_name == "prizes" then
                     for dungeon, reward in pairs(settings_value) do
-                        Tracker:FindObjectForCode(mapDungeon[dungeon][2]).CurrentStage = mapRewards[reward]
+                        Tracker:FindObjectForCode(mapDungeon[dungeon].dungeon).CurrentStage = mapRewards[reward]
                     end
                 -- elseif settings_name == "key_rings_list" then
                 --     for dungeon, reward in pairs(settings_value) do
