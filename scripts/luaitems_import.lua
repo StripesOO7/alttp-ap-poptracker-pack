@@ -4,6 +4,8 @@ Manual_Storage_Cache_scope("manual_location_storage")
 Manual_Storage_Cache_scope("manual_er_storage")
 Manual_Storage_Cache_scope("manual_misc_items_storage")
 Manual_Storage_Cache_scope("manual_dmg_class_storage")
+Manual_Storage_Cache_scope("manual_door_type_storage")
+
 
 require("scripts.luaitems.utils")
 require("scripts.luaitems.ER_locations")

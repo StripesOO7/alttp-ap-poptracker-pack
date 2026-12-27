@@ -270,7 +270,7 @@ HC_map_chest_room:connect_one_way("HC - Map Guard Key Drop", function()
     )
 end)
 HC_map_chest_room:connect_two_ways(HC_map_chest_room_MS_door)
-HC_map_chest_room_MS_door:connect_two_ways(HC_north_abyss_MN_door,
+HC_map_chest_room_MS_door:connect_two_ways_entrance("", HC_north_abyss_MN_door,
     function (keys, Current_Dungeon) return CheckDoor("114_MS_doortype", "114_12", HC_Enemies["114_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("114_MN_doortype", "114_34", HC_Enemies["114_34"], false, keys) end
 )
@@ -284,7 +284,7 @@ HC_map_chest_room_MS_door:connect_two_ways(HC_north_abyss_MN_door,
 --     ), KDSreturn(keys, keys + 1)
 -- end)
 
-HC_north_abyss_MN_door:connect_one_way(HC_north_abyss)
+HC_north_abyss_MN_door:connect_two_ways(HC_north_abyss)
 HC_north_abyss:connect_one_way("HC - North Abyss Enemy #2", function() return CanKill("114_2_enemy") end)
 
 HC_north_abyss:connect_two_ways(HC_north_abyss_S_door)
@@ -324,7 +324,7 @@ HC_before_boomerang_chest_room_3S_door:connect_two_ways(HC_before_boomerang_ches
 HC_before_boomerang_chest_room:connect_one_way("HC - Armory Main Enemy #1", function() return CanKill("113_1_enemy") end)
 HC_before_boomerang_chest_room:connect_two_ways(HC_before_boomerang_chest_room_3E_door)
 
-HC_before_boomerang_chest_room_3E_door:connect_two_ways(HC_boomerang_chest_room_4W_door,
+HC_before_boomerang_chest_room_3E_door:connect_two_ways_entrance("", HC_boomerang_chest_room_4W_door,
     function (keys, Current_Dungeon) return CheckDoor("113_3E_doortype", "113_3", HC_Enemies["113_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("113_4W_doortype", "113_4", HC_Enemies["113_4"], false, keys) end
 )
@@ -337,7 +337,7 @@ HC_boomerang_chest_room:connect_one_way("HC - Booomerang Guard Key Drop", functi
     )
 end)
 HC_before_boomerang_chest_room:connect_two_ways(HC_before_boomerang_chest_room_3N_door)
-HC_before_boomerang_chest_room_3N_door:connect_two_ways(HC_cell_hallway_1S_door,
+HC_before_boomerang_chest_room_3N_door:connect_two_ways_entrance("", HC_cell_hallway_1S_door,
     function (keys, Current_Dungeon) return CheckDoor("113_3N_doortype", "113_3", HC_Enemies["113_3"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("113_1S_doortype", "113_1", HC_Enemies["113_1"], false, keys) end
 )
@@ -493,7 +493,7 @@ CE_small_sewers:connect_one_way("CE - Water Enemy #5", function() return CanKill
 CE_small_sewers:connect_one_way("CE - Water Enemy #6", function() return CanKill("34_6_enemy") end)
 CE_small_sewers:connect_one_way("CE - Water Enemy #7", function() return CanKill("34_7_enemy") end)
 
-CE_small_sewers:connect_one_way(CE_small_sewers_3W_door, function(keys, Current_Dungeon)
+CE_small_sewers:connect_two_ways(CE_small_sewers_3W_door, function(keys, Current_Dungeon)
     return ANY(
         DarkRooms(true),
         "standard"
@@ -525,7 +525,7 @@ CE_large_sewers:connect_one_way("CE - Dark Aquabats Enemy #10", function() retur
 CE_large_sewers:connect_one_way("CE - Dark Aquabats Enemy #11", function() return CanKill("33_11_enemy") end)
 
 CE_large_sewers:connect_two_ways(CE_large_sewers_MN_door)
-CE_large_sewers_MN_door:connect_two_ways(CE_rat_key_room_MS_door,
+CE_large_sewers_MN_door:connect_two_ways_entrance("", CE_rat_key_room_MS_door,
     function (keys, Current_Dungeon) return CheckDoor("33_MN_doortype", "33_34", HC_Enemies["33_34"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("33_MS_doortype", "33_12", HC_Enemies["33_12"], false, keys) end
 )
@@ -585,11 +585,11 @@ CE_dropdown_room:connect_one_way("CE - Rat Path Enemy #8", function() return Can
 
 CE_dropdown_room:connect_two_ways(CE_secret_room_2W_door)
 CE_dropdown_room:connect_two_ways(CE_secret_room_4W_door)
-CE_secret_room_2W_door:connect_two_ways(CE_secret_room_1E_door,
+CE_secret_room_2W_door:connect_two_ways_entrance("", CE_secret_room_1E_door,
     function (keys, Current_Dungeon) return CheckDoor("17_4W_doortype", "17_13", HC_Enemies["17_13"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("17_3E_doortype", "17_24", HC_Enemies["17_24"], false, keys) end
 )
-CE_secret_room_4W_door:connect_two_ways(CE_secret_room_3E_door,
+CE_secret_room_4W_door:connect_two_ways_entrance("", CE_secret_room_3E_door,
     function (keys, Current_Dungeon) return CheckDoor("17_2W_doortype", "17_24", HC_Enemies["17_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("17_1E_doortype", "17_13", HC_Enemies["17_13"], false, keys) end
 )
@@ -615,12 +615,12 @@ CE_secret_room:connect_one_way("CE - Secret Room Pot #1")
 -- CE_secret_room:connect_one_way("CE - Secret Room Pot #5")
 -- CE_secret_room:connect_one_way("CE - Secret Room Pot #6")
 
-CE_secret_room:connect_one_way(CE_dropdown_room_2N_door)
+CE_secret_room:connect_two_ways(CE_dropdown_room_2N_door)
 CE_dropdown_room_2N_door:connect_two_ways_entrance("", CE_yet_more_rats_2N_door,
     function (keys, Current_Dungeon) return CheckDoor("17_2N_doortype", "17_24", HC_Enemies["17_24"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("2_2NS_doortype", "2_12", HC_Enemies["2_12"], false, keys) end
 )
-CE_yet_more_rats_2N_door:connect_two_ways_entrance("", CE_yet_more_rats)
+CE_yet_more_rats_2N_door:connect_two_ways(CE_yet_more_rats)
 
 CE_yet_more_rats:connect_one_way("CE - Yet More Rats Pot #1")
 -- CE_yet_more_rats:connect_one_way("CE - Yet More Rats Pot #2")
@@ -633,7 +633,7 @@ CE_yet_more_rats:connect_one_way("CE - Yet More Rats Enemy #4", function() retur
 CE_yet_more_rats:connect_one_way("CE - Yet More Rats Enemy #5", function() return CanKill("2_5_enemy") end)
 
 CE_yet_more_rats:connect_two_ways(CE_yet_more_rats_MS_door)
-CE_yet_more_rats_MS_door:connect_two_ways(CE_pulley_MN_door,
+CE_yet_more_rats_MS_door:connect_two_ways_entrance("", CE_pulley_MN_door,
     function (keys, Current_Dungeon) return CheckDoor("2_MS_doortype", "2_12", HC_Enemies["2_12"], false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("2_MN_doortype", "2_34", HC_Enemies["2_34"], false, keys) end
 )

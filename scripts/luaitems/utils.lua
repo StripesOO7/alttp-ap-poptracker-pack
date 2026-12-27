@@ -24,7 +24,7 @@ end
 ---function to reset all Doors connections back to their base state for the given ER setting
 function Reset_Doors_settings()
     ScriptHost:RemoveWatchForCode("StateChanged")
-    for name, _ in pairs(DOOR_TYPE_ITEM_MAPPING) do
+    for name, _ in pairs(NAMED_DOORS_CONNECTIONS) do
         _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
     end
     Tracker:FindObjectForCode("reset_doors").Active = false

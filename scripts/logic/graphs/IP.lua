@@ -642,7 +642,7 @@ IP_spike_room_left_3W_door:connect_two_ways(IP_spike_room_left)
 
 IP_spike_room_left:connect_two_ways(IP_spike_room_right)
 
-IP_spike_room_right:connect_one_way("IP - Spike Chest", function() return CheckPuzzle("95_3", IP_Enemies["95_3"], false) end)
+IP_spike_room_right:connect_one_way("IP - Spike Chest", function() return CheckPuzzle("95_3_roompuzzle", IP_Enemies["95_3"], false) end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Pot #1")
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #1", function() return CanKill("95_1_enemy") end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #2", function() return CanKill("95_2_enemy") end)

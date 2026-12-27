@@ -88,11 +88,14 @@ ScriptHost:AddWatchForCode("change Doors Layout", "doors_tracking", ChangeERLayo
 
 ScriptHost:AddWatchForCode("glitches changed", "glitches", UpdateCanInteract)
 -- ScriptHost:AddWatchForCode("adjust GT requirements", "gt_access", AdjustGTAccess)
-ScriptHost:AddWatchForCode("adjust ganon requirements", "goal", AdjustGanonReqs)
+ScriptHost:AddWatchForCode("adjust ganon requirements from goal", "goal", AdjustGanonReqs)
 ScriptHost:AddWatchForCode("adjust ganon requirements", "ganon_killable", AdjustGanonReqs)
 
 for _, code in pairs(MISC_MANUAL_ITEMS) do
     ScriptHost:AddWatchForCode("manual storage watch for " .. code, code, AddManualItemStorage)
+end
+for _, code in pairs(DOORTYPE_ITEMS) do
+    ScriptHost:AddWatchForCode("manual doortype storage watch for " .. code, code, AddManualDoortypeItemStorage)
 end
 ScriptHost:AddWatchForCode("Enable/Disable Route Mode", "route_mode", ChangeRouteMode)
 -- ScriptHost:AddWatchForCode("Selected Game Version Change", "selected_game", ChangeGameVersion)

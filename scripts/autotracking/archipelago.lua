@@ -391,6 +391,11 @@ function OnClear(slot_data)
         manual_dmg_class_storage = CreateLuaManualStorageItem("manual_dmg_class_storage").ItemState or {}
     end
 
+    local manual_door_type_storage = (Tracker:FindObjectForCode("manual_door_type_storage") --[[@as LuaItem]]).ItemState
+    if manual_door_type_storage == nil then
+        manual_door_type_storage = CreateLuaManualStorageItem("manual_door_type_storage").ItemState or {}
+    end
+
     PreOnClear()
 
     ScriptHost:RemoveWatchForCode("StateChanged")
@@ -495,6 +500,11 @@ function OnClear(slot_data)
     else
         manual_misc_items_storage.MANUAL_LOCATIONS[ROOM_SEED] = {}
     end
+    if manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED] then
+        for door_code, door_state in pairs(manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED]) do
+            (Tracker:FindObjectForCode(door_code) --[[@JsonItem]]).CurrentStage = door_state
+        end
+    end
 
     print("reset er connections")
     EmptyERLocationTargets()
@@ -566,6 +576,7 @@ function OnLocation(location_id, location_name)
         return
     end
 
+    local custom_storage_item = (Tracker:FindObjectForCode("manual_location_storage") --[[@as LuaItem]]).ItemState
     for _, location in pairs(location_array) do
         if location then
             if type(location) == "table" then
@@ -576,7 +587,6 @@ function OnLocation(location_id, location_name)
                 if location:sub(1, 1) == "@" then
                     ---@type LocationSection
                     local location_obj = Tracker:FindObjectForCode(location) --[[@as LocationSection]]
-                    local custom_storage_item = (Tracker:FindObjectForCode("manual_location_storage") --[[@as LuaItem]]).ItemState
                     if location_obj then
                         LocationUpdate(location_obj, custom_storage_item, location_id, false)
                     else

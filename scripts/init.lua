@@ -30,7 +30,9 @@ require("scripts.autotracking")
 -- LuaItems
 require("scripts.luaitems_import")
 
+
 function OnFrameHandler()
+    
     ScriptHost:RemoveOnFrameHandler("load handler")
     -- stuff
     for enemy_number=0, #DEFAULT_ENEMY_DAMAGE_TABLE-1 do 
@@ -43,8 +45,8 @@ function OnFrameHandler()
     -- ChangePopupLayout()
     ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
-
 end
+
 require("scripts.watches")
 ChangeERMap()
 ChangeERLayout()

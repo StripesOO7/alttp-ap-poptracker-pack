@@ -160,7 +160,7 @@ SP_entrance_inside:connect_two_ways(SP_first_room, function()
     )
 end)
 
-SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle(SP_Enemies["40_0"]), CanInteract, (SP_first_room)) end)
+SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle("40_0_roompuzzle", SP_Enemies["40_0"], false), CanInteract, (SP_first_room)) end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #1", function() return CanKill("40_1_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #2", function() return CanKill("40_2_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #3", function() return CanKill("40_3_enemy") end)

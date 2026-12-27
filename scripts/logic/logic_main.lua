@@ -25,6 +25,9 @@ local FLUTE_SHUFFLE_STATE = false
 ER_STAGE = 0
 local DOORS_STATE = false
 DOORS_STAGE = 0
+LOBBYSHUFFLE = false
+
+
 ---@type table<string, alttp_location_new_return>
 NAMED_LOCATIONS = {}
 ---@type string[]
@@ -41,7 +44,6 @@ NAMED_DMG_CLASSES = {}
 DOOR_TYPE_LOOKUP = {}
 
 Current_Dungeon = nil
-Current_Dungeon_Doors = 0
 
 ENEMY_KILLABLE = {
     ["unknown"] = true
@@ -78,7 +80,7 @@ function CanReach(name)
         indirectConnections = {}
         while not accessibilityCacheComplete do
             accessibilityCacheComplete = true
-            Entry_point:discover(ACCESS_NORMAL, 0, nil, 0)
+            Entry_point:discover(ACCESS_NORMAL, 0, nil)
             for dst, parents in pairs(indirectConnections) do
                 if dst:accessibility() < ACCESS_NORMAL then
                     for parent, src in pairs(parents) do
@@ -264,6 +266,7 @@ end
 ---@param exit string|alttp_location_new_return alttp_location_new_return or code/name
 ---@param rule? function
 function alttp_location:connect_one_way(exit, rule)
+    print(self.name, exit.name)
     -- used for actual check-locations so you dont have to predefine them and just reference them by name in the graph(s)
     if type(exit) == "string" then
         local existing = NAMED_LOCATIONS[exit]
@@ -390,7 +393,7 @@ local er_check = {
         return NAMED_ER_ENTRANCES["from_" .. location_name] ~= nil end
 }
 
-local dungeon_key_count = {
+DUNGEON_KEY_COUNT = {
     ["at"] = 0,
     ["hc"] = 0,
     ["ep"] = 0,
@@ -406,6 +409,8 @@ local dungeon_key_count = {
     ["gt"] = 0,
 }
 
+
+Seen_Doors = {}
 ---function to start walking the graph them this location
 ---@param accessibility 0|1|2|3|4|5|6|7
 ---@param keys integer
@@ -415,10 +420,8 @@ function alttp_location:discover(accessibility, keys, worldstate)
     -- checks if given Accessbibility is higer then last stored one
     -- prevents walking in circles
     local current_dungeon_local = nil
-    local total_dungeon_doors_local = 0
     if Current_Dungeon ~= nil then
         current_dungeon_local = Current_Dungeon
-        total_dungeon_doors_local = Current_Dungeon_Doors
     end
     if accessibility > self:accessibility() then
         self.keys = math.huge -- resets keys used up to this point
@@ -431,14 +434,21 @@ function alttp_location:discover(accessibility, keys, worldstate)
 
     if accessibility > 0 then -- if parent-location was accessible
         if current_dungeon_local ~= nil then
+            local dungeon_doors_local = 0
             for _, exit in pairs(self.exits) do
-                print(self.name, exit[1].name)
-                print(exit[1].doortype)
-                total_dungeon_doors_local = total_dungeon_doors_local + ((exit[1].doortype == "smallkey") and 1 or 0)
+                -- print(self.name, exit[1].name)
+                -- print(self.side, exit[1].side)
+                -- print(exit[1].doortype)
+                -- make it so door connections dont count on traversal this way doors twont get counted twice
+                -- also make it double key side doors count as 1
+                if Seen_Doors[exit[1].name] == nil and not (exit[1].side == "door" and self.side == "door") then
+                    dungeon_doors_local = dungeon_doors_local + ((exit[1].doortype == "smallkey") and 1 or 0)
+                end
+                Seen_Doors[exit[1].name] = true
+                
             end
-            print(total_dungeon_doors_local)
-        else
-            total_dungeon_doors_local = 0
+            -- print(dungeon_doors_local)
+            DUNGEON_KEY_COUNT[current_dungeon_local] = DUNGEON_KEY_COUNT[current_dungeon_local] + dungeon_doors_local
         end
         for _, exit in pairs(self.exits) do -- iterate over current watched locations exits
             Current_Dungeon = current_dungeon_local
@@ -615,9 +625,9 @@ function alttp_location:discover(accessibility, keys, worldstate)
                 end
                 if access > oldAccess or (access == oldAccess and key < oldKey) then -- not sure about the <
                     if Tracker:FindObjectForCode("extra_prints").Active then
-                        -- print(self.name, "to", location.name)
-                        print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon, "which has ", total_dungeon_doors_local, "keydoors in total")
-                        print(key, keys, Current_Dungeon)
+                        print(self.name, "to", location.name)
+                        -- print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon, "which has ", DUNGEON_KEY_COUNT[current_dungeon_local], "keydoors in total")
+                        print(key, keys, Current_Dungeon, DUNGEON_KEY_COUNT[current_dungeon_local])
                         -- print("lower:", self.worldstate, worldstate, location.worldstate, Current_Dungeon)
                         -- if Current_Dungeon == nil then
                             -- print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "no current dungeon")--, "with worldstate:", worldstate)
@@ -645,7 +655,7 @@ end
 
 ---helperfunction that is used to force a grpah update on every state change within poptracker.
 function StateChanged()
-    dungeon_key_count = {
+    DUNGEON_KEY_COUNT = {
         ["at"] = 0,
         ["hc"] = 0,
         ["ep"] = 0,
@@ -660,6 +670,7 @@ function StateChanged()
         ["pod"] = 0,
         ["gt"] = 0,
     }
+    Seen_Doors = {}
     if Archipelago then
         PLAYER_ID = Archipelago.PlayerNumber
     end

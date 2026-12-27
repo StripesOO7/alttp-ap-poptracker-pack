@@ -150,25 +150,27 @@ end
 ---@param item string
 ---@return integer
 function CheckKeys(item, amount, amountInLogic)
-    local string_args = "CheckKeys"..tostring(item)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
+    local full_item_name = Current_Dungeon.."_"..item
+    -- print("---------")
+    -- print(full_item_name, amount, amountInLogic)
+    -- print("---------")
+    local string_args = "CheckKeys"..tostring(full_item_name)..tostring(amount)..tostring(amountInLogic)..tostring(Current_Dungeon or "")
     if CachedValues[string_args] then
         return CachedValues[string_args]
     end
-    local count
+    -- local count
     -- local amount
     -- local amountInLogic
     if (SMALL_KEY_STAGE == 2) and item == "smallkey" then -- universal keys
         CachedValues[string_args] = ACCESS_NORMAL
         return ACCESS_NORMAL
     end
-    if item == "smallkey" or item == "bigkey" then
-        item = Current_Dungeon.."_"..item
-    end
 
     -- if dungeon_modifier ~= "" then
     --     item = dungeon_modifier.."_smallkey"
     -- end
-    return Has(item, amount, amountInLogic)
+    return Has(full_item_name, amountInLogic, amountInLogic)
+    -- return Has(full_item_name, amount, amountInLogic)
 end
 
 ---function to determine if a given item has been obtained/is active or has the needed amount
@@ -703,6 +705,18 @@ function AddManualItemStorage(code, storage_item_code)
         local manual_storage_item = (Tracker:FindObjectForCode(storage_item_code) --[[@as LuaItem]]).ItemState
         if manual_storage_item and manual_storage_item.MANUAL_LOCATIONS[ROOM_SEED] then
             manual_storage_item.MANUAL_LOCATIONS[ROOM_SEED][code] = item.CurrentStage
+        end
+    end
+end
+
+---function that stores a given item into a the pseudo-cache LuaItem to remeber for later reuse when coming back to that seed
+---@param code string
+function AddManualDoortypeItemStorage(code)
+    if MANUAL_CHECKED then
+        local item = Tracker:FindObjectForCode(code) --[[@as JsonItem]]
+        local manual_doortype_storage_item = (Tracker:FindObjectForCode("manual_door_type_storage") --[[@as LuaItem]]).ItemState
+        if manual_doortype_storage_item and manual_doortype_storage_item.MANUAL_LOCATIONS[ROOM_SEED] then
+            manual_doortype_storage_item.MANUAL_LOCATIONS[ROOM_SEED][code] = item.CurrentStage
         end
     end
 end
@@ -1272,6 +1286,7 @@ function ChangePopupLayout()
     ScriptHost:RemoveWatchForCode("potsanity key handler")
     ScriptHost:RemoveWatchForCode("enemy drop key handler")
     ScriptHost:RemoveWatchForCode("doors_enabled handler")
+    ScriptHost:RemoveWatchForCode("Doortype_reset_triggered")
     local version = Tracker:FindObjectForCode("selected_game").CurrentStage
     local doors_tracking = Tracker:FindObjectForCode("doors_tracking")
     local doors_tracking_method = Tracker:FindObjectForCode("doors_tracking_method")
@@ -1287,6 +1302,8 @@ function ChangePopupLayout()
     local shuffle_tavern = Tracker:FindObjectForCode("shuffle_tavern")
     local triforce_pieces_needed = Tracker:FindObjectForCode("triforce_pieces_needed")
     local boss_prize_shuffle = Tracker:FindObjectForCode("boss_prize_shuffle")
+    local doortype_shuffle = Tracker:FindObjectForCode("doortype_shuffle")
+    local room_puzzle_shuffle = Tracker:FindObjectForCode("room_puzzle_shuffle")
 
     local room_data = {}
     if version == 2 then --alttpr apworld
@@ -1307,6 +1324,8 @@ function ChangePopupLayout()
         shuffle_tavern.IgnoreUserInput = false
         boss_prize_shuffle.IgnoreUserInput = true
         triforce_pieces_needed.MaxCount = 850
+        doortype_shuffle.IgnoreUserInput = true
+        room_puzzle_shuffle.IgnoreUserInput = false
         if manual_misc_items_storage and manual_misc_items_storage.MANUAL_LOCATIONS[ROOM_SEED] then
             room_data = manual_misc_items_storage.MANUAL_LOCATIONS[ROOM_SEED]
         end
@@ -1322,6 +1341,8 @@ function ChangePopupLayout()
         shuffle_tavern.Active = room_data["shuffle_tavern"] or false
         key_drop_shuffle.Active = room_data["key_drop_shuffle"] or false
         boss_prize_shuffle.CurrentStage = 1
+        doortype_shuffle.Active = room_data["doortype_shuffle"] or false
+        room_puzzle_shuffle.Active = room_data["room_puzzle_shuffle"] or false
 
         LOCATION_MAPPING[1573201] = {"@DP Back/Desert Palace Back/Boss Item (Prize Shuffle)","@Desert Palace Back/Boss/Boss Item", {"dp_boss", "dungeon_reward"}}
         LOCATION_MAPPING[1573200] = {"@EP/Eastern Palace/Boss Item (Prize Shuffle)","@Eastern Palace/Boss/Boss Item",{"ep_boss", "dungeon_reward"}}
@@ -1465,6 +1486,12 @@ function ChangePopupLayout()
 
         boss_prize_shuffle.IgnoreUserInput = false
         boss_prize_shuffle.CurrentStage = room_data["enemy_drop_shuffle"] or 0
+
+        doortype_shuffle.IgnoreUserInput = true
+        doortype_shuffle.Active = false
+
+        room_puzzle_shuffle.IgnoreUserInput = false
+        room_puzzle_shuffle.Active = room_data["room_puzzle_shuffle"] or false
         
         triforce_pieces_needed.MaxCount = 90
 
@@ -1611,6 +1638,12 @@ function ChangePopupLayout()
 
         boss_prize_shuffle.IgnoreUserInput = true
         boss_prize_shuffle.CurrentStage = 0
+
+        doortype_shuffle.IgnoreUserInput = true
+        doortype_shuffle.Active = false
+
+        room_puzzle_shuffle.IgnoreUserInput = true
+        room_puzzle_shuffle.Active = false
         
         triforce_pieces_needed.MaxCount = 90
 
@@ -1718,11 +1751,11 @@ function ChangePopupLayout()
         ITEM_MAPPING[56] = nil
     end
     ChangeGameVersion(version)
-    Reset_Doortypes_settings()
     ScriptHost:AddWatchForCode("keydropshuffle handler", "key_drop_shuffle", KeyDropLayoutChange)
     ScriptHost:AddWatchForCode("potsanity key handler", "potsanity_keys", KeyDropLayoutChange)
     ScriptHost:AddWatchForCode("enemy drop key handler", "enemy_drop_shuffle_keys", KeyDropLayoutChange)
     ScriptHost:AddWatchForCode("doors_enabled handler", "doors_enabled", KeyDropLayoutChange)
+    ScriptHost:AddWatchForCode("Doortype_reset_triggered", "reset_door_types", Reset_Doortypes_settings)
     KeyDropLayoutChange()
     MANUAL_CHECKED =true
 end
@@ -1830,9 +1863,9 @@ end
 
 
 local puzzle_stage_lookup_functions = {
-    [0] = function() return true end, --unknown
+    [0] = function() return AccessibilityLevel.Normal end, --unknown
     [1] = function(enemy_table) return CanKill(enemy_table) end, --killall
-    [2] = function() return true end, --pushswitch
+    [2] = function() return AccessibilityLevel.Normal end, --pushswitch
     [3] = function(enemy_table, statue_present) return ANY("somaria", statue_present) end, --holdswitch
     [4] = function() return ANY("bombs", "boots") end, --pushblock
     [5] = function() return Has("firesource") end, --lighttorch
@@ -1858,24 +1891,23 @@ end
 
 
 local door_stage_lookup_functions = {
-    [0] = function(keys) return true, keys end, --unknown
-    [1] = function(keys) 
-        print("------------")
-        print("check door")
-        print("------------")
-        local key_check = CheckKeys("smallkey", keys, keys)
+    [0] = function() return AccessibilityLevel.Normal, 0 end, --unknown
+    [1] = function(keys)
+        -- print("------------")
+        -- print("check door")
+        -- print("------------")
+        local key_check = CheckKeys("smallkey", keys, DUNGEON_KEY_COUNT[Current_Dungeon])
         if key_check then
-            keys = keys + 1
-            return key_check, keys
+            return key_check, 1
         else
-            return key_check, keys
+            return key_check, 0
         end
     end, --smallkeydoor
-    [2] = function(keys) return CheckKeys("bigkey", 1, 1), keys end, --bigkeydoor
-    [3] = function(keys) return true, keys end, --opendoor
-    [4] = function(keys) return ANY("bombs", "boots"), keys end, --dashdoor
-    [5] = function(keys) return Has("bombs"), keys end, --bombdoor
-    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_doorpuzzle", enemy_table, statue_present), keys end, --trapdoor
+    [2] = function() return CheckKeys("bigkey", 1, 1), 0 end, --bigkeydoor
+    [3] = function() return AccessibilityLevel.Normal, 0 end, --opendoor
+    [4] = function() return ANY("bombs", "boots"), 0 end, --dashdoor
+    [5] = function() return Has("bombs"), 0 end, --bombdoor
+    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_roompuzzle", enemy_table, statue_present), 0 end, --trapdoor
 }
 
 ---comment
@@ -1890,7 +1922,7 @@ function CheckDoor(door, room_quadrant, enemy_table, statue_present, keys)
     local key_return
     local lookup_return
     lookup_return, key_return =  door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present)
-    return lookup_return, key_return
+    return lookup_return, keys + key_return
 
 end
 
