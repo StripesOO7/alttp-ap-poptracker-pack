@@ -7,49 +7,59 @@
                 "sections": [
                     {
                         "name": "From Bumper Cave (Bottom)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_bumper_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_bumper_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_bumper_cave_bottom_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Bumper Cave (Bottom)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_bumper_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_bumper_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_bumper_cave_bottom_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Bumper Cave (Bottom)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_bumper_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_bumper_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_bumper_cave_bottom_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":713,
-                        "y":354,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 713,
+                        "y": 354,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":713,
-                        "y":354,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 713,
+                        "y": 354,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -58,49 +68,59 @@
                 "sections": [
                     {
                         "name": "From Bumper Cave (Top)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_bumper_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_bumper_cave_top_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_bumper_cave_top_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Bumper Cave (Top)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_bumper_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_bumper_cave_top_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_bumper_cave_top_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Bumper Cave (Top)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_bumper_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_bumper_cave_top_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_bumper_cave_top_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":720,
-                        "y":307,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 720,
+                        "y": 307,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":720,
-                        "y":307,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 720,
+                        "y": 307,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -109,49 +129,59 @@
                 "sections": [
                     {
                         "name": "From Dark World Lumberjack Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lumpberjacks_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lumpberjacks_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lumpberjacks_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark World Lumberjack Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lumpberjacks_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lumpberjacks_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lumpberjacks_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark World Lumberjack Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lumpberjacks_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lumpberjacks_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lumpberjacks_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":674,
-                        "y":113,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 674,
+                        "y": 113,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":674,
-                        "y":113,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 674,
+                        "y": 113,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -160,49 +190,59 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Back Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_back_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_back_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_back_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Skull Woods Back Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_SW_back_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_SW_back_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_SW_back_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Back Entrance",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_back_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_back_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_back_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":78,
-                        "y":102,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 78,
+                        "y": 102,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":78,
-                        "y":102,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 78,
+                        "y": 102,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -211,49 +251,59 @@
                 "sections": [
                     {
                         "name": "From Skull Woods West Lobby",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_west_lobby_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_west_lobby_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_west_lobby_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Skull Woods West Lobby",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_SW_west_lobby_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_SW_west_lobby_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_SW_west_lobby_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods West Lobby",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_west_lobby_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_west_lobby_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_west_lobby_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":118,
-                        "y":260,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 118,
+                        "y": 260,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":118,
-                        "y":260,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 118,
+                        "y": 260,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -262,49 +312,47 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Back Hole",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_north_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_north_drop_outside"
-                    // },
-                    // {
-                    //     "name": "To Skull Woods Back Hole",
-                    // "visibility_rules": ["er_insanity"],
-                    // "clear_as_group":false,
-                    //     "access_rules": [
-                    //         "^$ChangeLocationColor|to_SW_north_drop_outside"
-                    //     ],
-                    // "item_size":128,
-                    //     "hosted_item": "to_SW_north_drop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_north_drop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Back Hole",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_north_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item":"from_SW_north_drop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_north_drop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":243,
-                        "y":179,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 243,
+                        "y": 179,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":243,
-                        "y":179,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 243,
+                        "y": 179,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -313,49 +361,47 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Circle Pot Drop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_pot_circle_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_pot_circle_drop_outside"
-                    // },
-                    // {
-                    //     "name": "To Skull Woods Circle Pot Drop",
-                    // "visibility_rules": ["er_insanity"],
-                    // "clear_as_group":false,
-                    //     "access_rules": [
-                    //         "^$ChangeLocationColor|to_SW_pot_circle_drop_outside"
-                    //     ],
-                    // "item_size":128,
-                    //     "hosted_item": "to_SW_pot_circle_drop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_pot_circle_drop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Circle Pot Drop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_pot_circle_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_pot_circle_drop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_pot_circle_drop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":380,
-                        "y":262,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 380,
+                        "y": 262,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":380,
-                        "y":262,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 380,
+                        "y": 262,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -364,49 +410,47 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Pinball Drop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_pinball_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_pinball_drop_outside"
-                    // },
-                    // {
-                    //     "name": "To Skull Woods Pinball Drop",
-                    // "visibility_rules": ["er_insanity"],
-                    // "clear_as_group":false,
-                    //     "access_rules": [
-                    //         "^$ChangeLocationColor|to_SW_pinball_drop_outside"
-                    //     ],
-                    // "item_size":128,
-                    //     "hosted_item": "to_SW_pinball_drop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_pinball_drop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Pinball Drop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_pinball_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_pinball_drop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_pinball_drop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":393,
-                        "y":336,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 393,
+                        "y": 336,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":393,
-                        "y":336,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 393,
+                        "y": 336,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -415,49 +459,47 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Bottom Left Drop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_bottom_left_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_bottom_left_drop_outside"
-                    // },
-                    // {
-                    //     "name": "To Skull Woods Bottom Left Drop",
-                    // "visibility_rules": ["er_insanity"],
-                    // "clear_as_group":false,
-                    //     "access_rules": [
-                    //         "^$ChangeLocationColor|to_SW_bottom_left_drop_outside"
-                    //     ],
-                    // "item_size":128,
-                    //     "hosted_item": "to_SW_bottom_left_drop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_bottom_left_drop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Bottom Left Drop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_bottom_left_drop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_bottom_left_drop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_bottom_left_drop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":314,
-                        "y":352,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 314,
+                        "y": 352,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":314,
-                        "y":352,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 314,
+                        "y": 352,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
@@ -466,49 +508,59 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Big Chest Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_big_chest_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Skull Woods Big Chest Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_SW_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_SW_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_SW_big_chest_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Big Chest Entrance",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_big_chest_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":368,
-                        "y":299,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 368,
+                        "y": 299,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":368,
-                        "y":299,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 368,
+                        "y": 299,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -517,49 +569,59 @@
                 "sections": [
                     {
                         "name": "From Skull Woods Gibdo Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_gibdo_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_gibdo_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_gibdo_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Skull Woods Gibdo Entrance",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_SW_gibdo_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_SW_gibdo_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_SW_gibdo_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Skull Woods Gibdo Entrance",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SW_gibdo_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SW_gibdo_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SW_gibdo_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "skull_woods",
-                        "x":290,
-                        "y":290,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 290,
+                        "y": 290,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":290,
-                        "y":290,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 290,
+                        "y": 290,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -573,49 +635,59 @@
                 "sections": [
                     {
                         "name": "From Ganons Tower",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_GT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_GT_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_GT_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Ganons Tower",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_GT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_GT_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_GT_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Ganons Tower",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_GT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_GT_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_GT_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":376,
-                        "y":86,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 376,
+                        "y": 86,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1128,
-                        "y":86,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1128,
+                        "y": 86,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -624,49 +696,59 @@
                 "sections": [
                     {
                         "name": "From Turtle Rock",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_main_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_main_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_main_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Turtle Rock",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_TR_main_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_TR_main_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_TR_main_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Turtle Rock",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_main_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_main_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_main_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":1136,
-                        "y":166,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 1136,
+                        "y": 166,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1888,
-                        "y":166,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1888,
+                        "y": 166,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -675,49 +757,59 @@
                 "sections": [
                     {
                         "name": "From Turtle Rock Ledge Exit (West)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_laser_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_laser_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_laser_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Turtle Rock Ledge Exit (West)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_TR_laser_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_TR_laser_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_TR_laser_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Turtle Rock Ledge Exit (West)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_laser_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_laser_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_laser_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":846,
-                        "y":182,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 846,
+                        "y": 182,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1600,
-                        "y":182,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1600,
+                        "y": 182,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -726,49 +818,59 @@
                 "sections": [
                     {
                         "name": "From Turtle Rock Ledge Exit (East)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_big_chest_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Turtle Rock Ledge Exit (East)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_TR_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_TR_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_TR_big_chest_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Turtle Rock Ledge Exit (East)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_big_chest_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_big_chest_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_big_chest_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":939,
-                        "y":182,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 939,
+                        "y": 182,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1694,
-                        "y":182,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1694,
+                        "y": 182,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -777,49 +879,59 @@
                 "sections": [
                     {
                         "name": "From Turtle Rock Isolated Ledge Exit",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_eye_bridge_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_eye_bridge_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_eye_bridge_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Turtle Rock Isolated Ledge Exit",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_TR_eye_bridge_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_TR_eye_bridge_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_TR_eye_bridge_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Turtle Rock Isolated Ledge Exit",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TR_eye_bridge_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TR_eye_bridge_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TR_eye_bridge_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":894,
-                        "y":229,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 894,
+                        "y": 229,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1646,
-                        "y":229,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1646,
+                        "y": 229,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -828,49 +940,59 @@
                 "sections": [
                     {
                         "name": "From Hookshot Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Hookshot_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Hookshot_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Hookshot_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Hookshot Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Hookshot_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Hookshot_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Hookshot_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Hookshot Cave",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Hookshot_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Hookshot_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Hookshot_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":917,
-                        "y":133,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 917,
+                        "y": 133,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1669,
-                        "y":133,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1669,
+                        "y": 133,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -879,49 +1001,59 @@
                 "sections": [
                     {
                         "name": "From Dark Floating Island",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_floating_island_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_floating_island_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_floating_island_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Floating Island",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_floating_island_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_floating_island_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_floating_island_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Floating Island",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_floating_island_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_floating_island_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_floating_island_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":854,
-                        "y":31,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 854,
+                        "y": 31,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1605,
-                        "y":31,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1605,
+                        "y": 31,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -930,49 +1062,59 @@
                 "sections": [
                     {
                         "name": "From Superbunny Cave (Top)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Superbunny_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Superbunny_cave_top_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Superbunny_cave_top_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Superbunny Cave (Top)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Superbunny_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Superbunny_cave_top_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Superbunny_cave_top_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Superbunny Cave (Top)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Superbunny_cave_top_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Superbunny_cave_top_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Superbunny_cave_top_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":973,
-                        "y":126,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 973,
+                        "y": 126,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1725,
-                        "y":126,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1725,
+                        "y": 126,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -981,49 +1123,59 @@
                 "sections": [
                     {
                         "name": "From Superbunny Cave (Bottom)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Superbunny_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Superbunny_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Superbunny_cave_bottom_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Superbunny Cave (Bottom)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Superbunny_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Superbunny_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Superbunny_cave_bottom_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Superbunny Cave (Bottom)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Superbunny_cave_bottom_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Superbunny_cave_bottom_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Superbunny_cave_bottom_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":940,
-                        "y":292,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 940,
+                        "y": 292,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1694,
-                        "y":292,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1694,
+                        "y": 292,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1032,49 +1184,59 @@
                 "sections": [
                     {
                         "name": "From Cave Shop (Dark Death Mountain)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_death_mountain_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_death_mountain_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_death_mountain_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Cave Shop (Dark Death Mountain)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_death_mountain_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_death_mountain_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_death_mountain_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Cave Shop (Dark Death Mountain)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_death_mountain_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_death_mountain_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_death_mountain_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":964,
-                        "y":293,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 964,
+                        "y": 293,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1716,
-                        "y":293,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1716,
+                        "y": 293,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1083,49 +1245,59 @@
                 "sections": [
                     {
                         "name": "From Spike Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Spike_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Spike_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Spike_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Spike Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Spike_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Spike_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Spike_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Spike Cave",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Spike_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Spike_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Spike_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":399,
-                        "y":293,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 399,
+                        "y": 293,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1152,
-                        "y":293,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1152,
+                        "y": 293,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1134,49 +1306,59 @@
                 "sections": [
                     {
                         "name": "From Dark Death Mountain Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_death_mountain_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_death_mountain_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_death_mountain_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Death Mountain Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_death_mountain_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_death_mountain_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_death_mountain_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Death Mountain Fairy",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_death_mountain_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_death_mountain_fairy_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_death_mountain_fairy_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_death_mountain",
-                        "x":63,
-                        "y":379,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 63,
+                        "y": 379,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":815,
-                        "y":379,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 815,
+                        "y": 379,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -1190,49 +1372,59 @@
                 "sections": [
                     {
                         "name": "From C-Shaped House",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_C_shaped_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_C_shaped_house_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_C_shaped_house_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To C-Shaped House",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_C_shaped_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_C_shaped_house_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_C_shaped_house_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "C-Shaped House",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_C_shaped_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_C_shaped_house_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_C_shaped_house_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":414,
-                        "y":400,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 414,
+                        "y": 400,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":414,
-                        "y":969,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 414,
+                        "y": 969,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1241,49 +1433,59 @@
                 "sections": [
                     {
                         "name": "From Chest Game",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Chest_game_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Chest_game_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Chest_game_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Chest Game",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Chest_game_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Chest_game_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Chest_game_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Chest Game",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Chest_game_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Chest_game_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Chest_game_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":101,
-                        "y":367,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 101,
+                        "y": 367,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":101,
-                        "y":937,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 101,
+                        "y": 937,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1292,49 +1494,59 @@
                 "sections": [
                     {
                         "name": "From Brewery",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Brewery_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Brewery_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Brewery_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Brewery",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Brewery_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Brewery_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Brewery_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Brewery",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Brewery_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Brewery_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Brewery_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":218,
-                        "y":602,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 218,
+                        "y": 602,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":218,
-                        "y":1171,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 218,
+                        "y": 1171,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1343,49 +1555,59 @@
                 "sections": [
                     {
                         "name": "From Hammer Peg Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Peg_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Peg_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Peg_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Hammer Peg Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Peg_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Peg_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Peg_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Hammer Peg Cave",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Peg_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Peg_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Peg_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":633,
-                        "y":644,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 633,
+                        "y": 644,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":633,
-                        "y":1214,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 633,
+                        "y": 1214,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1394,49 +1616,59 @@
                 "sections": [
                     {
                         "name": "From Red Shield Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Red_shield_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Red_shield_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Red_shield_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Red Shield Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Red_shield_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Red_shield_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Red_shield_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Red Shield Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Red_shield_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Red_shield_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Red_shield_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":666,
-                        "y":351,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 666,
+                        "y": 351,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":666,
-                        "y":921,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 666,
+                        "y": 921,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1445,49 +1677,59 @@
                 "sections": [
                     {
                         "name": "From Fortune Teller (Dark)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_village_fortune_teller_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_village_fortune_teller_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_village_fortune_teller_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Fortune Teller (Dark)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_village_fortune_teller_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_village_fortune_teller_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_village_fortune_teller_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Fortune Teller (Dark)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_village_fortune_teller_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_village_fortune_teller_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_village_fortune_teller_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":376,
-                        "y":76,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 376,
+                        "y": 76,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":376,
-                        "y":649,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 376,
+                        "y": 649,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1496,49 +1738,59 @@
                 "sections": [
                     {
                         "name": "From Village of Outcasts Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_village_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_village_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_village_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Village of Outcasts Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_village_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_village_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_village_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Village of Outcasts Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_village_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_village_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_village_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":407,
-                        "y":499,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 407,
+                        "y": 499,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":407,
-                        "y":1069,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 407,
+                        "y": 1069,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1547,49 +1799,59 @@
                 "sections": [
                     {
                         "name": "From Thieves Town",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TT_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TT_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Thieves Town",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_TT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_TT_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_TT_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Thieves Town",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_TT_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_TT_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_TT_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":250,
-                        "y":404,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 250,
+                        "y": 404,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":250,
-                        "y":975,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 250,
+                        "y": 975,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1598,49 +1860,59 @@
                 "sections": [
                     {
                         "name": "From Archery Game",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_archery_minigame_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_archery_minigame_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_archery_minigame_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Archery Game",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_archery_minigame_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_archery_minigame_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_archery_minigame_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Archery Game",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_archery_minigame_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_archery_minigame_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_archery_minigame_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "outcast_village",
-                        "x":430,
-                        "y":838,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 430,
+                        "y": 838,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":430,
-                        "y":1407,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 430,
+                        "y": 1407,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -1651,105 +1923,117 @@
         "children": [
             {
                 "name": "Pyramid Hole",
-                "visibility_rules": ["^$OpenOrStandard"],
+                "visibility_rules": [
+                    "^$OpenOrStandard"
+                ],
                 "sections": [
                     {
                         "name": "From Pyramid Hole",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_hole_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_hole_outside"
-                    // },
-                    // {
-                    //     "name": "To Pyramid Hole",
-                    // "visibility_rules": ["er_insanity"],
-                    // "clear_as_group":false,
-                    //     "access_rules": [
-                    //         "^$ChangeLocationColor|to_Pyramid_hole_outside"
-                    //     ],
-                    // "item_size":128,
-                    //     "hosted_item": "to_Pyramid_hole_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_hole_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Pyramid Hole",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_hole_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_hole_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_hole_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_central_hyrule",
-                        "x":282,
-                        "y":320,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 282,
+                        "y": 320,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":999,
-                        "y":821,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 999,
+                        "y": 821,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "south"
                     }
                 ]
             },
             {
                 "name": "Pyramid Exit",
-                "visibility_rules": ["^$OpenOrStandard"],
+                "visibility_rules": [
+                    "^$OpenOrStandard"
+                ],
                 "sections": [
                     {
                         "name": "From Pyramid Exit",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_exit_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_exit_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_exit_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Pyramid Exit",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Pyramid_exit_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Pyramid_exit_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Pyramid_exit_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Pyramid Exit",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_exit_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_exit_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_exit_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_central_hyrule",
-                        "x":152,
-                        "y":474,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 152,
+                        "y": 474,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":870,
-                        "y":975,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 870,
+                        "y": 975,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1758,49 +2042,59 @@
                 "sections": [
                     {
                         "name": "From Pyramid Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Pyramid Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Pyramid_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Pyramid_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Pyramid_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Pyramid Fairy",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Pyramid_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Pyramid_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Pyramid_fairy_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_central_hyrule",
-                        "x":941,
-                        "y":975,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 941,
+                        "y": 975,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":940,
-                        "y":975,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 940,
+                        "y": 975,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1809,49 +2103,59 @@
                 "sections": [
                     {
                         "name": "From Dark Sanctuary Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_chapel_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_chapel_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_chapel_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Sanctuary Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_chapel_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_chapel_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_chapel_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Sanctuary Hint",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_chapel_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_chapel_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_chapel_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_central_hyrule",
-                        "x":206,
-                        "y":48,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 206,
+                        "y": 48,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":924,
-                        "y":550,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 924,
+                        "y": 550,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -1865,49 +2169,59 @@
                 "sections": [
                     {
                         "name": "From Palace of Darkness",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Palace of Darkness",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_PoD_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_PoD_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_PoD_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Palace of Darkness",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "pod_area",
-                        "x":419,
-                        "y":197,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 419,
+                        "y": 197,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1924,
-                        "y":789,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1924,
+                        "y": 789,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1916,49 +2230,59 @@
                 "sections": [
                     {
                         "name": "From Palace of Darkness Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_hint_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_hint_house_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_hint_house_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Palace of Darkness Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_PoD_hint_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_PoD_hint_house_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_PoD_hint_house_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Palace of Darkness Hint",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_hint_house_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_hint_house_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_hint_house_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "pod_area",
-                        "x":200,
-                        "y":414,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 200,
+                        "y": 414,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1704,
-                        "y":1008,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1704,
+                        "y": 1008,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -1967,49 +2291,59 @@
                 "sections": [
                     {
                         "name": "From East Dark World Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_east_darkworld_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_east_darkworld_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_east_darkworld_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To East Dark World Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_PoD_east_darkworld_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_PoD_east_darkworld_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_PoD_east_darkworld_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "East Dark World Hint",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_PoD_east_darkworld_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_PoD_east_darkworld_hint_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_PoD_east_darkworld_hint_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "pod_area",
-                        "x":462,
-                        "y":809,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 462,
+                        "y": 809,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1966,
-                        "y":1404,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1966,
+                        "y": 1404,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2018,49 +2352,59 @@
                 "sections": [
                     {
                         "name": "From Dark World Potion Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_potion_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_potion_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_potion_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark World Potion Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_potion_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_potion_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_potion_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark World Potion Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_potion_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_potion_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_potion_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "pod_area",
-                        "x":109,
-                        "y":84,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 109,
+                        "y": 84,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1614,
-                        "y":678,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1614,
+                        "y": 678,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2069,49 +2413,59 @@
                 "sections": [
                     {
                         "name": "From Dark Lake Hylia Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Lake Hylia Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lake_hylia_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lake_hylia_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lake_hylia_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Lake Hylia Fairy",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_fairy_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_fairy_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "pod_area",
-                        "x":150,
-                        "y":700,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 150,
+                        "y": 700,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1653,
-                        "y":1295,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1653,
+                        "y": 1295,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -2125,49 +2479,59 @@
                 "sections": [
                     {
                         "name": "From Misery Mire",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_MM_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_MM_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_MM_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Misery Mire",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_MM_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_MM_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_MM_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Misery Mire",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_MM_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_MM_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_MM_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "misery_mire",
-                        "x":148,
-                        "y":112,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 148,
+                        "y": 112,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":148,
-                        "y":1617,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 148,
+                        "y": 1617,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2176,49 +2540,59 @@
                 "sections": [
                     {
                         "name": "From Mire Shed",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Mire_shed_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Mire_shed_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Mire_shed_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Mire Shed",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Mire_shed_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Mire_shed_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Mire_shed_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Mire Shed",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Mire_shed_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Mire_shed_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Mire_shed_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "misery_mire",
-                        "x":78,
-                        "y":104,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 78,
+                        "y": 104,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":78,
-                        "y":1607,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 78,
+                        "y": 1607,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2227,49 +2601,59 @@
                 "sections": [
                     {
                         "name": "From Dark Desert Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_desert_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_desert_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_desert_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Desert Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_desert_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_desert_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_desert_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Desert Hint",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_desert_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_desert_hint_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_desert_hint_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "misery_mire",
-                        "x":400,
-                        "y":151,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 400,
+                        "y": 151,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":400,
-                        "y":1658,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 400,
+                        "y": 1658,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2278,49 +2662,59 @@
                 "sections": [
                     {
                         "name": "From Dark Desert Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_desert_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_desert_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_desert_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Desert Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_desert_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_desert_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_desert_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Desert Fairy",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_desert_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_desert_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_desert_fairy_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "misery_mire",
-                        "x":219,
-                        "y":104,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 219,
+                        "y": 104,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":219,
-                        "y":1607,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 219,
+                        "y": 1607,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -2334,49 +2728,59 @@
                 "sections": [
                     {
                         "name": "From Big Bomb Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Big_bomb_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Big_bomb_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Big_bomb_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Big Bomb Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Big_bomb_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Big_bomb_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Big_bomb_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Big Bomb Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Big_bomb_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Big_bomb_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Big_bomb_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "swamp",
-                        "x":348,
-                        "y":97,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 348,
+                        "y": 97,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1097,
-                        "y":1383,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1097,
+                        "y": 1383,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2385,49 +2789,59 @@
                 "sections": [
                     {
                         "name": "From Bonk Fairy (Dark)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Big_bomb_shop_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Big_bomb_shop_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Big_bomb_shop_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Bonk Fairy (Dark)",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Big_bomb_shop_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Big_bomb_shop_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Big_bomb_shop_fairy_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Bonk Fairy (Dark)",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Big_bomb_shop_fairy_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Big_bomb_shop_fairy_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Big_bomb_shop_fairy_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "swamp",
-                        "x":199,
-                        "y":21,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 199,
+                        "y": 21,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":947,
-                        "y":1308,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 947,
+                        "y": 1308,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2436,49 +2850,59 @@
                 "sections": [
                     {
                         "name": "From Hype Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Hype_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Hype_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Hype_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Hype Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Hype_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Hype_cave_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Hype_cave_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Hype Cave",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Hype_cave_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Hype_cave_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Hype_cave_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "swamp",
-                        "x":450,
-                        "y":276,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 450,
+                        "y": 276,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1199,
-                        "y":1563,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1199,
+                        "y": 1563,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2487,49 +2911,59 @@
                 "sections": [
                     {
                         "name": "From Swamp Palace",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SP_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SP_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Swamp Palace",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_SP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_SP_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_SP_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Swamp Palace",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_SP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_SP_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_SP_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "swamp",
-                        "x":191,
-                        "y":591,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 191,
+                        "y": 591,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":940,
-                        "y":1879,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 940,
+                        "y": 1879,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
@@ -2543,49 +2977,59 @@
                 "sections": [
                     {
                         "name": "From Dark Lake Hylia Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Lake Hylia Shop",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lake_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lake_shop_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lake_shop_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Lake Hylia Shop",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_shop_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_shop_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_shop_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_lake_hylia",
-                        "x":47,
-                        "y":106,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 47,
+                        "y": 106,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1301,
-                        "y":1610,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1301,
+                        "y": 1610,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2594,49 +3038,59 @@
                 "sections": [
                     {
                         "name": "From Dark Lake Hylia Ledge Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Lake Hylia Ledge Fairy",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lake_hylia_ledge_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lake_hylia_ledge_fairy_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lake_hylia_ledge_fairy_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Lake Hylia Ledge Fairy",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_fairy_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_fairy_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_fairy_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_lake_hylia",
-                        "x":542,
-                        "y":42,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 542,
+                        "y": 42,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1794,
-                        "y":1548,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1794,
+                        "y": 1548,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2645,49 +3099,59 @@
                 "sections": [
                     {
                         "name": "From Dark Lake Hylia Ledge Spike Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_spike_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_spike_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_spike_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Lake Hylia Ledge Spike Cave",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lake_hylia_ledge_spike_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lake_hylia_ledge_spike_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lake_hylia_ledge_spike_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Lake Hylia Ledge Spike Cave",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_spike_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_spike_hint_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_spike_hint_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_lake_hylia",
-                        "x":557,
-                        "y":69,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 557,
+                        "y": 69,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1810,
-                        "y":1575,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1810,
+                        "y": 1575,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2696,49 +3160,59 @@
                 "sections": [
                     {
                         "name": "From Dark Lake Hylia Ledge Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Dark Lake Hylia Ledge Hint",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_Dark_lake_hylia_ledge_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_Dark_lake_hylia_ledge_hint_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_Dark_lake_hylia_ledge_hint_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Dark Lake Hylia Ledge Hint",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_Dark_lake_hylia_ledge_hint_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_Dark_lake_hylia_ledge_hint_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_Dark_lake_hylia_ledge_hint_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_lake_hylia",
-                        "x":581,
-                        "y":42,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 581,
+                        "y": 42,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1834,
-                        "y":1548,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1834,
+                        "y": 1548,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             },
@@ -2747,49 +3221,59 @@
                 "sections": [
                     {
                         "name": "From Ice Palace",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_IP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_IP_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_IP_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "To Ice Palace",
-                        "visibility_rules": ["er_insanity"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|to_IP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "to_IP_entrance_outside"
+                        "visibility_rules": [
+                            "er_insanity"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "to_IP_entrance_outside",
+                        "item_size": 128
                     },
                     {
                         "name": "Ice Palace",
-                        "visibility_rules": ["er_dungeons", "er_full", "route_mode"],
-                        "clear_as_group":false,
                         "access_rules": [
                             "^$ChangeLocationColor|from_IP_entrance_outside"
                         ],
-                        "item_size":128,
-                        "hosted_item": "from_IP_entrance_outside"
+                        "visibility_rules": [
+                            "er_dungeons",
+                            "er_full",
+                            "route_mode"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "from_IP_entrance_outside",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "dark_lake_hylia",
-                        "x":345,
-                        "y":229,
-                        "size":16,
-                        "shape": "diamond"
+                        "x": 345,
+                        "y": 229,
+                        "size": 16,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     },
                     {
                         "map": "darkworld_er",
-                        "x":1599,
-                        "y":1730,
-                        "size":32,
-                        "shape": "diamond"
+                        "x": 1599,
+                        "y": 1730,
+                        "size": 32,
+                        "shape": "concave_kite",
+                        "orientation": "north"
                     }
                 ]
             }
