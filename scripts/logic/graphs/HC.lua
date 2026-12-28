@@ -260,7 +260,10 @@ HC_throne_room_N_door:connect_two_ways_entrance("", CE_tapestry_S_door,
 
 HC_map_chest_room_N_door:connect_two_ways(HC_map_chest_room)
 HC_map_chest_room:connect_one_way("HC - Map Chest")
-HC_map_chest_room:connect_one_way("HC - Map Guard Key Drop", function()
+HC_map_chest_room:connect_one_way("HC - Map Guard Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
     return ALL(
         ANY(
             CanKill("114_1_enemy"),
@@ -330,7 +333,10 @@ HC_before_boomerang_chest_room_3E_door:connect_two_ways_entrance("", HC_boomeran
 )
 HC_boomerang_chest_room_4W_door:connect_two_ways(HC_boomerang_chest_room)
 HC_boomerang_chest_room:connect_one_way("HC - Boomerang Chest")
-HC_boomerang_chest_room:connect_one_way("HC - Booomerang Guard Key Drop", function()
+HC_boomerang_chest_room:connect_one_way("HC - Booomerang Guard Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
     return ANY(
         CanKill("113_2_enemy"),
         "standard"
@@ -374,7 +380,7 @@ HC_ball_guard_room:connect_one_way("HC - Big Key", function()
     )
 end)
 
-HC_ball_guard_room:connect_two_ways(HC_zeldas_cell, function() return Has("bigkey") end)
+HC_ball_guard_room:connect_two_ways(HC_zeldas_cell, function() return CheckKeys("bigkey", 1, 1) end)
 HC_zeldas_cell:connect_one_way("HC - Zelda's Chest")
 
 ---
@@ -535,6 +541,9 @@ CE_rat_key_room:connect_one_way("CE - Key Rat Enemy #3", function() return CanKi
 CE_rat_key_room:connect_one_way("CE - Key Rat Enemy #4", function() return CanKill("33_4_enemy") end)
 CE_rat_key_room:connect_one_way("CE - Key Rat Enemy #5", function() return CanKill("33_5_enemy") end)
 CE_rat_key_room:connect_one_way("CE - Rat Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
     return ANY(
         ALL(
             DarkRooms(true),
@@ -542,7 +551,7 @@ CE_rat_key_room:connect_one_way("CE - Rat Key Drop", function(keys, Current_Dung
             CanKill("33_1_enemy")
         ),
         "standard"
-    ), keys
+    )
 end)
 
 CE_rat_key_room:connect_two_ways(CE_rat_key_room_2N_door, function(keys, Current_Dungeon)

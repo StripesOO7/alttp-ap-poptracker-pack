@@ -329,7 +329,11 @@ MM_spike_room:connect_one_way("MM - Spike Chest", function()
     )
 end)
 
-MM_spike_room:connect_one_way("MM - Spike Key Drop")
+MM_spike_room:connect_one_way("MM - Spike Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 MM_spike_room:connect_one_way("MM - Spikes Pot #2")
 -- MM_spike_room:connect_one_way("MM - Spikes Pot #3")
 MM_spike_room:connect_one_way("MM - Spikes Enemy #1", function() return CanKill("179_1_enemy") end)
@@ -604,7 +608,11 @@ MM_bridge_EW_W_door:connect_two_ways_entrance("", MM_fishbone_room_E_door,
 
 MM_fishbone_room_E_door:connect_two_ways(MM_fishbone_room)
 
-MM_fishbone_room:connect_one_way("MM - Fishbone Key Drop")
+MM_fishbone_room:connect_one_way("MM - Fishbone Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 MM_fishbone_room:connect_one_way("MM - Fishbone Pot #2")
 -- MM_fishbone_room:connect_one_way("MM - Fishbone Pot #3")
 -- MM_fishbone_room:connect_one_way("MM - Fishbone Pot #4")
@@ -823,7 +831,12 @@ MM_map_room_top_left:connect_one_way("MM - Map Chest")
 MM_bridge_right:connect_one_way("MM - Bridge Chest")
 
 
-MM_conveyor_crystal_room:connect_one_way("MM - Conveyor Crystal Key Drop", function() return CanKill("193_9_enemy") end)
+MM_conveyor_crystal_room:connect_one_way("MM - Conveyor Crystal Key Drop", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return CanKill("193_9_enemy") end
+)
 
 MM_compass_room:connect_one_way("MM - Comapss Chest")
 

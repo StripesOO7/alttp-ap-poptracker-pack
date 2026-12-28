@@ -255,7 +255,11 @@ TT_pot_alcove_deadend:connect_one_way("TT - Pot Alcove Bottom Pot #13")
 
 TT_back_hallway_4S_door:connect_two_ways(TT_back_hallway)
 
-TT_back_hallway:connect_one_way("TT - Hallway Pot Key")
+TT_back_hallway:connect_one_way("TT - Hallway Pot Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 TT_back_hallway:connect_one_way("TT - Hallway Pot #1")
 TT_back_hallway:connect_one_way("TT - Hallway Enemy #7", function() return CanKill("188_7_enemy") end)
 TT_back_hallway:connect_one_way("TT - Hallway Enemy #8", function() return CanKill("188_8_enemy") end)
@@ -336,7 +340,11 @@ TT_long_conveyor_belt_room_1E_door:connect_two_ways_entrance("", TT_blue_blocks_
 )
 TT_blue_blocks_room_2W_door:connect_two_ways(TT_blue_blocks_room)
 
-TT_crystal_switch_room:connect_one_way("TT - Spike Switch Pot Key")
+TT_crystal_switch_room:connect_one_way("TT - Spike Switch Pot Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #2", function() return CanKill("171_2_enemy") end)
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #3", function() return CanKill("171_3_enemy") end)
 TT_crystal_switch_room:connect_one_way("TT - Spike Switch Enemy #4", function() return CanKill("171_4_enemy") end)

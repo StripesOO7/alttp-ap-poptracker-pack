@@ -327,7 +327,11 @@ SW_gibdo_west_lobby_connector_north:connect_one_way("SW - Back Drop Enemy #10", 
 
 SW_gibdo_west_lobby_connector_north:connect_one_way(SW_gibdo_west_lobby_connector)
 
-SW_west_lobby:connect_one_way("SW - West Lobby Key Drop")
+SW_west_lobby:connect_one_way("SW - West Lobby Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Pot #15")
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Enemy #2", function() return CanKill("86_1_enemy") end)
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Enemy #11", function() return CanKill("86_9_enemy") end)
@@ -453,7 +457,11 @@ SW_vines_room_1N_door:connect_two_ways_entrance("", SW_back_spike_corner_room_3S
 -- , function() return CanRemoveCurtains end, function() return false end)
 SW_back_spike_corner_room_3S_door:connect_one_way(SW_back_spike_corner_room)
 
-SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Key Drop")
+SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Pot #1")
 -- SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Pot #2")
 -- SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Pot #3")

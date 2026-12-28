@@ -182,7 +182,12 @@ AT_dark_archers_2W_door:connect_two_ways(AT_dark_archers)
 
 AT_dark_archers:connect_one_way("AT - Dark Archers Enemy #1", function() return CanKill("192_1_enemy") end)
 AT_dark_archers:connect_one_way("AT - Dark Archers Enemy #2", function() return CanKill("192_2_enemy") end)
-AT_dark_archers:connect_one_way("AT - Dark Archer Key Drop", function() return CanKill("192_4_enemy") end)
+AT_dark_archers:connect_one_way("AT - Dark Archer Key Drop", function()
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return CanKill("192_4_enemy") end
+)
 
 AT_dark_archers:connect_two_ways(AT_dark_archers_2N_door)
 AT_dark_archers_2N_door:connect_two_ways_entrance("", AT_red_spears_2N_door, 
@@ -214,7 +219,12 @@ AT_red_guards_1S_door:connect_two_ways_entrance("", AT_circle_of_pots_3N_door,
 )
 AT_circle_of_pots_3N_door:connect_two_ways(AT_circle_of_pots)
 
-AT_circle_of_pots:connect_one_way("AT - Circle of Pots Key Drop")
+AT_circle_of_pots:connect_one_way("AT - Circle of Pots Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return AccessibilityLevel.Normal
+end)
 AT_circle_of_pots:connect_one_way("AT - Circle of Pots Pot #1")
 -- AT_circle_of_pots:connect_one_way("AT - Circle of Pots Pot #2")
 -- AT_circle_of_pots:connect_one_way("AT - Circle of Pots Pot #3")

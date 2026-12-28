@@ -313,7 +313,12 @@ EP_dark_square_room_1E_door:connect_two_ways_entrance("", EP_dark_pots_2W_door,
 )
 EP_dark_pots_2W_door:connect_two_ways(EP_dark_pots)
 
-EP_dark_pots:connect_one_way("EP - Dark Square Key Drop", function() return DarkRooms end)
+EP_dark_pots:connect_one_way("EP - Dark Square Key Drop", function() 
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return DarkRooms end
+)
 EP_dark_pots:connect_one_way("EP - Dark Pots Pot #1", function() return DarkRooms end)
 -- EP_dark_pots:connect_one_way("EP - Dark Pots Pot #2", function() return DarkRooms end)
 -- EP_dark_pots:connect_one_way("EP - Dark Pots Pot #3", function() return DarkRooms end)
@@ -374,7 +379,12 @@ EP_main_room_bottom_N_door:connect_two_ways_entrance("", EP_dark_eyegore_room_S_
 )
 EP_dark_eyegore_room_S_door:connect_two_ways(EP_dark_eyegore_room)
 
-EP_dark_eyegore_room:connect_one_way("EP - Dark Eyegore Key Drop", function() return ALL(DarkRooms, CanKill("153_4_enemy")) end) --enemy4
+EP_dark_eyegore_room:connect_one_way("EP - Dark Eyegore Key Drop", function() 
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return ALL(DarkRooms, CanKill("153_4_enemy")) end
+) --enemy4
 EP_dark_eyegore_room:connect_one_way("EP - Darkness Pot #1", function() return DarkRooms end)
 -- EP_dark_eyegore_room:connect_one_way("EP - Darkness Pot #2", function() return DarkRooms end)
 EP_dark_eyegore_room:connect_one_way("EP - Darkness Enemy #3", function() return ALL(DarkRooms, CanKill("153_3_enemy")) end)

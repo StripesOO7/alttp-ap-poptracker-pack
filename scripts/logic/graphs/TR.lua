@@ -236,7 +236,12 @@ TR_square_travel_room_1N_door:connect_two_ways_entrance("", TR_poke_1_room_3S_do
 -- , function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end)
 TR_poke_1_room_3S_door:connect_two_ways(TR_poke_1_room)
 
-TR_poke_1_room:connect_one_way("TR - Poke 1 Key Drop", function() return ALL(CanKill("182_4_enemy"), CanInteract(TR_poke_1_room)) end)
+TR_poke_1_room:connect_one_way("TR - Poke 1 Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return ALL(CanKill("182_4_enemy"), CanInteract(TR_poke_1_room)) end
+)
 TR_poke_1_room:connect_one_way("TR - Pokey 1 Enemy #8", function() return CanKill("182_5_enemy") end)
 TR_poke_1_room:connect_one_way("TR - Pokey 1 Enemy #9", function() return CanKill("182_6_enemy") end)
 
@@ -298,7 +303,12 @@ TR_big_key_room_top_left_1W_door:connect_two_ways_entrance("", TR_poke_2_room_2E
 )
 TR_poke_2_room_2E_door:connect_two_ways(TR_poke_2_room)
 
-TR_poke_2_room:connect_one_way("TR - Poke 2 Key Drop", function() return ALL(CanKill("19_7_enemy"), CanInteract(TR_poke_2_room)) end)
+TR_poke_2_room:connect_one_way("TR - Poke 2 Key Drop", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return ALL(CanKill("19_7_enemy"), CanInteract(TR_poke_2_room)) end
+)
 TR_poke_2_room:connect_one_way("TR - Pokey 2 Top Enemy #2", function() return CanKill("19_1_enemy") end)
 TR_poke_2_room:connect_one_way("TR - Pokey 2 Top Enemy #3", function() return CanKill("19_2_enemy") end)
 TR_poke_2_room:connect_one_way("TR - Pokey 2 Top Enemy #4", function() return CanKill("19_3_enemy") end)

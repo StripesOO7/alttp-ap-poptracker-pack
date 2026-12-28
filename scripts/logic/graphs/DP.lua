@@ -373,7 +373,11 @@ DP_back_lobby_3N_door:connect_two_ways_entrance("", DP_back_tiles1_room_1S_door,
 )
 DP_back_tiles1_room_1S_door:connect_two_ways(DP_back_tiles1_room)
 
-DP_back_tiles1_room:connect_one_way("DP - Tile 1 Key Drop")
+DP_back_tiles1_room:connect_one_way("DP - Tile 1 Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #1")
 -- DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #2")
 -- DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #3")
@@ -410,7 +414,11 @@ DP_back_four_statues_3E_door:connect_two_ways_entrance("", DP_back_beamos_hallwa
 )
 DP_back_beamos_hallway_4W_door:connect_two_ways(DP_back_beamos_hallway)
 
-DP_back_beamos_hallway:connect_one_way("DP - Beamos Hallway Key Drop")
+DP_back_beamos_hallway:connect_one_way("DP - Beamos Hallway Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #1")
 -- DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #2")
 -- DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #3")
@@ -433,7 +441,11 @@ DP_back_beamos_hallway_2N_door:connect_two_ways_entrance("", DP_back_tiles2_room
     -- return Has("smallkey", keys + CountDoneDeadends(0, "@Desert Palace/Compass Chest/Compass Chest"), 1, keys + CountDoneDeadends(1, "@Desert Palace/Compass Chest/Compass Chest"), 3), KDSreturn(keys, keys + 1)
 -- end)
 DP_back_tiles2_room_4S_door:connect_two_ways(DP_back_tiles2_room)
-DP_back_tiles2_room:connect_one_way("DP - Tile 2 Key Drop")
+DP_back_tiles2_room:connect_one_way("DP - Tile 2 Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #5")
 -- DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #6")
 -- DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #7")

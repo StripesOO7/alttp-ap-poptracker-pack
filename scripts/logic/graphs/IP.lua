@@ -181,7 +181,12 @@ IP_jelly_room_3E_door:connect_two_ways(IP_jelly_room)
 --     )
 -- end)
 
-IP_jelly_room:connect_one_way("IP - Jelly Key Drop", function() return CanKill("14_4_enemy") end)
+IP_jelly_room:connect_one_way("IP - Jelly Key Drop", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return CanKill("14_4_enemy") end
+)
 IP_jelly_room:connect_one_way("IP - Jelly Key Enemy #2", function() return CanKill("14_2_enemy") end)
 IP_jelly_room:connect_one_way("IP - Jelly Key Enemy #3", function() return CanKill("14_3_enemy") end)
 
@@ -271,7 +276,12 @@ IP_Stalfos_trap_2S_door:connect_two_ways_entrance("", IP_conveyor_room_4N_door,
 )
 IP_conveyor_room_4N_door:connect_two_ways(IP_conveyor_room)
 
-IP_conveyor_room:connect_one_way("IP - Conveyor Key Drop", function() return CanKill("62_8_enemy") end)
+IP_conveyor_room:connect_one_way("IP - Conveyor Key Drop", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return CanKill("62_8_enemy") end
+)
 IP_conveyor_room:connect_one_way("IP - Conveyor Enemy #4", function() return CanKill("62_3_enemy") end)
 IP_conveyor_room:connect_one_way("IP - Conveyor Enemy #5", function() return CanKill("62_4_enemy") end)
 IP_conveyor_room:connect_one_way("IP - Conveyor Enemy #7", function() return CanKill("62_5_enemy") end)
@@ -490,7 +500,11 @@ IP_crystal_switch_right_4E_door:connect_two_ways_entrance("", IP_many_pots_room_
 
 IP_many_pots_room_3W_door:connect_two_ways(IP_many_pots_room)
 
-IP_many_pots_room:connect_one_way("IP - Many Pots Key Drop")
+IP_many_pots_room:connect_one_way("IP - Many Pots Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 IP_many_pots_room:connect_one_way("IP - Many Pots Pot #1")
 -- IP_many_pots_room:connect_one_way("IP - Many Pots Pot #2")
 -- IP_many_pots_room:connect_one_way("IP - Many Pots Pot #3")
@@ -673,7 +687,10 @@ IP_map_room:connect_one_way("IP - Map Chest", function()
         "glove"
     )
 end)
-IP_map_room:connect_one_way("IP - Hammer Block Key Drop", function()
+IP_map_room:connect_one_way("IP - Hammer Block Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
     return ALL(
         "hammer",
         "glove"

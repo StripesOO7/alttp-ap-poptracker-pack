@@ -293,7 +293,11 @@ GT_bottom_bobs_torch_1W_door:connect_two_ways_entrance("", GT_bottom_conveyor_cr
 )
 GT_bottom_conveyor_cross_room_2E_door:connect_two_ways(GT_bottom_conveyor_cross_room)
 
-GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Key Drop")
+GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Pot #1")
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Enemy #1", function() return CanKill("139_1_enemy") end)
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Enemy #4", function() return CanKill("139_2_enemy") end)
@@ -378,7 +382,11 @@ GT_bottom_bonk_pit_room_3S_door:connect_two_ways_entrance("", GT_bottom_double_s
 )
 GT_bottom_double_switch_room_1N_door:connect_two_ways(GT_bottom_double_switch_room)
 
-GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Key")
+GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Corners Pot #1")
 
 GT_bottom_double_switch_room:connect_two_ways(GT_bottom_double_switch_room_1E_door)
@@ -670,7 +678,11 @@ GT_bottom_compass_room:connect_one_way("GT - Compass Room Enemy #5", function() 
 
 GT_bottom_compass_room:connect_one_way(GT_bottom_conveyor_star_room) --teleport 123
 
-GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Key Drop")
+GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Pits Pot #1")
 -- GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Pits Pot #2")
 -- GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Pits Pot #3")
@@ -1050,7 +1062,11 @@ GT_top_mini_helmasaur_room_2S_door:connect_two_ways(GT_top_mini_helmasaur_room)
 
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Left")
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Right")
-GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Key Drop")
+GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Key Drop", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Enemy_Drop_Shuffle_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Pot #1")
 -- GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Pot #2")
 GT_top_mini_helmasaur_room:connect_one_way("GT - Mini Helmasaur Room Enemy #4", function() return CanKill("61_2_enemy") end)

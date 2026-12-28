@@ -174,7 +174,11 @@ SP_first_room_1N_door:connect_two_ways_entrance("", SP_pot_row_1N_door,
 )
 SP_pot_row_1N_door:connect_two_ways(SP_pot_row)
 
-SP_pot_row:connect_one_way("SP - Pot Row Key")
+SP_pot_row:connect_one_way("SP - Pot Row Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 SP_pot_row:connect_one_way("SP - Pot Row Pot #1")
 -- SP_pot_row:connect_one_way("SP - Pot Row Pot #2")
 -- SP_pot_row:connect_one_way("SP - Pot Row Pot #3")
@@ -217,7 +221,11 @@ SP_first_trench_MN_door:connect_two_ways_entrance("", SP_first_trench_top_MS_doo
 )
 SP_first_trench_top_MS_door:connect_two_ways(SP_first_trench_top)
 
-SP_first_trench_top:connect_one_way("SP - Tench 1 Pot Key")
+SP_first_trench_top:connect_one_way("SP - Tench 1 Pot Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 
 SP_first_trench:connect_two_ways(SP_first_trench_3N_door)
 SP_first_trench_3N_door:connect_two_ways_entrance("", SP_flood_first_trench_room_1S_door,
@@ -261,7 +269,12 @@ SP_first_trench_3W_door:connect_two_ways_entrance("", SP_main_room_4E_door,
 
 SP_main_room_4E_door:connect_two_ways(SP_main_room)
 
-SP_main_room:connect_one_way("SP - Hookshot Pot Key", function() return Has("hookshot") end)
+SP_main_room:connect_one_way("SP - Hookshot Pot Key", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return Has("hookshot") end
+)
 SP_main_room:connect_one_way("SP - Hub Side Ledges Pot #3", function() return Has("hookshot") end)
 -- SP_main_room:connect_one_way("SP - Hub Side Ledges Pot #4", function() return Has("hookshot") end)
 -- SP_main_room:connect_one_way("SP - Hub Side Ledges Pot #5", function() return Has("hookshot") end)
@@ -342,7 +355,11 @@ SP_second_trench_4N_door:connect_two_ways(SP_second_trench_above_blocks)
 
 SP_second_trench_above_blocks:connect_two_ways(SP_second_trench,function() return false end)
 
-SP_second_trench_top:connect_one_way("SP - Trench 2 Pot Key")
+SP_second_trench_top:connect_one_way("SP - Trench 2 Pot Key", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+end)
 SP_second_trench:connect_one_way("SP - Trench 2 Departure Pot #7")
 SP_second_trench:connect_one_way("SP - Trench 2 Pots Pot #8")
 -- SP_second_trench:connect_one_way("SP - Trench 2 Pots Pot #9")
@@ -612,7 +629,12 @@ SP_heavy_current_4N_door:connect_two_ways(SP_heavy_current)
 -- , nil, function() return Has("flippers") end)
 
 -- SP_heavy_current:connect_two_ways(SP_I_hallway, function() return Has("bombs") end)
-SP_heavy_current:connect_one_way("SP - Waterway Pot Key", function() return Has("flippers") end)
+SP_heavy_current:connect_one_way("SP - Waterway Pot Key", function(keys, Current_Dungeon) 
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
+    return Has("flippers") end
+)
 SP_heavy_current:connect_one_way("SP - Waterway Enemy #5", function() return CanKill("22_5_enemy") end)
 SP_heavy_current:connect_one_way("SP - Waterway Enemy #6", function() return CanKill("22_6_enemy") end)
 SP_heavy_current:connect_one_way("SP - Waterway Enemy #7", function() return CanKill("22_7_enemy") end)
