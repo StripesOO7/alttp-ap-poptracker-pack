@@ -1,6 +1,8 @@
 KEY_DROP_SHUFFLE_STATE = Tracker:FindObjectForCode("key_drop_shuffle").Active or Tracker:FindObjectForCode("key_drop_shuffle").Active or Tracker:FindObjectForCode("key_drop_shuffle").Active
 SMALL_KEY_STAGE = 0
-
+Potsanity_Keys = false
+Enemy_Drop_Shuffle_Keys = false
+Key_Drop_Shuffle_keys = false
 
 ACCESS_NONE = AccessibilityLevel.None
 ACCESS_PARTIAL = AccessibilityLevel.Partial
@@ -897,10 +899,10 @@ end
 --dungeon. previously loaded a second layout
 function KeyDropLayoutChange()
     MANUAL_CHECKED = false
-    local potsanity_keys = Tracker:ProviderCountForCode("potsanity_keys") > 0
-    local enemy_drop_shuffle_keys = Tracker:ProviderCountForCode("enemy_drop_shuffle_keys") > 0
+    Potsanity_Keys = Tracker:ProviderCountForCode("potsanity_keys") > 0
+    Enemy_Drop_Shuffle_Keys = Tracker:ProviderCountForCode("enemy_drop_shuffle_keys") > 0
     local doors_enabled = Tracker:FindObjectForCode("doors_enabled").Active
-    local key_drop_shuffle = Tracker:FindObjectForCode("key_drop_shuffle").Active
+    Key_Drop_Shuffle_keys = Tracker:FindObjectForCode("key_drop_shuffle").Active
     
     -- local ignore_key_amounts =  doors_enabled
     if doors_enabled then
@@ -909,14 +911,14 @@ function KeyDropLayoutChange()
         end
     else
         for dungeon, key_table in pairs(SMALLKEYDEFAULTS) do
-            if key_drop_shuffle then
+            if Key_Drop_Shuffle_keys then
                 Tracker:FindObjectForCode(dungeon).MaxCount = key_table[2]
             else
-                Tracker:FindObjectForCode(dungeon).MaxCount = key_table[1] + (enemy_drop_shuffle_keys and key_table[3] or 0) + (potsanity_keys and key_table[4] or 0)
+                Tracker:FindObjectForCode(dungeon).MaxCount = key_table[1] + (Enemy_Drop_Shuffle_Keys and key_table[3] or 0) + (Potsanity_Keys and key_table[4] or 0)
             end
         end
     end
-    KEY_DROP_SHUFFLE_STATE = potsanity_keys or enemy_drop_shuffle_keys or key_drop_shuffle or doors_enabled
+    KEY_DROP_SHUFFLE_STATE = Potsanity_Keys or Enemy_Drop_Shuffle_Keys or Key_Drop_Shuffle_keys or doors_enabled
     MANUAL_CHECKED = true
 end
 
