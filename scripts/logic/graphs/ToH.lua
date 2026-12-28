@@ -205,7 +205,7 @@ ToH_big_chest_room:connect_two_ways(ToH_big_chest_room_1N_door)
 ToH_big_chest_room:connect_one_way(ToH_startile_wide)
 ToH_big_chest_room:connect_one_way(ToH_big_chest_platform, function() return Has("hookshot") end)
 
-ToH_big_chest_platform:connect_one_way("ToH - Big Chest", function() return Has("bigkey") end)
+ToH_big_chest_platform:connect_one_way("ToH - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 ToH_big_chest_platform:connect_one_way("ToH - Big Chest Landing Enemy #5", function() return CanKill("39_5_enemy") end)
 
 ToH_big_chest_platform:connect_one_way(ToH_big_chest_room)

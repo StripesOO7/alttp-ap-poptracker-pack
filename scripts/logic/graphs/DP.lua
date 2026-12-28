@@ -205,7 +205,7 @@ DP_pot_circle_3N_door:connect_two_ways_entrance("", DP_big_chest_room_1S_door,
 )
 DP_big_chest_room_1S_door:connect_two_ways(DP_big_chest_room)
 
-DP_big_chest_room:connect_one_way("DP - Big Chest", function() return ALL("bigkey", CanInteract(DP_big_chest_room)) end)
+DP_big_chest_room:connect_one_way("DP - Big Chest", function(keys, Current_Dungeon) return ALL(CheckKeys("bigkey", 1, 1), CanInteract(DP_big_chest_room)) end)
 
 DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4S_door)
 DP_west_sandworm_corner_4S_door:connect_two_ways_entrance("", DP_west_wing_2N_door)

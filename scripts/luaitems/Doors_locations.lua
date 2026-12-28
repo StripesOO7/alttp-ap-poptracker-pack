@@ -110,6 +110,15 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
                     _LeftClickMarkHelper(DOOR_SELECTED, self_itemstate.BaseName)
                     MarkFirstDoorsConnectionPart(NAMED_DOORS_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
                     DOOR_SELECTED = nil
+                -- elseif LOBBYSHUFFLE and ENTRANCE_SELECTED then
+                    
+                --     if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
+                --         _LeftClickUnmarkHelper(self_itemstate.TargetBaseName, ENTRANCE_SELECTED)
+                --     end
+                --     -- second step of normal new connection
+                --     _LeftClickMarkHelper(ENTRANCE_SELECTED, self_itemstate.BaseName)
+                --     MarkFirstERConnectionPart(NAMED_ER_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
+                --     ENTRANCE_SELECTED = nil
                 else -- DOOR_SELECTED == nil
                     MarkFirstDoorsConnectionPart(self, Highlight.NoPriority)
                     DOOR_SELECTED = self_itemstate.BaseName
@@ -117,41 +126,41 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
                         _LeftClickUnmarkHelper(self_itemstate.TargetBaseName, DOOR_SELECTED)
                     end
                 end
-            else -- insanity
-                local target_door
-                if DOOR_SELECTED then -- DOOR_SELECTED ~= nil
-                    if string.find(DOOR_SELECTED, "from_") then
-                        self = NAMED_DOORS_CONNECTIONS["to_" .. self_itemstate.BaseName] --[[@as LuaItem]]
-                    else
-                        self = NAMED_DOORS_CONNECTIONS["from_" .. self_itemstate.BaseName] --[[@as LuaItem]]
-                    end
-                    if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
-                        target_door = NAMED_DOORS_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
-                        if target_door ~= nil then
-                            _UnsetLocationOptions(target_door)
-                            _UnsetLocationOptions(self)
-                        end
-                    end
+            else -- vanilla
+                -- local target_door
+                -- if DOOR_SELECTED then -- DOOR_SELECTED ~= nil
+                --     if string.find(DOOR_SELECTED, "from_") then
+                --         self = NAMED_DOORS_CONNECTIONS["to_" .. self_itemstate.BaseName] --[[@as LuaItem]]
+                --     else
+                --         self = NAMED_DOORS_CONNECTIONS["from_" .. self_itemstate.BaseName] --[[@as LuaItem]]
+                --     end
+                --     if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
+                --         target_door = NAMED_DOORS_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
+                --         if target_door ~= nil then
+                --             _UnsetLocationOptions(target_door)
+                --             _UnsetLocationOptions(self)
+                --         end
+                --     end
 
-                    -- second step of normal new connection
-                    target_door = NAMED_DOORS_CONNECTIONS[DOOR_SELECTED] --[[@as LuaItem]]
-                    -- MarkFirstDoorsConnectionPart(target_door, Highlight.None)
-                    if target_door ~= nil then
-                        _SetDoorsLocationOptions(self, target_door)
-                        _SetDoorsLocationOptions(target_door, self)
-                    end
-                    DOOR_SELECTED = nil
-                else -- DOOR_SELECTED == nil
-                    -- MarkFirstDoorsConnectionPart(self, Highlight.Priority)
-                    DOOR_SELECTED = self.Name
-                    if self.ItemState.Target then -- retarget a connection to new target location
-                        target_door = NAMED_DOORS_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
-                        if target_door ~= nil then
-                            _UnsetDoorsLocationOptions(target_door)
-                            _UnsetDoorsLocationOptions(self)
-                        end
-                    end
-                end
+                --     -- second step of normal new connection
+                --     target_door = NAMED_DOORS_CONNECTIONS[DOOR_SELECTED] --[[@as LuaItem]]
+                --     -- MarkFirstDoorsConnectionPart(target_door, Highlight.None)
+                --     if target_door ~= nil then
+                --         _SetDoorsLocationOptions(self, target_door)
+                --         _SetDoorsLocationOptions(target_door, self)
+                --     end
+                --     DOOR_SELECTED = nil
+                -- else -- DOOR_SELECTED == nil
+                --     -- MarkFirstDoorsConnectionPart(self, Highlight.Priority)
+                --     DOOR_SELECTED = self.Name
+                --     if self.ItemState.Target then -- retarget a connection to new target location
+                --         target_door = NAMED_DOORS_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
+                --         if target_door ~= nil then
+                --             _UnsetDoorsLocationOptions(target_door)
+                --             _UnsetDoorsLocationOptions(self)
+                --         end
+                --     end
+                -- end
             end
         else
             if DOOR_SELECTED then
@@ -266,7 +275,7 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
         if code == Code then
             -- print(self.Name)
             if self_itemstate.Target ~= nil then  --and Tracker:FindObjectForCode("er_tracking").CurrentStage > 0 then
-                local target_obj = (NAMED_DOORS_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]).ItemState --[[@as table]]
+                local target_obj = ((NAMED_DOORS_CONNECTIONS[self_itemstate.Target] or NAMED_ER_CONNECTIONS[self_itemstate.Target])--[[@as LuaItem]]).ItemState --[[@as table]]
                 if self_itemstate.IsDeadEnd or target_obj.IsDeadEnd then
                     -- local location_obj = self.ItemState --[[@as table]]
                     -- local target_obj = Tracker:FindObjectForCode(self.ItemState.Target).ItemState --[[@as table]]

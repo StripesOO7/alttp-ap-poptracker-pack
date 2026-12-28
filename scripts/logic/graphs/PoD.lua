@@ -438,7 +438,7 @@ PoD_dark_maze_E_door:connect_two_ways_entrance("", PoD_big_chest_ledge_W_door,
 )
 PoD_big_chest_ledge_W_door:connect_two_ways(PoD_big_chest_ledge)
 
-PoD_dark_maze:connect_one_way("PoD - Big Chest", function() return Has("bigkey") end)
+PoD_dark_maze:connect_one_way("PoD - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 
 PoD_collapsing_bridge_back:connect_two_ways(PoD_collapsing_bridge_back_1E_door)
 PoD_collapsing_bridge_back_1E_door:connect_two_ways_entrance("", PoD_compass_room_2W_door,

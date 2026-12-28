@@ -208,7 +208,7 @@ TT_front_top_right:connect_one_way("TT - BK Corner Enemy #14", function() return
 TT_front_top_right_rail_ledge:connect_two_ways(TT_front_top_right_rail_ledge_1N_door)
 TT_front_top_right:connect_two_ways(TT_front_top_right_S_door)
 TT_front_top_right:connect_two_ways(TT_front_top_right_3S_door)
-TT_front_top_right:connect_two_ways(TT_front_top_right_2N_door, function() return Has("bigkey") end)
+TT_front_top_right:connect_two_ways(TT_front_top_right_2N_door)
 
 TT_front_top_right_S_door:connect_two_ways_entrance("", TT_front_bottom_right_1N_door)
 TT_front_top_right_3S_door:connect_two_ways_entrance("", TT_front_bottom_right_N_door)
@@ -513,10 +513,10 @@ TT_conveyor_trap:connect_one_way("TT - Trap Enemy #3", function() return CanKill
 TT_conveyor_trap:connect_one_way("TT - Trap Enemy #4", function() return CanKill("68_4_enemy") end)
 TT_conveyor_trap:connect_one_way("TT - Trap Enemy #6", function() return CanKill("68_6_enemy") end)
 
-TT_big_chest_room:connect_one_way("TT - Big Chest", function()
+TT_big_chest_room:connect_one_way("TT - Big Chest", function(keys, Current_Dungeon)
     return ALL(
         "hammer",
-        "bigkey"
+        CheckKeys("bigkey", 1, 1)
     )
 end)
 TT_conveyor_catwalk_4E_door:connect_two_ways_entrance("", TT_big_pot_hall_3W_door,

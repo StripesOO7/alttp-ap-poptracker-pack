@@ -824,7 +824,7 @@ MM_boss_room_3S_door:connect_two_ways(MM_boss_room)
 MM_main_room:connect_one_way("MM - Main Lobby Chest", function()
     return CanReachCrystalSwitches() >= 5
 end)
-MM_big_chest_room_top:connect_one_way("MM - Big Chest", function() return Has("bigkey") end)
+MM_big_chest_room_top:connect_one_way("MM - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 
 MM_map_room_top_left:connect_one_way("MM - Map Chest")
 

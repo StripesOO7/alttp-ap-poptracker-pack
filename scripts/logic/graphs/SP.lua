@@ -285,7 +285,7 @@ SP_main_room:connect_one_way("SP - Hub Enemy #4", function() return CanKill("54_
 SP_main_room:connect_one_way("SP - Hub Enemy #6", function() return CanKill("54_4_enemy") end)
 SP_main_room:connect_one_way("SP - Hub Enemy #8", function() return CanKill("54_5_enemy") end)
 SP_main_room:connect_one_way("SP - Hub Enemy #9", function() return CanKill("54_6_enemy") end)
-SP_main_room:connect_one_way("SP - Big Chest", function() return Has("bigkey") end)
+SP_main_room:connect_one_way("SP - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 
 SP_main_room:connect_two_ways(SP_main_room_S_door)
 SP_main_room_S_door:connect_two_ways_entrance("", SP_roundabout_top_N_door,

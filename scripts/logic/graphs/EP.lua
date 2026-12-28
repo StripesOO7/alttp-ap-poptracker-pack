@@ -274,7 +274,7 @@ EP_west_wing_bottom_2E_door:connect_two_ways_entrance("", EP_main_room_bottom_1W
 )
 EP_main_room_bottom_1W_door:connect_two_ways(EP_main_room_bottom)
 
-EP_main_room_bottom:connect_one_way("EP - Big Chest", function() return Has("bigkey") end)
+EP_main_room_bottom:connect_one_way("EP - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 EP_main_room_bottom:connect_one_way("EP - Courtyard Pot #1")
 -- EP_main_room_bottom:connect_one_way("EP - Courtyard Pot #2")
 -- EP_main_room_bottom:connect_one_way("EP - Courtyard Pot #3")

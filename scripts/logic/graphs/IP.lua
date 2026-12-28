@@ -385,7 +385,7 @@ IP_freezor_room:connect_one_way("IP - Freezors Enemy #5", function() return CanK
 IP_freezor_room:connect_one_way(IP_big_chest_room_left, function() return Has("bombs") end)
 IP_freezor_room:connect_one_way(IP_big_chest_room_right)
 
-IP_big_chest_room_left:connect_one_way("IP - Big Chest", function() return Has("bigkey") end)
+IP_big_chest_room_left:connect_one_way("IP - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 
 IP_big_chest_room_left:connect_two_ways_stuck(IP_big_chest_room_right, nil, function() return Has("hookshot") end)
 

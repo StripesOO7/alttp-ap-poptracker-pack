@@ -420,9 +420,9 @@ TR_big_chest_entrance_inside:connect_one_way(TR_big_chest_below_pit)--, function
 TR_big_chest_below_pit:connect_one_way(TR_big_chest_above_pit, function() return ALL("hookshot", CanInteract(TR_big_chest_below_pit)) end)
 TR_big_chest_below_pit:connect_two_ways(TR_big_chest_above_pit, function() return ALL("somaria", CanInteract(TR_big_chest_below_pit)) end)
 
-TR_big_chest_above_pit:connect_one_way("TR - Big Chest", function()
+TR_big_chest_above_pit:connect_one_way("TR - Big Chest", function(keys, Current_Dungeon)
     return ALL(
-        "bigkey",
+        CheckKeys("bigkey", 1, 1),
         CanInteract(TR_big_chest_above_pit)
     )
 end)

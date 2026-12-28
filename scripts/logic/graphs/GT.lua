@@ -491,7 +491,7 @@ GT_bottom_big_chest_room_3S_door:connect_two_ways(GT_bottom_big_chest_room)
 
 GT_bottom_big_chest_room:connect_one_way("GT - Big Chest Enemy #11", function() return CanKill("140_5_enemy") end)
 GT_bottom_big_chest_room:connect_one_way("GT - Big Chest Enemy #14", function() return CanKill("140_8_enemy") end)
-GT_bottom_big_chest_room:connect_one_way("GT - Big Chest", function() return Has("bigkey") end)
+GT_bottom_big_chest_room:connect_one_way("GT - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 
 GT_bottom_big_chest_room:connect_two_ways(GT_bottom_big_chest_room_3N_door)
 GT_bottom_big_chest_room_3N_door:connect_two_ways_entrance("", GT_bottom_bobs_torch_1S_door,

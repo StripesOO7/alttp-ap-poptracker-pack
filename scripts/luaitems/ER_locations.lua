@@ -102,6 +102,7 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
         local self_itemstate =  self.ItemState --[[@as ERItemState]]
         if not ROUTE_MODE then
             if ER_STAGE < 3 then --off, dungeons, full
+
                 if ENTRANCE_SELECTED then -- ENTRANCE_SELECTED ~= nil
                     if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
                         _LeftClickUnmarkHelper(self_itemstate.TargetBaseName, ENTRANCE_SELECTED)
@@ -110,6 +111,15 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
                     _LeftClickMarkHelper(ENTRANCE_SELECTED, self_itemstate.BaseName)
                     MarkFirstERConnectionPart(NAMED_ER_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
                     ENTRANCE_SELECTED = nil
+                -- elseif LOBBYSHUFFLE and DOOR_SELECTED then
+                    
+                --     if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
+                --         _LeftClickUnmarkHelper(self_itemstate.TargetBaseName, DOOR_SELECTED)
+                --     end
+                --     -- second step of normal new connection
+                --     _LeftClickMarkHelper(DOOR_SELECTED, self_itemstate.BaseName)
+                --     MarkFirstERConnectionPart(NAMED_ER_CONNECTIONS[self_itemstate.Target]--[[@as LuaItem]], Highlight.None)
+                --     DOOR_SELECTED = nil
                 else -- ENTRANCE_SELECTED == nil
                     MarkFirstERConnectionPart(self, Highlight.NoPriority)
                     ENTRANCE_SELECTED = self_itemstate.BaseName
