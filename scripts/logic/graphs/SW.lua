@@ -331,6 +331,7 @@ SW_west_lobby:connect_one_way("SW - West Lobby Key Drop", function(keys, Current
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Pot #15")
 SW_west_lobby:connect_one_way("SW - 2 West Lobby Enemy #2", function() return CanKill("86_1_enemy") end)
@@ -461,6 +462,7 @@ SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Key Drop", function
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Pot #1")
 -- SW_back_spike_corner_room:connect_one_way("SW - Spike Corner Pot #2")

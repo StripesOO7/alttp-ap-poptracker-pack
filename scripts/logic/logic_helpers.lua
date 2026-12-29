@@ -907,14 +907,21 @@ function KeyDropLayoutChange()
     -- local ignore_key_amounts =  doors_enabled
     if doors_enabled then
         for dungeon, key_table in pairs(SMALLKEYDEFAULTS) do
-            Tracker:FindObjectForCode(dungeon).MaxCount = 30
+            Tracker:FindObjectForCode(dungeon).MaxCount = 16
         end
     else
         for dungeon, key_table in pairs(SMALLKEYDEFAULTS) do
+            local small_key_item = Tracker:FindObjectForCode(dungeon) --[[@as JsonItem]]
             if Key_Drop_Shuffle_keys then
-                Tracker:FindObjectForCode(dungeon).MaxCount = key_table[2]
+                small_key_item.MaxCount = key_table.kds
             else
-                Tracker:FindObjectForCode(dungeon).MaxCount = key_table[1] + (Enemy_Drop_Shuffle_Keys and key_table[3] or 0) + (Potsanity_Keys and key_table[4] or 0)
+                small_key_item.MaxCount = key_table.base + (Enemy_Drop_Shuffle_Keys and key_table.enemiy_keys or 0) + (Potsanity_Keys and key_table.pot_keys or 0)
+            end
+            if small_key_item.AcquiredCount >= small_key_item.MaxCount then
+                small_key_item.AcquiredCount = small_key_item.MaxCount
+            -- elseif small_key_item.AcquiredCount == 0 then
+            --     -- small_key_item.Active = false
+            --     small_key_item.AcquiredCount = 0
             end
         end
     end

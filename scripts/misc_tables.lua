@@ -935,19 +935,19 @@ ENEMY_ROOM_MAPPING = {}
 
 --- {base, kds, enemy_keys, pot_keys}
 SMALLKEYDEFAULTS = { --
-        ["ep_smallkey"] = {0,2,1,1},-- ep_smallkey 162
-        ["dp_smallkey"] = {1,4,0,3},-- dp_smallkey 163
-        ["toh_smallkey"] = {1,1,0,0},-- toh_smallkey 170
-        ["hc_smallkey"] = {1,4,3,0},-- hc_smallkey 160
-        ["at_smallkey"] = {2,4,2,0},-- at_smallkey 164
-        ["pod_smallkey"] = {6,6,0,0},-- pod_smallkey 166
-        ["tt_smallkey"] = {1,3,0,2},-- tt_smallkey 171
-        ["sw_smallkey"] = {3,5,1,1},-- sw_smallkey 168
-        ["sp_smallkey"] = {1,6,0,5},-- sp_smallkey 165
-        ["ip_smallkey"] = {2,6,2,2},-- ip_smallkey 169
-        ["mm_smallkey"] = {3,6,1,2},-- mm_smallkey 167
-        ["tr_smallkey"] = {4,6,2,0},-- tr_smallkey 172
-        ["gt_smallkey"] = {4,8,1,3},-- gt_smallkey 173
+        ["ep_smallkey"] = {base=0, kds=2, enemiy_keys=1, pot_keys=1},-- ep_smallkey 162
+        ["dp_smallkey"] = {base=1, kds=4, enemiy_keys=0, pot_keys=3},-- dp_smallkey 163
+        ["toh_smallkey"] = {base=1, kds=1, enemiy_keys=0, pot_keys=0},-- toh_smallkey 170
+        ["hc_smallkey"] = {base=1, kds=4, enemiy_keys=3, pot_keys=0},-- hc_smallkey 160
+        ["at_smallkey"] = {base=2, kds=4, enemiy_keys=2, pot_keys=0},-- at_smallkey 164
+        ["pod_smallkey"] = {base=6, kds=6, enemiy_keys=0, pot_keys=0},-- pod_smallkey 166
+        ["tt_smallkey"] = {base=1, kds=3, enemiy_keys=0, pot_keys=2},-- tt_smallkey 171
+        ["sw_smallkey"] = {base=3, kds=5, enemiy_keys=1, pot_keys=1},-- sw_smallkey 168
+        ["sp_smallkey"] = {base=1, kds=6, enemiy_keys=0, pot_keys=5},-- sp_smallkey 165
+        ["ip_smallkey"] = {base=2, kds=6, enemiy_keys=2, pot_keys=2},-- ip_smallkey 169
+        ["mm_smallkey"] = {base=3, kds=6, enemiy_keys=1, pot_keys=2},-- mm_smallkey 167
+        ["tr_smallkey"] = {base=4, kds=6, enemiy_keys=2, pot_keys=0},-- tr_smallkey 172
+        ["gt_smallkey"] = {base=4, kds=8, enemiy_keys=1, pot_keys=3},-- gt_smallkey 173
 }
 
 ROOM_LOOKUPTABLE = {

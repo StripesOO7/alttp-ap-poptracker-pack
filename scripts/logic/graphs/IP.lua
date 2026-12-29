@@ -504,6 +504,7 @@ IP_many_pots_room:connect_one_way("IP - Many Pots Key Drop", function(keys, Curr
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 IP_many_pots_room:connect_one_way("IP - Many Pots Pot #1")
 -- IP_many_pots_room:connect_one_way("IP - Many Pots Pot #2")

@@ -44,7 +44,7 @@ function OnFrameHandler()
     end
     -- AddWatchesAfterInit()
     -- ChangePopupLayout()
-    if counter_frames == 10 then
+    if counter_frames > 10 then
         INITIAL_LOAD_DONE = true
         ScriptHost:RemoveOnFrameHandler("load handler")
         ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)

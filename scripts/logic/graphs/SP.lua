@@ -160,7 +160,7 @@ SP_entrance_inside:connect_two_ways(SP_first_room, function()
     )
 end)
 
-SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle("40_0_roompuzzle", SP_Enemies["40_0"], false), CanInteract, (SP_first_room)) end)
+SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle("40_0_roompuzzle", SP_Enemies["40_0"], false), CanInteract(SP_first_room)) end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #1", function() return CanKill("40_1_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #2", function() return CanKill("40_2_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #3", function() return CanKill("40_3_enemy") end)
@@ -178,6 +178,7 @@ SP_pot_row:connect_one_way("SP - Pot Row Key", function(keys, Current_Dungeon)
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 SP_pot_row:connect_one_way("SP - Pot Row Pot #1")
 -- SP_pot_row:connect_one_way("SP - Pot Row Pot #2")
@@ -225,6 +226,7 @@ SP_first_trench_top:connect_one_way("SP - Tench 1 Pot Key", function(keys, Curre
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 
 SP_first_trench:connect_two_ways(SP_first_trench_3N_door)
@@ -359,6 +361,7 @@ SP_second_trench_top:connect_one_way("SP - Trench 2 Pot Key", function(keys, Cur
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 SP_second_trench:connect_one_way("SP - Trench 2 Departure Pot #7")
 SP_second_trench:connect_one_way("SP - Trench 2 Pots Pot #8")

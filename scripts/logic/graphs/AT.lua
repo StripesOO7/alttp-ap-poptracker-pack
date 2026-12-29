@@ -223,7 +223,7 @@ AT_circle_of_pots:connect_one_way("AT - Circle of Pots Key Drop", function(keys,
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
-    return AccessibilityLevel.Normal
+    return ACCESS_NORMAL
 end)
 AT_circle_of_pots:connect_one_way("AT - Circle of Pots Pot #1")
 -- AT_circle_of_pots:connect_one_way("AT - Circle of Pots Pot #2")

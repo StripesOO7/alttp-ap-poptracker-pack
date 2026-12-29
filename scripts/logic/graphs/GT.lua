@@ -297,6 +297,7 @@ GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Key Drop", fu
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Pot #1")
 GT_bottom_conveyor_cross_room:connect_one_way("GT - Conveyor Cross Enemy #1", function() return CanKill("139_1_enemy") end)
@@ -386,6 +387,7 @@ GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Key", funct
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 GT_bottom_double_switch_room:connect_one_way("GT - Double Switch Pot Corners Pot #1")
 
@@ -682,6 +684,7 @@ GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Key Drop", func
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Pits Pot #1")
 -- GT_bottom_conveyor_star_room:connect_one_way("GT - Conveyor Star Pits Pot #2")

@@ -170,13 +170,17 @@ DP_west_sandworm_corner_4N_door:connect_two_ways_entrance("", DP_torch_room_2S_d
 DP_torch_room_2S_door:connect_two_ways(DP_torch_room)
 
 DP_torch_room:connect_one_way("DP - Bonk Torch Enemy #2", function() return CanKill("115_2_enemy") end)
-DP_torch_room:connect_one_way("DP - Torch", function()
+DP_torch_room:connect_one_way("DP - Torch", function(keys, Current_Dungeon)
+    if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
+        DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
+    end
     return ANY(
         ALL(
         "boots",
         CanInteract(DP_torch_room)
-    ),
-    ACCESS_INSPECT)
+        ),
+        ACCESS_INSPECT
+    )
 end)
 
 DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4W_door)
@@ -377,6 +381,7 @@ DP_back_tiles1_room:connect_one_way("DP - Tile 1 Key Drop", function(keys, Curre
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #1")
 -- DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #2")
@@ -418,6 +423,7 @@ DP_back_beamos_hallway:connect_one_way("DP - Beamos Hallway Key Drop", function(
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #1")
 -- DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Pot #2")
@@ -445,6 +451,7 @@ DP_back_tiles2_room:connect_one_way("DP - Tile 2 Key Drop", function(keys, Curre
     if not (Key_Drop_Shuffle_keys or Potsanity_Keys) then
         DUNGEON_KEY_COUNT[Current_Dungeon] = DUNGEON_KEY_COUNT[Current_Dungeon] - 1
     end
+    return ACCESS_NORMAL
 end)
 DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #5")
 -- DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #6")
