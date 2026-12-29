@@ -30,7 +30,7 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
 
     ---Unsets the connection between the provided LuaItem and its set target if any is set
     ---@param source LuaItem
-    function _UnsetLocationOptions(source)
+    function _UnsetERLocationOptions(source)
         if MANUAL_CHECKED and er_storage_item then
             -- local er_storage_item = (Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]).ItemState
             if er_storage_item.MANUAL_LOCATIONS[ROOM_SEED][source.Name] then
@@ -54,13 +54,13 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
         local source_entrance_from = NAMED_ER_CONNECTIONS["from_" .. source] --[[@as LuaItem]]
         local source_entrance_to = NAMED_ER_CONNECTIONS["to_" .. source] --[[@as LuaItem]]
         if target_entrance_from ~= nil then
-            _UnsetLocationOptions(target_entrance_from)
+            _UnsetERLocationOptions(target_entrance_from)
         end
         if target_entrance_to ~= nil then
-            _UnsetLocationOptions(target_entrance_to)
+            _UnsetERLocationOptions(target_entrance_to)
         end
-        _UnsetLocationOptions(source_entrance_to)
-        _UnsetLocationOptions(source_entrance_from)
+        _UnsetERLocationOptions(source_entrance_to)
+        _UnsetERLocationOptions(source_entrance_from)
     end
 
     ---helperfunction to connect the provided LuaItems 
@@ -138,8 +138,8 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
                     if self_itemstate.Target then -- attempt of new connection to already existing connection (how to handle that?)
                         target_entrance = NAMED_ER_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
                         if target_entrance ~= nil then
-                            _UnsetLocationOptions(target_entrance)
-                            _UnsetLocationOptions(self)
+                            _UnsetERLocationOptions(target_entrance)
+                            _UnsetERLocationOptions(self)
                         end
                     end
 
@@ -157,8 +157,8 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
                     if self.ItemState.Target then -- retarget a connection to new target location
                         target_entrance = NAMED_ER_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
                         if target_entrance ~= nil then
-                            _UnsetLocationOptions(target_entrance)
-                            _UnsetLocationOptions(self)
+                            _UnsetERLocationOptions(target_entrance)
+                            _UnsetERLocationOptions(self)
                         end
                     end
                 end
@@ -192,12 +192,12 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
                     local source_from = NAMED_ER_CONNECTIONS["from_" .. self_itemstate.BaseName] --[[@as LuaItem]]
                     local source_to = NAMED_ER_CONNECTIONS["to_" .. self_itemstate.BaseName] --[[@as LuaItem]]
                     if target_from ~= nil then
-                        _UnsetLocationOptions(target_from)
-                        _UnsetLocationOptions(source_to)
+                        _UnsetERLocationOptions(target_from)
+                        _UnsetERLocationOptions(source_to)
                     end
                     if target_to ~= nil then
-                        _UnsetLocationOptions(target_to)
-                        _UnsetLocationOptions(source_from)
+                        _UnsetERLocationOptions(target_to)
+                        _UnsetERLocationOptions(source_from)
                     end
                     ForceUpdate()
                 end
@@ -205,8 +205,8 @@ function ER_locations_scope(scope_direction, scope_location_obj, scope_side)
                 if self_itemstate.Target ~= nil then
                     local target = NAMED_ER_CONNECTIONS[self_itemstate.Target] --[[@as LuaItem]]
                     if target ~= nil then
-                        _UnsetLocationOptions(target)
-                        _UnsetLocationOptions(self)
+                        _UnsetERLocationOptions(target)
+                        _UnsetERLocationOptions(self)
                     end
                     ForceUpdate()
                 end

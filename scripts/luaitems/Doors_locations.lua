@@ -54,13 +54,13 @@ function Doors_locations_scope(scope_direction, scope_location_obj)
         local source_door_from = NAMED_DOORS_CONNECTIONS["from_" .. source] --[[@as LuaItem]]
         local source_door_to = NAMED_DOORS_CONNECTIONS["to_" .. source] --[[@as LuaItem]]
         if target_door_from ~= nil then
-            _UnsetLocationOptions(target_door_from)
+            _UnsetDoorsLocationOptions(target_door_from)
         end
         if target_door_to ~= nil then
-            _UnsetLocationOptions(target_door_to)
+            _UnsetDoorsLocationOptions(target_door_to)
         end
-        _UnsetLocationOptions(source_door_to)
-        _UnsetLocationOptions(source_door_from)
+        _UnsetDoorsLocationOptions(source_door_to)
+        _UnsetDoorsLocationOptions(source_door_from)
     end
 
     ---helperfunction to connect the provided LuaItems 

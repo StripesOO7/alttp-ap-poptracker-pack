@@ -1181,7 +1181,9 @@ function SetDungeonRewards()
         end
     end
     MANUAL_CHECKED = true
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
 end
 
 ---comment
@@ -1247,7 +1249,9 @@ function SetAllAutoFill()
     Tracker:FindObjectForCode("autofill_modes").Active = set_all
     Tracker:FindObjectForCode("autofill_misc").Active = set_all
     Tracker:FindObjectForCode("autofill_sanities").Active = set_all
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
 end
 
 ---comment

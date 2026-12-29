@@ -266,7 +266,7 @@ end
 ---@param exit string|alttp_location_new_return alttp_location_new_return or code/name
 ---@param rule? function
 function alttp_location:connect_one_way(exit, rule)
-    print(self.name, exit.name)
+    -- print(self.name, exit.name)
     -- used for actual check-locations so you dont have to predefine them and just reference them by name in the graph(s)
     if type(exit) == "string" then
         local existing = NAMED_LOCATIONS[exit]
@@ -493,10 +493,10 @@ function alttp_location:discover(accessibility, keys, worldstate)
                         else
                             location = Empty_location
                         end
-                        -- print("temp", temp) 
+                        -- print("temp", temp)
                         
                     end
-                    if location == nil then -- and er_check_result then
+                    if location == nil and er_check_result then -- and er_check_result then
                         location = Empty_location
                     end
                     -- if location ~= nil and location ~= Empty_location then
@@ -508,7 +508,7 @@ function alttp_location:discover(accessibility, keys, worldstate)
                         -- print("3", Dungeon_key_mapping[self.name] or Dungeon_key_mapping[location.name] or nil)
                         -- print("4", (Dungeon_key_mapping[self.name] or Dungeon_key_mapping[location.name]) or nil)
                         -- print("5", Dungeon_key_mapping[self.name] or (Dungeon_key_mapping[location.name] or nil))
-                        Current_Dungeon = Dungeon_key_mapping[self.name] or Dungeon_key_mapping[location.name] or nil
+                        Current_Dungeon = Dungeon_key_mapping[self.name] or (location and Dungeon_key_mapping[location.name]) or nil
                     -- end
                 elseif (self.side == "inside" and exit[1].side == "outside") then
                     -- print("type2")
@@ -626,6 +626,7 @@ function alttp_location:discover(accessibility, keys, worldstate)
                 if access > oldAccess or (access == oldAccess and key < oldKey) then -- not sure about the <
                     if Tracker:FindObjectForCode("extra_prints").Active then
                         print(self.name, "to", location.name)
+                        print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access])
                         -- print(accessLVL[self:accessibility()], "from", self.name, "to", location.name, ":", accessLVL[access], "with worldstate:", worldstate, "and Current_Dungeon:", Current_Dungeon, "which has ", DUNGEON_KEY_COUNT[current_dungeon_local], "keydoors in total")
                         print(key, keys, Current_Dungeon, DUNGEON_KEY_COUNT[current_dungeon_local])
                         -- print("lower:", self.worldstate, worldstate, location.worldstate, Current_Dungeon)
@@ -917,7 +918,9 @@ function SetDmgClassShuffle()
             end
         end
         Tracker.BulkUpdate = false
-        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        if INITIAL_LOAD_DONE then
+            ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        end
         ForceUpdate()
     else
         print("skipped dmg class reset")
@@ -1041,14 +1044,16 @@ function EmptyERLocationTargets()
                     end
                 else
                     -- location is in DUNGEONS ER
-                    _UnsetLocationOptions(Tracker:FindObjectForCode(name) --[[@as LuaItem]])
+                    _UnsetERLocationOptions(Tracker:FindObjectForCode(name) --[[@as LuaItem]])
                 end
             end
             for name, _ in pairs(ER_DUNGEONS) do
                 -- print(name)
                 -- print(Tracker:FindObjectForCode(name).ItemState.Target)
-                _UnsetLocationOptions(Tracker:FindObjectForCode(name) --[[@as LuaItem]])
+                _UnsetERLocationOptions(Tracker:FindObjectForCode(name) --[[@as LuaItem]])
             end
+            Tracker:UiHint("ActivateTab", "Tracker")
+            Tracker:UiHint("ActivateTab", "Entrances")
            
         elseif ER_STAGE > 1 then
             print("full or insanity er")
@@ -1057,10 +1062,11 @@ function EmptyERLocationTargets()
                 -- print(Tracker:FindObjectForCode(name).ItemState.Target)
                 local location_reset = Tracker:FindObjectForCode(name) --[[@as LuaItem]]
                 if location_reset then
-                    _UnsetLocationOptions(location_reset)
+                    _UnsetERLocationOptions(location_reset)
                 end
                 -- Tracker:FindObjectForCode(name).worldstate = nil
             end
+            Tracker:UiHint("ActivateTab", "Tracker")
             Tracker:UiHint("ActivateTab", "Entrances")
         -- else
         --     print("insanity ER is not supported you troll")
@@ -1081,8 +1087,10 @@ function EmptyERLocationTargets()
             location.worldstate = location.baseWorldstate
         end
 
-        ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
-        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        if INITIAL_LOAD_DONE then
+            ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
+            ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        end
         ForceUpdate()
     else
         print("skipped ER reset")
@@ -1129,7 +1137,7 @@ function EmptyDoorsTargets()
                 -- print(Tracker:FindObjectForCode(name).ItemState.Target)
                 local location_reset = Tracker:FindObjectForCode(name) --[[@as LuaItem]]
                 if location_reset then
-                    _UnsetLocationOptions(location_reset)
+                    _UnsetDoorsLocationOptions(location_reset)
                 end
                 -- Tracker:FindObjectForCode(name).worldstate = nil
             end
@@ -1152,8 +1160,10 @@ function EmptyDoorsTargets()
         for _, location in pairs(NAMED_LOCATIONS) do
             location.worldstate = location.baseWorldstate
         end
-        ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
-        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        if INITIAL_LOAD_DONE then
+            ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
+            ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+        end
         ForceUpdate()
     else
         print("skipped ER reset")

@@ -14,10 +14,12 @@ end
 function Reset_ER_settings()
     ScriptHost:RemoveWatchForCode("StateChanged")
     for name, _ in pairs(NAMED_ER_ENTRANCES) do
-        _UnsetLocationOptions(NAMED_ER_CONNECTIONS[name]--[[@as LuaItem]])
+        _UnsetERLocationOptions(NAMED_ER_CONNECTIONS[name]--[[@as LuaItem]])
     end
     Tracker:FindObjectForCode("reset_er").Active = false
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
     ForceUpdate()
 end
 
@@ -28,7 +30,9 @@ function Reset_Doors_settings()
         _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
     end
     Tracker:FindObjectForCode("reset_doors").Active = false
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
     ForceUpdate()
 end
 
@@ -43,8 +47,10 @@ function Reset_Doortypes_settings()
     end
     Tracker:FindObjectForCode("reset_door_types").Active = false
     -- print("reset doortype done")
-    ScriptHost:AddWatchForCode("Doortype_reset_triggered", "reset_door_types", Reset_Doortypes_settings)
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("Doortype_reset_triggered", "reset_door_types", Reset_Doortypes_settings)
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
     ForceUpdate()
 end
 
@@ -55,7 +61,9 @@ function Reset_Roompuzzles_settings()
         _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
     end
     Tracker:FindObjectForCode("reset_room_puzzles").Active = false
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
     ForceUpdate()
 end
 
@@ -76,7 +84,9 @@ function Reset_Dmg_Class_Shuffle_settings()
             end
         end
     end
-    ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    if INITIAL_LOAD_DONE then
+        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
+    end
     Tracker:FindObjectForCode("reset_dmg_class_shuffle").Active = false
 end
 -- ScriptHost:AddWatchForCode("ER_reset_triggered", "reset_er", Reset_ER_settings)
