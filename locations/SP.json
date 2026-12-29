@@ -18,6 +18,18 @@
                         "access_rules": [
                             "^$CanReach|SP - Entrance Chest"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "40_0_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
@@ -306,6 +318,18 @@
                         "access_rules": [
                             "^$CanReach|SP - Waterfall Room"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "102_34_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [

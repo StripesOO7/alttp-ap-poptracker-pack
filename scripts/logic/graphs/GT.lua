@@ -422,7 +422,6 @@ GT_bottom_after_double_switch_room:connect_one_way("GT - Spike Crystal Right Ene
 GT_bottom_after_double_switch_room:connect_two_ways(GT_bottom_firesnake_room_before_pit) --teleporter to room 125
 
 GT_bottom_firesnake_room_before_pit:connect_two_ways(GT_bottom_firesnake_room_after_pit, function() return Has("hookshot") end)
-GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room")
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Pot #1")
 -- GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Pot #2")
 -- GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Pot #3")
@@ -430,6 +429,8 @@ GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #2", function() return CanKill("125_2_enemy") end)
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #3", function() return CanKill("125_3_enemy") end)
 GT_bottom_firesnake_room_before_pit:connect_one_way("GT - Firesnake Room Enemy #4", function() return CanKill("125_4_enemy") end)
+
+GT_bottom_firesnake_room_after_pit:connect_one_way("GT - Firesnake Room", function() return CheckPuzzle("125_12_chest", GT_Enemies["125_12"], false) end)
 
 GT_bottom_firesnake_room_after_pit:connect_two_ways(GT_bottom_firesnake_room_after_pit_1S_door)
 GT_bottom_firesnake_room_after_pit_1S_door:connect_two_ways_entrance("", GT_bottom_teleporter_puzzle_room_A_side_3N_door,

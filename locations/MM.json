@@ -134,6 +134,18 @@
                         "access_rules": [
                             "^$CanReach|MM - Main Lobby Chest"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "194_0_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
@@ -206,6 +218,18 @@
                         "access_rules": [
                             "^$CanReach|MM - Spike Chest"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "179_3_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [

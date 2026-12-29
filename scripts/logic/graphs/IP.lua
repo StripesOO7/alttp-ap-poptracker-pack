@@ -214,7 +214,7 @@ IP_push_cross_4S_door:connect_two_ways_entrance("", IP_compass_room_2N_door,
 )
 IP_compass_room_2N_door:connect_two_ways(IP_compass_room)
 
-IP_compass_room:connect_one_way("IP - Compass Chest", function() return CanKill(IP_Enemies["46_2"]) end)
+IP_compass_room:connect_one_way("IP - Compass Chest", function() return CheckPuzzle("46_2_chest", IP_Enemies["46_2"], false) end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #1", function() return CanKill("46_1_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #2", function() return CanKill("46_2_enemy") end)
 IP_compass_room:connect_one_way("IP - Compass Room Enemy #3", function() return CanKill("46_3_enemy") end)
@@ -371,13 +371,14 @@ IP_sliding_firebar_3S_door:connect_two_ways_entrance("", IP_freezor_room_3N_door
 IP_freezor_room_3N_door:connect_two_ways(IP_freezor_room)
 
 IP_freezor_room:connect_one_way("IP - Freezor Chest", function()
-    return ANY(
-        "firerod",
-        ALL(
-            "bombos",
-            CanUseMedallions
-        )
-    )
+    return CheckPuzzle("126_3_chest", IP_Enemies["126_3"], false)
+    -- return ANY(
+    --     "firerod",
+    --     ALL(
+    --         "bombos",
+    --         CanUseMedallions
+    --     )
+    -- )
 end)
 IP_freezor_room:connect_one_way("IP - Freezors Enemy #4", function() return CanKill("126_4_enemy") end)
 IP_freezor_room:connect_one_way("IP - Freezors Enemy #5", function() return CanKill("126_5_enemy") end)
@@ -547,7 +548,7 @@ IP_ice_catwalk_1W_door:connect_two_ways_entrance("", IP_iced_t_room_2E_door,
 )
 IP_iced_t_room_2E_door:connect_two_ways(IP_iced_t_room)
 
-IP_iced_t_room:connect_one_way("IP - Iced T Chest")
+IP_iced_t_room:connect_one_way("IP - Iced T Chest", function() return CheckPuzzle("174_2_chest", IP_Enemies["174_2"], false) end)
 IP_iced_t_room:connect_one_way("IP - Iced T Pot #1")
 IP_iced_t_room:connect_one_way("IP - Iced T Enemy #1", function() return CanKill("174_1_enemy") end)
 IP_iced_t_room:connect_one_way("IP - Iced T Enemy #2", function() return CanKill("174_2_enemy") end)
@@ -657,7 +658,7 @@ IP_spike_room_left_3W_door:connect_two_ways(IP_spike_room_left)
 
 IP_spike_room_left:connect_two_ways(IP_spike_room_right)
 
-IP_spike_room_right:connect_one_way("IP - Spike Chest", function() return CheckPuzzle("95_3_roompuzzle", IP_Enemies["95_3"], false) end)
+IP_spike_room_right:connect_one_way("IP - Spike Chest", function() return CheckPuzzle("95_3_chest", IP_Enemies["95_3"], false) end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Pot #1")
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #1", function() return CanKill("95_1_enemy") end)
 IP_spike_room_right:connect_one_way("IP - Spike Room Enemy #2", function() return CanKill("95_2_enemy") end)
@@ -684,6 +685,7 @@ IP_map_room:connect_one_way("IP - Hammer Block Enemy #4", function() return CanK
 IP_map_room:connect_one_way("IP - Hammer Block Enemy #5", function() return CanKill("63_3_enemy") end)
 IP_map_room:connect_one_way("IP - Map Chest", function()
     return ALL(
+        CheckPuzzle("63_3_chest", IP_Enemies["63_3"], false),
         "hammer",
         "glove"
     )

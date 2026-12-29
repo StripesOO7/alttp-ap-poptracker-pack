@@ -42,6 +42,18 @@
                         "access_rules": [
                             "^$CanReach|ToH - Big Key Chest"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_4_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [

@@ -18,6 +18,18 @@
                         "access_rules": [
                             "^$CanReach|PoD - Shooter Room"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "9_1_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [
@@ -42,6 +54,18 @@
                         "access_rules": [
                             "^$CanReach|PoD - Stalfos Basement"
                         ]
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            ""
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "10_12_chest",
+                        "item_size": 128
                     }
                 ],
                 "map_locations": [

@@ -188,7 +188,7 @@ PoD_three_way_room_left_1N_door:connect_two_ways_entrance("", PoD_shooter_room_1
 )
 PoD_shooter_room_1N_door:connect_two_ways(PoD_shooter_room)
 
-PoD_shooter_room:connect_one_way("PoD - Shooter Room", function() return CanInteract(PoD_shooter_room) end)
+PoD_shooter_room:connect_one_way("PoD - Shooter Room", function() return CheckPuzzle("9_1_chest", PoD_Enemies["9_1"], false) end)
 PoD_shooter_room:connect_one_way("PoD - Shooter Room Pot #1")
 -- PoD_shooter_room:connect_one_way("PoD - Shooter Room Pot #2")
 -- PoD_shooter_room:connect_one_way("PoD - Shooter Room Pot #3")
@@ -239,7 +239,7 @@ PoD_big_key_chest_ledge:connect_one_way("PoD - Big Key Chest")
 
 PoD_big_key_chest_ledge:connect_one_way(PoD_basement_floor)
 
-PoD_basement_floor:connect_one_way("PoD - Stalfos Basement")
+PoD_basement_floor:connect_one_way("PoD - Stalfos Basement", function() return CheckPuzzle("10_12_chest", PoD_Enemies["10_12"], false) end)
 PoD_basement_floor:connect_one_way("PoD - Stalfos Basement Pot #1")
 -- PoD_basement_floor:connect_one_way("PoD - Stalfos Basement Pot #2")
 -- PoD_basement_floor:connect_one_way("PoD - Stalfos Basement Pot #3")

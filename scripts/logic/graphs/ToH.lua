@@ -110,7 +110,7 @@ ToH_tridorm_room_2S_door:connect_two_ways(ToH_big_key_chest_4N_door,
 ToH_big_key_chest_4N_door:connect_two_ways(ToH_big_key_chest)
 -- , function() return CanInteract(ToH_tridorm_room) end)
 
-ToH_big_key_chest:connect_one_way("ToH - Big Key Chest", function() return Has("firesource") end)
+ToH_big_key_chest:connect_one_way("ToH - Big Key Chest", function() return CheckPuzzle("135_4_chest", ToH_Enemies["135_4"], false) end)
 ToH_big_key_chest:connect_one_way("ToH - Torches Pot #7")
 -- ToH_big_key_chest:connect_one_way("ToH - Torches Pot #8")
 ToH_big_key_chest:connect_one_way("ToH - Torches Enemy #10", function() return CanKill("135_6_enemy") end)

@@ -322,10 +322,11 @@ MM_2_torches_hidden_shooter_4E_door:connect_two_ways_entrance("", MM_spike_room_
 MM_spike_room_3W_door:connect_two_ways(MM_spike_room)
 
 
-MM_spike_room:connect_one_way("MM - Spike Chest", function()
+MM_spike_room:connect_one_way("MM - Spike Chest", function() 
     return ANY(
         CalcHealth() > 3,
-        Has("invincibility")
+        Has("invincibility"),
+        CheckPuzzle("179_3_chest", MM_Enemies["179_3"], false)
     )
 end)
 
@@ -824,7 +825,10 @@ MM_boss_room_3S_door:connect_two_ways(MM_boss_room)
 
 
 MM_main_room:connect_one_way("MM - Main Lobby Chest", function()
-    return CanReachCrystalSwitches() >= 5
+    return ALL(
+        CanReachCrystalSwitches() >= 5, 
+        CheckPuzzle("194_0_chest", MM_Enemies["194_0"], false)
+    )
 end)
 MM_big_chest_room_top:connect_one_way("MM - Big Chest", function(keys, Current_Dungeon) return CheckKeys("bigkey", 1, 1) end)
 

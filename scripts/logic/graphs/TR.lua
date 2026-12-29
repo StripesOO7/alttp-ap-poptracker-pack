@@ -253,7 +253,7 @@ TR_poke_1_room_3N_door:connect_two_ways_entrance("", TR_chain_chomps_room_1S_doo
 TR_chain_chomps_room_1S_door:connect_two_ways(TR_chain_chomps_room)
 -- , function(keys, Current_Dungeon) return Has("smallkey", keys, 1, keys + 1, 2), KDSreturn(keys, keys + 1) end)
 
-TR_chain_chomps_room:connect_one_way("TR - Chain Chomp Chest", function() return HitRanged() end)
+TR_chain_chomps_room:connect_one_way("TR - Chain Chomp Chest", function() return ALL(CheckPuzzle("182_1_chest", TR_Enemies["182_1"], false), HitRanged()) end)
 TR_chain_chomps_room:connect_one_way("TR - Chain Chomps Top Enemy #1", function() return CanKill("182_1_enemy") end)
 TR_chain_chomps_room:connect_one_way("TR - Chain Chomps Top Enemy #2", function() return CanKill("182_2_enemy") end)
 

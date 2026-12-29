@@ -362,7 +362,7 @@ EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #4", function() return
 EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #5", function() return CanKill("184_5_enemy") end)
 EP_big_key_chest_room:connect_one_way("EP - Big Key Enemy #6", function() return CanKill("184_6_enemy") end)
 
-EP_big_key_chest_room:connect_one_way("EP - Big Key Chest", function() return ALL(CanKill(EP_Enemies["184_24"]), CanInteract(EP_big_key_chest_room)) end)
+EP_big_key_chest_room:connect_one_way("EP - Big Key Chest", function() return CheckPuzzle("184_24_chest", EP_Enemies["184_24"], false) end)
 
 EP_big_key_chest_room:connect_two_ways(EP_big_key_chest_room_2N_door)
 EP_big_key_chest_room_2N_door:connect_two_ways_entrance("", EP_west_wing_bottom_4S_door,

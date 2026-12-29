@@ -98,7 +98,7 @@ AT_golden_guards_1E_door:connect_two_ways_entrance("", AT_first_chest_2W_door,
 )
 AT_first_chest_2W_door:connect_two_ways(AT_first_chest)
 
-AT_first_chest:connect_one_way("AT - First Chest", function() return CheckPuzzle("224_2_roompuzzle", AT_Enemies["224_2"], false) end)
+AT_first_chest:connect_one_way("AT - First Chest", function() return CheckPuzzle("224_2_chest", AT_Enemies["224_2"], false) end)
 AT_first_chest:connect_one_way("AT - Room 03 Enemy #3", function() return CanKill("224_3_enemy") end)
 AT_first_chest:connect_one_way("AT - Room 03 Enemy #4", function() return CanKill("224_4_enemy") end)
 

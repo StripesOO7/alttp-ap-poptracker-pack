@@ -274,7 +274,7 @@ DP_map_chest_room:connect_one_way("DP - Map Room Enemy #4", function() return Ca
 DP_map_chest_room:connect_one_way("DP - Map Room Enemy #5", function() return CanKill("116_5_enemy") end)
 DP_map_chest_room:connect_one_way("DP - Map Room Enemy #6", function() return CanKill("116_6_enemy") end)
 
-DP_map_chest_room:connect_one_way("DP - Map Chest")
+DP_map_chest_room:connect_one_way("DP - Map Chest", function() return CheckPuzzle("116_12_chest", DP_Enemies["116_12"], false) end)
 
 DP_north_hallway:connect_one_way("DP - North Hall Enemy #1", function() return CanKill("116_1_enemy") end)
 DP_north_hallway:connect_one_way("DP - North Hall Enemy #2", function() return CanKill("116_2_enemy") end)
