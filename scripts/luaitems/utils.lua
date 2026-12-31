@@ -60,22 +60,12 @@ function Reset_Roompuzzles_settings()
     ScriptHost:RemoveWatchForCode("Roompuzzle_reset_triggered")
     for puzzle, lookup_table in pairs(ROOM_PUZZLE_ITEM_MAPPING) do
         -- print(lookup_table)
-        -- print(lookup_table.Default)
+        -- print(puzzle, lookup_table.Default)
         Tracker:FindObjectForCode(puzzle).CurrentStage = lookup_table.Default
     end
     Tracker:FindObjectForCode("reset_room_puzzles").Active = false
-    -- print("reset doortype done")
     if INITIAL_LOAD_DONE then
         ScriptHost:AddWatchForCode("Roompuzzle_reset_triggered", "reset_room_puzzles", Reset_Roompuzzles_settings)
-        ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
-    end
-    ForceUpdate()
-    ScriptHost:RemoveWatchForCode("StateChanged")
-    for name, _ in pairs(NAMED_DOORS_ENTRANCES) do
-        _UnsetDoorsLocationOptions(NAMED_DOORS_CONNECTIONS[name]--[[@as LuaItem]])
-    end
-    Tracker:FindObjectForCode("reset_room_puzzles").Active = false
-    if INITIAL_LOAD_DONE then
         ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     end
     ForceUpdate()

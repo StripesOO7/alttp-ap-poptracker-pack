@@ -633,7 +633,7 @@ IP_spike_room_left_3N_door:connect_two_ways(IP_spike_room_left)
 
 IP_ice_hallway:connect_two_ways(IP_ice_hallway_4W_door)
 IP_ice_hallway_4W_door:connect_two_ways_entrance("", IP_freezor_room_right_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("126_4W_doortype", "126_4", IP_Enemies["126_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("126_4W_doortype", "126_24", IP_Enemies["126_24"], false, false, keys) end,
     function (keys, Current_Dungeon) return CheckDoor("126_3E_doortype", "126_3", IP_Enemies["126_3"], false, false, keys) end
 )
 IP_freezor_room_right_3E_door:connect_two_ways(IP_freezor_room_right)

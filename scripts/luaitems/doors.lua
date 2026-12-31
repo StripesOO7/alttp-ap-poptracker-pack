@@ -2525,6 +2525,8 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["11_2_roompuzzle"] = {Default=0},
     ["11_3_roompuzzle"] = {Default=1},
     ["11_4_roompuzzle"] = {Default=0},
+    ["12_0_roompuzzle"] = {Default=0},
+    ["13_3_roompuzzle"] = {Default=1},
     ["14_3_roompuzzle"] = {Default=1},
     ["14_4_roompuzzle"] = {Default=1},
     ["17_13_roompuzzle"] = {Default=0},
@@ -2544,7 +2546,11 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["26_13_roompuzzle"] = {Default=0},
     ["27_3_roompuzzle"] = {Default=1},
     ["27_12_roompuzzle"] = {Default=0},
-    ["28_4_roompuzzle"] = {Default=0},
+    ["28_1_roompuzzle"] = {Default=0},
+    ["28_2_roompuzzle"] = {Default=0},
+    ["28_3_roompuzzle"] = {Default=7},
+    ["28_4_roompuzzle"] = {Default=1},
+    ["29_12_roompuzzle"] = {Default=0},
     ["30_2_roompuzzle"] = {Default=0},
     ["30_3_roompuzzle"] = {Default=0},
     ["30_4_roompuzzle"] = {Default=0},
@@ -2566,8 +2572,6 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["39_0_roompuzzle"] = {Default=0},
     ["40_0_chest"] = {Default=1},
     ["40_0_roompuzzle"] = {Default=0},
-    ["41_3_roompuzzle"] = {Default=0},
-    ["41_4_roompuzzle"] = {Default=0},
     ["42_0_roompuzzle"] = {Default=7},
     ["43_4_roompuzzle"] = {Default=0},
     ["43_13_roompuzzle"] = {Default=3},
@@ -2579,6 +2583,7 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["49_4_roompuzzle"] = {Default=1},
     ["49_12_roompuzzle"] = {Default=0},
     ["50_0_roompuzzle"] = {Default=0},
+    ["51_3_roompuzzle"] = {Default=1},
     ["52_0_roompuzzle"] = {Default=0},
     ["53_12_roompuzzle"] = {Default=0},
     ["53_34_roompuzzle"] = {Default=0},
@@ -2590,6 +2595,9 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["57_4_roompuzzle"] = {Default=0},
     ["58_0_roompuzzle"] = {Default=0},
     ["59_13_roompuzzle"] = {Default=0},
+    ["61_1_roompuzzle"] = {Default=0},
+    ["61_2_roompuzzle"] = {Default=0},
+    ["61_3_roompuzzle"] = {Default=0},
     ["61_4_roompuzzle"] = {Default=6},
     ["62_2_roompuzzle"] = {Default=1},
     ["62_34_roompuzzle"] = {Default=0},
@@ -2618,10 +2626,12 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["75_1_roompuzzle"] = {Default=1},
     ["75_2_roompuzzle"] = {Default=0},
     ["75_34_roompuzzle"] = {Default=0},
+    ["76_24_roompuzzle"] = {Default=7},
+    ["77_0_roompuzzle"] = {Default=0},
     ["78_1_roompuzzle"] = {Default=2},
     ["78_2_roompuzzle"] = {Default=2},
-    ["79_2_roompuzzle"] = {Default=0},
-    ["79_3_roompuzzle"] = {Default=0},
+    -- ["79_2_roompuzzle"] = {Default=0},
+    -- ["79_3_roompuzzle"] = {Default=0},
     ["80_24_roompuzzle"] = {Default=0},
     ["81_0_roompuzzle"] = {Default=0},
     ["82_13_roompuzzle"] = {Default=0},
@@ -2638,11 +2648,14 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["87_4_roompuzzle"] = {Default=0},
     ["88_1_roompuzzle"] = {Default=0},
     ["88_3_roompuzzle"] = {Default=0},
+    ["88_13_roompuzzle"] = {Default=5},
     ["88_24_roompuzzle"] = {Default=0},
     ["89_13_roompuzzle"] = {Default=0},
     ["89_24_roompuzzle"] = {Default=0},
     ["90_4_roompuzzle"] = {Default=0},
-    ["91_13_roompuzzle"] = {Default=2},
+    ["91_24_roompuzzle"] = {Default=2},
+    ["92_4_roompuzzle"] = {Default=0},
+    ["92_12_roompuzzle"] = {Default=0},
     ["93_1_roompuzzle"] = {Default=1},
     ["93_2_roompuzzle"] = {Default=1},
     ["93_3_roompuzzle"] = {Default=1},
@@ -2662,15 +2675,18 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["101_4_roompuzzle"] = {Default=0},
     ["102_1_roompuzzle"] = {Default=0},
     ["102_2_roompuzzle"] = {Default=0},
-    ["102_34_chest"] = {Default=0},
+    ["102_34_chest"] = {Default=4},
     ["102_34_roompuzzle"] = {Default=0},
     ["103_13_roompuzzle"] = {Default=0},
     ["103_24_roompuzzle"] = {Default=0},
     ["104_0_roompuzzle"] = {Default=7},
     ["106_24_roompuzzle"] = {Default=0},
     ["107_1_roompuzzle"] = {Default=2},
+    ["107_2_roompuzzle"] = {Default=0},
     ["107_3_roompuzzle"] = {Default=1},
     ["107_4_roompuzzle"] = {Default=1},
+    ["108_1_roompuzzle"] = {Default=7},
+    ["108_4_roompuzzle"] = {Default=0},
     ["108_3_roompuzzle"] = {Default=1},
     ["109_1_roompuzzle"] = {Default=1},
     ["109_3_roompuzzle"] = {Default=1},
@@ -2696,6 +2712,12 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["118_13_roompuzzle"] = {Default=0},
     ["119_0_roompuzzle"] = {Default=0},
     ["123_3_roompuzzle"] = {Default=1},
+    ["123_4_roompuzzle"] = {Default=0},
+    ["123_12_roompuzzle"] = {Default=0},
+    ["124_13_roompuzzle"] = {Default=0},
+    ["124_24_roompuzzle"] = {Default=2},
+    ["125_3_roompuzzle"] = {Default=0},
+    ["125_12_roompuzzle"] = {Default=0},
     ["125_12_chest"] = {Default=4},
     ["125_4_roompuzzle"] = {Default=1},
     ["126_3_chest"] = {Default=1},
@@ -2709,23 +2731,26 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["131_1_roompuzzle"] = {Default=0},
     ["131_3_roompuzzle"] = {Default=4},
     ["131_24_roompuzzle"] = {Default=0},
-    ["132_0_roompuzzle"] = {Default=0},
+    ["132_0_roompuzzle"] = {Default=0}, --dp lobby
     ["133_2_roompuzzle"] = {Default=1},
     ["133_4_roompuzzle"] = {Default=0},
     ["133_13_roompuzzle"] = {Default=0},
     ["135_1_roompuzzle"] = {Default=1},
     ["135_2_roompuzzle"] = {Default=0},
     ["135_3_roompuzzle"] = {Default=0},
-    ["135_4_chest"] = {Default=0},
+    ["135_4_chest"] = {Default=6},
     ["135_4_roompuzzle"] = {Default=0},
-    ["137_12_roompuzzle"] = {Default=0},
+    -- ["137_12_roompuzzle"] = {Default=0},
     ["139_2_roompuzzle"] = {Default=1},
     ["139_4_roompuzzle"] = {Default=0},
     ["139_13_roompuzzle"] = {Default=0},
-    -- ["140_1_roompuzzle"] = {Default=7},
+    ["140_1_roompuzzle"] = {Default=7},
     ["140_2_roompuzzle"] = {Default=3},
-    -- ["140_3_roompuzzle"] = {Default=0},
-    -- ["140_4_roompuzzle"] = {Default=0},
+    ["140_3_roompuzzle"] = {Default=0},
+    ["140_4_roompuzzle"] = {Default=0},
+    ["141_1_roompuzzle"] = {Default=0},
+    ["141_1_chest"] = {Default=1},
+    ["141_3_roompuzzle"] = {Default=0},
     ["141_24_roompuzzle"] = {Default=0},
     ["142_2_roompuzzle"] = {Default=0},
     ["144_3_roompuzzle"] = {Default=0},
@@ -2736,13 +2761,22 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["147_3_roompuzzle"] = {Default=0},
     ["147_4_roompuzzle"] = {Default=0},
     ["147_12_roompuzzle"] = {Default=3},
+    ["149_24_roompuzzle"] = {Default=0},
     ["150_13_roompuzzle"] = {Default=6},
+    ["150_4_roompuzzle"] = {Default=0},
     ["151_1_roompuzzle"] = {Default=0},
     ["151_3_roompuzzle"] = {Default=0},
     ["151_24_roompuzzle"] = {Default=0},
     ["152_34_roompuzzle"] = {Default=0},
     ["153_34_roompuzzle"] = {Default=0},
+    ["153_2_roompuzzle"] = {Default=0},
+    ["155_1_roompuzzle"] = {Default=0},
+    ["155_2_roompuzzle"] = {Default=0},
+    ["155_34_roompuzzle"] = {Default=0},
     ["156_0_roompuzzle"] = {Default=7},
+    ["157_1_roompuzzle"] = {Default=0},
+    ["157_2_roompuzzle"] = {Default=0},
+    ["157_34_roompuzzle"] = {Default=0},
     ["158_2_roompuzzle"] = {Default=0},
     ["158_3_roompuzzle"] = {Default=0},
     ["158_4_roompuzzle"] = {Default=0},
@@ -2754,7 +2788,9 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["164_3_roompuzzle"] = {Default=0},
     ["165_1_roompuzzle"] = {Default=1},
     ["165_2_roompuzzle"] = {Default=1},
-    ["167_1_roompuzzle"] = {Default=0},
+    ["165_34_roompuzzle"] = {Default=0},
+    ["166_0_roompuzzle"] = {Default=0},
+    -- ["167_1_roompuzzle"] = {Default=0},
     ["168_1_roompuzzle"] = {Default=0},
     ["168_3_roompuzzle"] = {Default=1},
     ["168_24_roompuzzle"] = {Default=0},
@@ -2765,7 +2801,7 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["170_13_roompuzzle"] = {Default=0},
     ["171_3_roompuzzle"] = {Default=0},
     ["172_4_roompuzzle"] = {Default=0},
-    ["174_2_chest"] = {Default=0},
+    ["174_2_chest"] = {Default=2},
     ["174_2_roompuzzle"] = {Default=0},
     ["175_1_roompuzzle"] = {Default=0},
     ["176_1_roompuzzle"] = {Default=1},
@@ -2784,7 +2820,7 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["179_3_roompuzzle"] = {Default=0},
     ["180_0_roompuzzle"] = {Default=0},
     ["181_0_roompuzzle"] = {Default=2},
-    ["182_1_chest"] = {Default=0},
+    ["182_1_chest"] = {Default=4},
     ["182_1_roompuzzle"] = {Default=0},
     ["182_2_roompuzzle"] = {Default=0},
     ["182_3_roompuzzle"] = {Default=0},
@@ -2803,7 +2839,7 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["188_24_roompuzzle"] = {Default=7},
     ["190_2_roompuzzle"] = {Default=0},
     ["190_4_roompuzzle"] = {Default=3},
-    ["191_2_roompuzzle"] = {Default=0},
+    -- ["191_2_roompuzzle"] = {Default=0},
     ["191_3_roompuzzle"] = {Default=0},
     ["192_2_roompuzzle"] = {Default=0},
     ["192_4_roompuzzle"] = {Default=0},
@@ -2844,7 +2880,7 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["218_3_roompuzzle"] = {Default=2},
     ["219_0_roompuzzle"] = {Default=7},
     ["220_0_roompuzzle"] = {Default=0},
-    ["222_2_roompuzzle"] = {Default=0},
+    -- ["222_2_roompuzzle"] = {Default=0},
     ["224_1_roompuzzle"] = {Default=1},
     ["224_2_chest"] = {Default=1},
     ["224_2_roompuzzle"] = {Default=0},
@@ -2952,7 +2988,21 @@ local function testfunc(item_code)
     -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
-    local door_node = DOOR_TYPE_ITEM_MAPPING[item_code].Item
+    local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
+    
+    if MANUAL_CHECKED and manual_door_type_storage then
+        -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
+        manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][item_code] = door_item_stage
+        -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
+    end
+end
+local function testfunc2(item_code)
+    -- print(item_code)
+    -- print(Tracker:FindObjectForCode(item_code).CurrentStage)
+    -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
+    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
+    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
+    local door_node = ROOM_PUZZLE_ITEM_MAPPING[item_code].Item
     
     if door_node then
         local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
@@ -2977,5 +3027,9 @@ print("Doors initialized")
 for itemcode,_ in pairs(DOOR_TYPE_ITEM_MAPPING) do
     -- print(itemcode)
     ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, testfunc)
+end
+for itemcode,_ in pairs(ROOM_PUZZLE_ITEM_MAPPING) do
+    -- print(itemcode)
+    ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, testfunc2)
 end
 Tracker.BulkUpdate = false

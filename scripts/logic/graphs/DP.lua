@@ -89,7 +89,7 @@ DP_back_torch_room_2S_door = alttp_location.new("DP_back_torch_room_2S_door", "D
 ---
 
 local DP_Enemies = {
-    ["41_3"] = nil,
+    ["51_3"] = nil,
     ["67_12"] = {"67_1_enemy"},
     ["67_4"] = nil,
     ["83_1"] = nil,
