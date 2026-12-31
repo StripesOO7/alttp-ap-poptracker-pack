@@ -160,7 +160,7 @@ SP_entrance_inside:connect_two_ways(SP_first_room, function()
     )
 end)
 
-SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle("40_0_chest", SP_Enemies["40_0"], false), CanInteract(SP_first_room)) end)
+SP_first_room:connect_one_way("SP - Entrance Chest", function() return ALL(CheckPuzzle("40_0_chest", SP_Enemies["40_0"], false, false), CanInteract(SP_first_room)) end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #1", function() return CanKill("40_1_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #2", function() return CanKill("40_2_enemy") end)
 SP_first_room:connect_one_way("SP - Entrance Enemy #3", function() return CanKill("40_3_enemy") end)
@@ -169,8 +169,8 @@ SP_first_room:connect_one_way("SP - Entrance Enemy #5", function() return CanKil
 
 SP_first_room:connect_two_ways(SP_first_room_1N_door)
 SP_first_room_1N_door:connect_two_ways_entrance("", SP_pot_row_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("40_1N_doortype", "40_0", SP_Enemies["40_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("56_1N_doortype", "56_1", SP_Enemies["56_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("40_1N_doortype", "40_0", SP_Enemies["40_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("56_1N_doortype", "56_1", SP_Enemies["56_1"], false, false, keys) end
 )
 SP_pot_row_1N_door:connect_two_ways(SP_pot_row)
 
@@ -193,8 +193,8 @@ SP_pot_row:connect_one_way("SP - Pot Row Enemy #7", function() return CanKill("5
 
 SP_pot_row:connect_two_ways(SP_pot_row_1W_door)
 SP_pot_row_1W_door:connect_two_ways_entrance("", SP_map_chest_ledge_2E_door,
-    function (keys, Current_Dungeon) return CheckDoor("56_1W_doortype", "56_1", SP_Enemies["56_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("55_2E_doortype", "55_12", SP_Enemies["55_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("56_1W_doortype", "56_1", SP_Enemies["56_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("55_2E_doortype", "55_12", SP_Enemies["55_12"], false, false, keys) end
 )
 SP_map_chest_ledge_2E_door:connect_two_ways(SP_map_chest_ledge)
 
@@ -204,8 +204,8 @@ SP_map_chest_ledge:connect_one_way("SP - Map Ledge Enemy #4", function() return 
 
 SP_pot_row:connect_two_ways(SP_pot_row_3W_door)
 SP_pot_row_3W_door:connect_two_ways_entrance("", SP_first_trench_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("56_3W_doortype", "56_3", SP_Enemies["56_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("55_4E_doortype", "55_34", SP_Enemies["55_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("56_3W_doortype", "56_3", SP_Enemies["56_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("55_4E_doortype", "55_34", SP_Enemies["55_34"], false, false, keys) end
 )
 SP_first_trench_4E_door:connect_two_ways(SP_first_trench)
 
@@ -217,8 +217,8 @@ SP_first_trench:connect_one_way("SP - Trench 1 Approach Enemy #10", function() r
 
 SP_first_trench:connect_two_ways(SP_first_trench_MN_door)
 SP_first_trench_MN_door:connect_two_ways_entrance("", SP_first_trench_top_MS_door,
-    function (keys, Current_Dungeon) return CheckDoor("55_MN_doortype", "55_34", SP_Enemies["55_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("55_MS_doortype", "55_12", SP_Enemies["55_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("55_MN_doortype", "55_34", SP_Enemies["55_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("55_MS_doortype", "55_12", SP_Enemies["55_12"], false, false, keys) end
 )
 SP_first_trench_top_MS_door:connect_two_ways(SP_first_trench_top)
 
@@ -231,8 +231,8 @@ end)
 
 SP_first_trench:connect_two_ways(SP_first_trench_3N_door)
 SP_first_trench_3N_door:connect_two_ways_entrance("", SP_flood_first_trench_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("55_3N_doortype", "55_34", SP_Enemies["55_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("55_1S_doortype", "55_12", SP_Enemies["55_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("55_3N_doortype", "55_34", SP_Enemies["55_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("55_1S_doortype", "55_12", SP_Enemies["55_12"], false, false, keys) end
 )
 SP_flood_first_trench_room_1S_door:connect_two_ways(SP_flood_first_trench_room)
 -- , function(keys, Current_Dungeon)
@@ -255,8 +255,8 @@ SP_flood_first_trench_room:connect_one_way("SP - Hammer Switch Enemy #5", functi
 
 SP_flood_first_trench_room:connect_two_ways(SP_flood_first_trench_room_1W_door)
 SP_flood_first_trench_room_1W_door:connect_two_ways_entrance("", SP_main_room_north_east_ledge_E_door,
-    function (keys, Current_Dungeon) return CheckDoor("55_1W_doortype", "55_12", SP_Enemies["55_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("54_2E_doortype", "54_0", SP_Enemies["54_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("55_1W_doortype", "55_12", SP_Enemies["55_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("54_2E_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end
 )
 SP_main_room_north_east_ledge_E_door:connect_two_ways(SP_main_room_north_east_ledge)
 
@@ -265,8 +265,8 @@ SP_main_room_north_east_ledge:connect_one_way("SP - Hub Dead Ledge Pot #1")
 
 SP_first_trench:connect_two_ways(SP_first_trench_3W_door)
 SP_first_trench_3W_door:connect_two_ways_entrance("", SP_main_room_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("55_3W_doortype", "55_34", SP_Enemies["55_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("54_4E_doortype", "54_0", SP_Enemies["54_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("55_3W_doortype", "55_34", SP_Enemies["55_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("54_4E_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end
 )
 
 SP_main_room_4E_door:connect_two_ways(SP_main_room)
@@ -291,8 +291,8 @@ SP_main_room:connect_one_way("SP - Big Chest", function(keys, Current_Dungeon) r
 
 SP_main_room:connect_two_ways(SP_main_room_S_door)
 SP_main_room_S_door:connect_two_ways_entrance("", SP_roundabout_top_N_door,
-    function (keys, Current_Dungeon) return CheckDoor("54_S_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("70_N_doortype", "70_12", SP_Enemies["70_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("54_S_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("70_N_doortype", "70_12", SP_Enemies["70_12"], false, false, keys) end
 )
 SP_roundabout_top_N_door:connect_two_ways(SP_roundabout_top)
 
@@ -305,15 +305,15 @@ SP_roundabout_bottom:connect_one_way("SP - Donut Bottom Enemy #5", function() re
 
 SP_roundabout_top:connect_two_ways(SP_roundabout_top_2S_door)
 SP_roundabout_top_2S_door:connect_two_ways_entrance("", SP_roundabout_bottom_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("70_2S_doortype", "70_12", SP_Enemies["70_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("70_4N_doortype", "70_34", SP_Enemies["70_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("70_2S_doortype", "70_12", SP_Enemies["70_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("70_4N_doortype", "70_34", SP_Enemies["70_34"], false, false, keys) end
 )
 SP_roundabout_bottom_4N_door:connect_two_ways(SP_roundabout_bottom)
 
 SP_roundabout_bottom:connect_two_ways(SP_roundabout_bottom_3N_door)
 SP_roundabout_bottom_3N_door:connect_two_ways_entrance("", SP_roundabout_top_deadend_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("70_3N_doortype", "70_34", SP_Enemies["70_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("70_1S_doortype", "70_12", SP_Enemies["70_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("70_3N_doortype", "70_34", SP_Enemies["70_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("70_1S_doortype", "70_12", SP_Enemies["70_12"], false, false, keys) end
 )
 SP_roundabout_top_deadend_1S_door:connect_two_ways(SP_roundabout_top_deadend)
 
@@ -321,8 +321,8 @@ SP_roundabout_top_deadend:connect_one_way(SP_roundabout_top)
 
 SP_main_room:connect_two_ways(SP_main_room_1W_door)
 SP_main_room_1W_door:connect_two_ways_entrance("", SP_flood_second_trench_room_2E_door,
-    function (keys, Current_Dungeon) return CheckDoor("54_1W_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("53_2E_doortype", "53_12", SP_Enemies["53_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("54_1W_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("53_2E_doortype", "53_12", SP_Enemies["53_12"], false, false, keys) end
 )
 -- , function(keys, Current_Dungeon)
     -- return ANY(
@@ -343,15 +343,15 @@ SP_flood_second_trench_room:connect_one_way("SP - Crystal Switch Outer Enemy #5"
 
 SP_main_room:connect_two_ways(SP_main_room_3W_door)
 SP_main_room_3W_door:connect_two_ways_entrance("", SP_second_trench_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("54_3W_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("53_4E_doortype", "53_34", SP_Enemies["53_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("54_3W_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("53_4E_doortype", "53_34", SP_Enemies["53_34"], false, false, keys) end
 )
 SP_second_trench_4E_door:connect_two_ways(SP_second_trench)
 
 SP_flood_second_trench_room:connect_two_ways(SP_flood_second_trench_room_2S_door)
 SP_flood_second_trench_room_2S_door:connect_two_ways_entrance("", SP_second_trench_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("53_2S_doortype", "53_12", SP_Enemies["53_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("53_4N_doortype", "53_34", SP_Enemies["53_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("53_2S_doortype", "53_12", SP_Enemies["53_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("53_4N_doortype", "53_34", SP_Enemies["53_34"], false, false, keys) end
 )
 SP_second_trench_4N_door:connect_two_ways(SP_second_trench_above_blocks)
 
@@ -378,16 +378,16 @@ SP_second_trench:connect_one_way("SP - Trench 2 Pots Enemy #11", function() retu
 
 SP_second_trench:connect_two_ways(SP_second_trench_MN_door)
 SP_second_trench_MN_door:connect_two_ways_entrance("", SP_second_trench_top_MS_door,
-    function (keys, Current_Dungeon) return CheckDoor("53_MS_doortype", "53_12", SP_Enemies["53_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("53_MN_doortype", "53_34", SP_Enemies["53_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("53_MS_doortype", "53_12", SP_Enemies["53_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("53_MN_doortype", "53_34", SP_Enemies["53_34"], false, false, keys) end
 )
 SP_second_trench_top_MS_door:connect_two_ways(SP_second_trench_top)
 
 -- SP_flood_second_trench_room:connect_two_ways(SP_second_trench)
 SP_second_trench:connect_two_ways(SP_second_trench_3W_door)
 SP_second_trench_3W_door:connect_two_ways_entrance("", SP_shallow_trench_4E_door,
-    function (keys, Current_Dungeon) return CheckDoor("53_3W_doortype", "53_34", SP_Enemies["53_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("52_4E_doortype", "52_34", SP_Enemies["52_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("53_3W_doortype", "53_34", SP_Enemies["53_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("52_4E_doortype", "52_34", SP_Enemies["52_34"], false, false, keys) end
 )
 SP_shallow_trench_4E_door:connect_two_ways(SP_shallow_trench)
 
@@ -402,8 +402,8 @@ SP_shallow_trench:connect_one_way("SP - West Block Path Enemy #5", function() re
 SP_shallow_trench:connect_two_ways(SP_shallow_trench_3N_door)
 
 SP_shallow_trench_3N_door:connect_two_ways_entrance("", SP_shallow_water_attic_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("52_3N_doortype", "52_34", SP_Enemies["52_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("84_3N_doortype", "84_0", SP_Enemies["84_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("52_3N_doortype", "52_34", SP_Enemies["52_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("84_3N_doortype", "84_0", SP_Enemies["84_0"], false, false, keys) end
 )
 SP_shallow_water_attic_3N_door:connect_two_ways(SP_shallow_water_attic)
 
@@ -427,8 +427,8 @@ SP_shallow_trench_big_key_ledge:connect_one_way("SP - Barrier Ledge Pot #1")
 
 SP_shallow_trench_big_key_ledge:connect_two_ways(SP_shallow_trench_big_key_ledge_2E_door)
 SP_shallow_trench_big_key_ledge_2E_door:connect_two_ways_entrance("", SP_big_key_chest_ledge_1W_door,
-    function (keys, Current_Dungeon) return CheckDoor("52_2E_doortype", "52_12", SP_Enemies["52_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("53_1W_doortype", "53_12", SP_Enemies["53_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("52_2E_doortype", "52_12", SP_Enemies["52_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("53_1W_doortype", "53_12", SP_Enemies["53_12"], false, false, keys) end
 )
 
 SP_big_key_chest_ledge_1W_door:connect_two_ways(SP_big_key_chest_ledge)
@@ -456,8 +456,8 @@ SP_main_room_north_ledge:connect_one_way("SP - Hub North Ledge Pot #7")
 
 SP_main_room_north_ledge:connect_two_ways(SP_main_room_north_ledge_N_door)
 SP_main_room_north_ledge_N_door:connect_two_ways_entrance("", SP_push_statue_room_S_door,
-    function (keys, Current_Dungeon) return CheckDoor("54_N_doortype", "54_0", SP_Enemies["54_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("38_S_doortype", "38_34", SP_Enemies["38_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("54_N_doortype", "54_0", SP_Enemies["54_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("38_S_doortype", "38_34", SP_Enemies["38_34"], false, false, keys) end
 )
 -- , function(keys, Current_Dungeon)
 --     return ANY(
@@ -485,8 +485,8 @@ SP_push_statue_room:connect_one_way("SP - Push Statue Enemy #12", function() ret
 
 SP_push_statue_room:connect_two_ways(SP_push_statue_room_3N_door)
 SP_push_statue_room_3N_door:connect_two_ways_entrance("", SP_shooter_enemy_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_3N_doortype", "38_34", SP_Enemies["38_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("38_1S_doortype", "38_1", SP_Enemies["38_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_3N_doortype", "38_34", SP_Enemies["38_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("38_1S_doortype", "38_1", SP_Enemies["38_1"], false, false, keys) end
 )
 SP_shooter_enemy_room_1S_door:connect_two_ways(SP_shooter_enemy_room)
 
@@ -499,8 +499,8 @@ SP_shooter_enemy_room:connect_one_way("SP - Shooters Enemy #5", function() retur
 
 SP_shooter_enemy_room:connect_two_ways(SP_shooter_enemy_room_1E_door)
 SP_shooter_enemy_room_1E_door:connect_two_ways_entrance("", SP_shooter_enemy_room_2W_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_1E_doortype", "38_1", SP_Enemies["38_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("38_2W_doortype", "38_2", SP_Enemies["38_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_1E_doortype", "38_1", SP_Enemies["38_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("38_2W_doortype", "38_2", SP_Enemies["38_2"], false, false, keys) end
 )
 SP_shooter_enemy_room_2W_door:connect_two_ways(SP_tiny_hallway)
 
@@ -508,8 +508,8 @@ SP_shooter_enemy_room_2W_door:connect_two_ways(SP_tiny_hallway)
 
 SP_tiny_hallway:connect_two_ways(SP_tiny_hallway_N_door)
 SP_tiny_hallway_N_door:connect_two_ways_entrance("", SP_drain_switch_room_N_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_N_doortype", "38_2", SP_Enemies["38_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("118_N_doortype", "118_2", SP_Enemies["118_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_N_doortype", "38_2", SP_Enemies["38_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("118_N_doortype", "118_2", SP_Enemies["118_2"], false, false, keys) end
 )
 SP_drain_switch_room_N_door:connect_two_ways(SP_drain_switch_left_side)
 
@@ -517,8 +517,8 @@ SP_drain_switch_left_side:connect_two_ways_stuck(SP_drain_switch_room, function(
 
 SP_push_statue_room:connect_two_ways(SP_push_statue_room_4N_door)
 SP_push_statue_room_4N_door:connect_two_ways_entrance("", SP_S_hallway_2S_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_4N_doortype", "38_34", SP_Enemies["38_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("38_2S_doortype", "38_2", SP_Enemies["38_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_4N_doortype", "38_34", SP_Enemies["38_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("38_2S_doortype", "38_2", SP_Enemies["38_2"], false, false, keys) end
 )
 SP_S_hallway_2S_door:connect_two_ways(SP_S_hallway)
 
@@ -526,8 +526,8 @@ SP_S_hallway:connect_one_way("SP - Right Elbow Enemy #2", function() return CanK
 
 SP_S_hallway:connect_two_ways(SP_S_hallway_2N_door)
 SP_S_hallway_2N_door:connect_two_ways_entrance("", SP_drain_switch_room_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_2N_doortype", "38_2", SP_Enemies["38_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("118_2N_doortype", "118_2", SP_Enemies["118_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_2N_doortype", "38_2", SP_Enemies["38_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("118_2N_doortype", "118_2", SP_Enemies["118_2"], false, false, keys) end
 )
 SP_drain_switch_room_2N_door:connect_two_ways(SP_drain_switch_right_side)
 
@@ -536,8 +536,8 @@ SP_drain_switch_right_side:connect_one_way(SP_drain_switch_left_side)
 
 SP_drain_switch_room:connect_two_ways(SP_drain_switch_room_2W_door)
 SP_drain_switch_room_2W_door:connect_two_ways_entrance("" ,SP_basement_shallows_hallway_1E_door,
-    function (keys, Current_Dungeon) return CheckDoor("118_2W_doortype", "118_2", SP_Enemies["118_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("118_1E_doortype", "118_13", SP_Enemies["118_13"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("118_2W_doortype", "118_2", SP_Enemies["118_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("118_1E_doortype", "118_13", SP_Enemies["118_13"], false, false, keys) end
 )
 SP_basement_shallows_hallway_1E_door:connect_two_ways(SP_basement_shallows_hallway)
 
@@ -549,8 +549,8 @@ SP_basement_shallows_hallway:connect_two_ways(SP_basement_shallows_hallway_1N_do
 
 SP_push_statue_room:connect_two_ways(SP_push_statue_room_MN_door)
 SP_push_statue_room_MN_door:connect_two_ways_entrance("", SP_flooded_room_balcony_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("38_4N_doortype", "38_34", SP_Enemies["38_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("118_4N_doortype", "118_4", SP_Enemies["118_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("38_4N_doortype", "38_34", SP_Enemies["38_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("118_4N_doortype", "118_4", SP_Enemies["118_4"], false, false, keys) end
 )
 SP_flooded_room_balcony_4N_door:connect_two_ways(SP_flooded_room_balcony)
 SP_flooded_room_balcony:connect_two_ways(SP_flooded_room, function() return CanReach("SP_drain_switch_right_side") end)
@@ -564,22 +564,22 @@ SP_flooded_room:connect_one_way("SP - Flooded Room Enemy #7", function() return 
 
 SP_flooded_room:connect_two_ways(SP_flooded_room_4W_door)
 SP_flooded_room_4W_door:connect_two_ways_entrance("", SP_basement_shallows_hallway_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("118_4W_doortype", "118_4", SP_Enemies["118_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("118_3E_doortype", "118_13", SP_Enemies["118_13"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("118_4W_doortype", "118_4", SP_Enemies["118_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("118_3E_doortype", "118_13", SP_Enemies["118_13"], false, false, keys) end
 )
 SP_basement_shallows_hallway_3E_door:connect_two_ways(SP_basement_shallows_hallway)
 -- , function() return CanReach("SP_drain_switch_right_side") end)
 
 SP_basement_shallows_hallway_1N_door:connect_two_ways_entrance("", SP_waterfall_room_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("118_1N_doortype", "118_13", SP_Enemies["118_13"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("102_3S_doortype", "102_34", SP_Enemies["102_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("118_1N_doortype", "118_13", SP_Enemies["118_13"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("102_3S_doortype", "102_34", SP_Enemies["102_34"], false, false, keys) end
 )
 SP_waterfall_room_3S_door:connect_two_ways(SP_waterfall_room)
 
 SP_waterfall_room:connect_two_ways(SP_waterfall_room_3N_door)
 SP_waterfall_room_3N_door:connect_two_ways_entrance("", SP_refill_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("102_3N_doortype", "102_34", SP_Enemies["102_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("102_1S_doortype", "102_1", SP_Enemies["102_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("102_3N_doortype", "102_34", SP_Enemies["102_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("102_1S_doortype", "102_1", SP_Enemies["102_1"], false, false, keys) end
 )
 SP_refill_room_1S_door:connect_two_ways(SP_refill_room)
 
@@ -591,7 +591,7 @@ SP_refill_room:connect_one_way("SP - Refill Pot #1")
 -- SP_waterfall_room:connect_one_way("SP - Refill Pot #6")
 SP_refill_room:connect_one_way("SP - Refill Enemy #1", function() return CanKill("102_1_enemy") end)
 -- SP_waterfall_room:connect_one_way("SP - Waterfall Room Enemy #5", function() return CanKill("") end)
-SP_waterfall_room:connect_one_way("SP - Waterfall Room", function() return CheckPuzzle("102_34_chest", SP_Enemies["102_34"], false) end)
+SP_waterfall_room:connect_one_way("SP - Waterfall Room", function() return CheckPuzzle("102_34_chest", SP_Enemies["102_34"], false, false) end)
 SP_waterfall_room:connect_one_way("SP - Waterfall Room Enemy #7", function() return CanKill("102_4_enemy") end)
 SP_waterfall_room:connect_one_way("SP - Waterfall Room Enemy #8", function() return CanKill("102_5_enemy") end)
 SP_waterfall_room:connect_one_way("SP - Waterfall Room Enemy #9", function() return CanKill("102_6_enemy") end)
@@ -600,8 +600,8 @@ SP_waterfall_room:connect_one_way("SP - Waterfall Room Enemy #12", function() re
 
 SP_waterfall_room:connect_two_ways(SP_after_waterfall_room_4N_door)
 SP_after_waterfall_room_4N_door:connect_two_ways_entrance("" ,SP_waterfall_room_2S_door,
-    function (keys, Current_Dungeon) return CheckDoor("102_4N_doortype", "102_34", SP_Enemies["102_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("102_2S_doortype", "102_2", SP_Enemies["102_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("102_4N_doortype", "102_34", SP_Enemies["102_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("102_2S_doortype", "102_2", SP_Enemies["102_2"], false, false, keys) end
 )
 SP_waterfall_room_2S_door:connect_two_ways(SP_after_waterfall_room)
 
@@ -614,8 +614,8 @@ SP_after_waterfall_room:connect_one_way("SP - Behind Waterfall Enemy #4", functi
 
 SP_after_waterfall_room:connect_two_ways(SP_after_waterfall_room_2N_door)
 SP_after_waterfall_room_2N_door:connect_two_ways_entrance("", SP_C_hallway_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("102_2N_doortype", "102_2", SP_Enemies["102_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("22_2N_doortype", "22_2", SP_Enemies["22_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("102_2N_doortype", "102_2", SP_Enemies["102_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("22_2N_doortype", "22_2", SP_Enemies["22_2"], false, false, keys) end
 )
 SP_C_hallway_2N_door:connect_two_ways_entrance("", SP_C_hallway)
 
@@ -625,8 +625,8 @@ SP_C_hallway:connect_one_way("SP - C Enemy #3", function() return CanKill("22_3_
 
 SP_C_hallway:connect_two_ways(SP_C_hallway_2S_door)
 SP_C_hallway_2S_door:connect_two_ways_entrance("", SP_heavy_current_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("22_2S_doortype", "22_2", SP_Enemies["22_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("22_4N_doortype", "22_34", SP_Enemies["22_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("22_2S_doortype", "22_2", SP_Enemies["22_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("22_4N_doortype", "22_34", SP_Enemies["22_34"], false, false, keys) end
 )
 SP_heavy_current_4N_door:connect_two_ways(SP_heavy_current)
 -- , nil, function() return Has("flippers") end)
@@ -644,8 +644,8 @@ SP_heavy_current:connect_one_way("SP - Waterway Enemy #7", function() return Can
 
 SP_heavy_current:connect_two_ways(SP_heavy_current_MN_door)
 SP_heavy_current_MN_door:connect_two_ways_entrance("", SP_I_hallway_MS_door,
-    function (keys, Current_Dungeon) return CheckDoor("22_MS_doortype", "22_34", SP_Enemies["22_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("22_MN_doortype", "22_12", SP_Enemies["22_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("22_MS_doortype", "22_34", SP_Enemies["22_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("22_MN_doortype", "22_12", SP_Enemies["22_12"], false, false, keys) end
 )
 SP_I_hallway_MS_door:connect_two_ways(SP_I_hallway)
 -- , function() return ALL("flippers", "bombs") end)
@@ -664,8 +664,8 @@ SP_heavy_current:connect_two_ways_stuck(SP_boss_hallway_ledge, function() return
 
 SP_boss_hallway_ledge:connect_two_ways(SP_boss_hallway_ledge_3N_door)
 SP_boss_hallway_ledge_3N_door:connect_two_ways(SP_boss_hallway_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("22_3N_doortype", "22_34", SP_Enemies["22_34"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("22_1S_doortype", "22_1", SP_Enemies["22_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("22_3N_doortype", "22_34", SP_Enemies["22_34"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("22_1S_doortype", "22_1", SP_Enemies["22_1"], false, false, keys) end
 )
 SP_boss_hallway_1S_door:connect_two_ways(SP_boss_hallway)
 -- , function(keys, Current_Dungeon)
@@ -682,8 +682,8 @@ SP_boss_hallway_1S_door:connect_two_ways(SP_boss_hallway)
 
 SP_boss_hallway:connect_two_ways(SP_boss_hallway_1N_door)
 SP_boss_hallway_1N_door:connect_two_ways_entrance("", SP_boss_room_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("22_1N_doortype", "22_1", SP_Enemies["22_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("6_3S_doortype", "6_3", SP_Enemies["6_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("22_1N_doortype", "22_1", SP_Enemies["22_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("6_3S_doortype", "6_3", SP_Enemies["6_3"], false, false, keys) end
 )
 SP_boss_room_3S_door:connect_two_ways(SP_boss_room)
 

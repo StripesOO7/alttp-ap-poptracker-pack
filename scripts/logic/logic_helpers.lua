@@ -1880,16 +1880,18 @@ local puzzle_stage_lookup_functions = {
     [1] = function(enemy_table) return CanKill(enemy_table) end, --killall
     [2] = function() return AccessibilityLevel.Normal end, --pushswitch
     [3] = function(enemy_table, statue_present) return ANY("somaria", statue_present) end, --holdswitch
-    [4] = function() return ANY("bombs", "boots") end, --pushblock
-    [5] = function() return Has("firesource") end, --lighttorch
+    [4] = function() return AccessibilityLevel.Normal end, --pushblock
+    [5] = function() return AccessibilityLevel.Normal end, --pull_object
+    [6] = function(enemy_table, statue_present, far_away_fire) return (far_away_fire and Has("firerod")) or Has("firesource") end, --lighttorch
 }
 
 ---comment
 ---@param puzzle string
 ---@param enemy_table nil|string[]
 ---@param statue_present boolean
+---@param far_away_fire boolean
 ---@return integer
-function CheckPuzzle(puzzle, enemy_table, statue_present)
+function CheckPuzzle(puzzle, enemy_table, statue_present, far_away_fire)
     
     local string_args = "CheckPuzzle"..tostring(puzzle)..tostring(enemy_table)..tostring(statue_present)
     if CachedValues[string_args] then
@@ -1897,7 +1899,7 @@ function CheckPuzzle(puzzle, enemy_table, statue_present)
     end
     -- print(puzzle)
     local puzzle_state = Tracker:FindObjectForCode(puzzle).CurrentStage
-    local return_value = puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present)
+    local return_value = puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present, far_away_fire)
     CachedValues[string_args] = return_value
     return return_value
 end
@@ -1920,7 +1922,7 @@ local door_stage_lookup_functions = {
     [3] = function() return AccessibilityLevel.Normal, 0 end, --opendoor
     [4] = function() return ANY("bombs", "boots"), 0 end, --dashdoor
     [5] = function() return Has("bombs"), 0 end, --bombdoor
-    [6] = function(keys, room_quadrant, enemy_table, statue_present) return CheckPuzzle(room_quadrant.."_roompuzzle", enemy_table, statue_present), 0 end, --trapdoor
+    [6] = function(keys, room_quadrant, enemy_table, statue_present, far_away_fire) return CheckPuzzle(room_quadrant.."_roompuzzle", enemy_table, statue_present, far_away_fire), 0 end, --trapdoor
 }
 
 ---comment
@@ -1928,13 +1930,14 @@ local door_stage_lookup_functions = {
 ---@param room_quadrant string
 ---@param enemy_table nil|string[]
 ---@param statue_present boolean
+---@param far_away_fire boolean
 ---@param keys integer
 ---@return integer, integer
-function CheckDoor(door, room_quadrant, enemy_table, statue_present, keys)
+function CheckDoor(door, room_quadrant, enemy_table, statue_present, far_away_fire, keys)
     local door_state = Tracker:FindObjectForCode(door).CurrentStage
     local key_return
     local lookup_return
-    lookup_return, key_return =  door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present)
+    lookup_return, key_return =  door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present, far_away_fire)
     return lookup_return, keys + key_return
 
 end

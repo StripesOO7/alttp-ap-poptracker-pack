@@ -83,29 +83,29 @@ local AT_Enemies = {
 AT_entrance_inside:connect_two_ways(AT_lobby)
 AT_lobby:connect_two_ways(AT_lobby_3N_door)
 AT_lobby_3N_door:connect_two_ways_entrance("", AT_golden_guards_1S_door, 
-    function(keys, Current_Dungeon) return CheckDoor("224_3N_doortype", "224_3", AT_Enemies["224_3"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("224_1S_doortype", "224_1", AT_Enemies["224_1"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("224_3N_doortype", "224_3", AT_Enemies["224_3"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("224_1S_doortype", "224_1", AT_Enemies["224_1"], false, false, keys) end
 )
 AT_golden_guards_1S_door:connect_two_ways(AT_golden_guards)
 AT_golden_guards:connect_one_way("AT - Gold Knights Enemy #1", function() return CanKill("224_1_enemy") end)
 AT_golden_guards:connect_one_way("AT - Gold Knights Enemy #2", function() return CanKill("224_2_enemy") end)
-AT_golden_guards:connect_one_way(AT_lobby, function(keys, Current_Dungeon) return CheckDoor("224_1S_doortype", "224_1", AT_Enemies["224_1"], false, keys) end)
+AT_golden_guards:connect_one_way(AT_lobby, function(keys, Current_Dungeon) return CheckDoor("224_1S_doortype", "224_1", AT_Enemies["224_1"], false, false, keys) end)
 
 AT_golden_guards:connect_two_ways(AT_golden_guards_1E_door)
 AT_golden_guards_1E_door:connect_two_ways_entrance("", AT_first_chest_2W_door,
-    function(keys, Current_Dungeon) return CheckDoor("224_1E_doortype", "224_1", AT_Enemies["224_1"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("224_2W_doortype", "224_2", AT_Enemies["224_2"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("224_1E_doortype", "224_1", AT_Enemies["224_1"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("224_2W_doortype", "224_2", AT_Enemies["224_2"], false, false, keys) end
 )
 AT_first_chest_2W_door:connect_two_ways(AT_first_chest)
 
-AT_first_chest:connect_one_way("AT - First Chest", function() return CheckPuzzle("224_2_chest", AT_Enemies["224_2"], false) end)
+AT_first_chest:connect_one_way("AT - First Chest", function() return CheckPuzzle("224_2_chest", AT_Enemies["224_2"], false, false) end)
 AT_first_chest:connect_one_way("AT - Room 03 Enemy #3", function() return CanKill("224_3_enemy") end)
 AT_first_chest:connect_one_way("AT - Room 03 Enemy #4", function() return CanKill("224_4_enemy") end)
 
 AT_first_chest:connect_two_ways(AT_first_chest_2N_door)
 AT_first_chest_2N_door:connect_two_ways_entrance("", AT_lone_statue_2N_door,
-    function(keys, Current_Dungeon) return CheckDoor("224_2N_doortype", "224_2", AT_Enemies["224_2"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("208_2N_doortype", "208_2", AT_Enemies["208_2"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("224_2N_doortype", "224_2", AT_Enemies["224_2"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("208_2N_doortype", "208_2", AT_Enemies["208_2"], false, false, keys) end
     -- function(keys, Current_Dungeon) return Has("smallkey", keys + 1, 1, keys + 1, 1), keys + 1 end
 )
 
@@ -116,8 +116,8 @@ AT_lone_statue:connect_one_way("AT - Lone Statue Enemy #4", function() return Ca
 
 AT_lone_statue:connect_two_ways(AT_lone_statue_2W_door)
 AT_lone_statue_2W_door:connect_two_ways_entrance("", AT_dark_maze_1E_door,
-    function(keys, Current_Dungeon) return CheckDoor("208_2W_doortype", "208_2", AT_Enemies["208_2"], false, keys) end,
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_1E_doortype", "208_13", AT_Enemies["208_13"], false, keys)) end
+    function(keys, Current_Dungeon) return CheckDoor("208_2W_doortype", "208_2", AT_Enemies["208_2"], false, false, keys) end,
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_1E_doortype", "208_13", AT_Enemies["208_13"], false, false, keys)) end
 )
 AT_dark_maze_1E_door:connect_two_ways(AT_dark_maze)
 
@@ -139,8 +139,8 @@ AT_dark_maze:connect_one_way("AT - Dark Maze Enemy #10", function() return ALL(D
 
 AT_dark_maze:connect_two_ways(AT_dark_maze_3E_door)
 AT_dark_maze_3E_door:connect_two_ways_entrance("", AT_dark_chargers_4W_door,
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_3E_doortype", "208_13", AT_Enemies["208_13"], false, keys))end,
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_4W_doortype", "208_4", AT_Enemies["208_4"], false, keys))end
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_3E_doortype", "208_13", AT_Enemies["208_13"], false, false, keys))end,
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("208_4W_doortype", "208_4", AT_Enemies["208_4"], false, false, keys))end
 )
 AT_dark_chargers_4W_door:connect_two_ways(AT_dark_chargers)
 
@@ -149,8 +149,8 @@ AT_dark_chargers:connect_one_way("AT - Dark Chargers Enemy #11", function() retu
 
 AT_dark_chargers:connect_two_ways(AT_dark_chargers_4N_door)
 AT_dark_chargers_4N_door:connect_two_ways_entrance("", AT_dual_statues_4N_door,
-    function(keys, Current_Dungeon) return CheckDoor("208_4N_doortype", "208_4", AT_Enemies["208_4"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("192_4N_doortype", "192_4", AT_Enemies["192_4"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("208_4N_doortype", "208_4", AT_Enemies["208_4"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("192_4N_doortype", "192_4", AT_Enemies["192_4"], false, false, keys) end
 )
 
 AT_dual_statues_4N_door:connect_two_ways(AT_dual_statues)
@@ -160,8 +160,8 @@ AT_dual_statues:connect_one_way("AT - Dual Statues Enemy #8", function() return 
 
 AT_dual_statues:connect_two_ways(AT_dual_statues_4W_door)
 AT_dual_statues_4W_door:connect_two_ways_entrance("", AT_dark_pits_3E_door,
-    function(keys, Current_Dungeon) return CheckDoor("192_4W_doortype", "192_4", AT_Enemies["192_4"], false, keys) end,
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_3E_doortype", "192_13", AT_Enemies["192_13"], false, keys)) end
+    function(keys, Current_Dungeon) return CheckDoor("192_4W_doortype", "192_4", AT_Enemies["192_4"], false, false, keys) end,
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_3E_doortype", "192_13", AT_Enemies["192_13"], false, false, keys)) end
 )
 AT_dark_pits_3E_door:connect_two_ways(AT_dark_pits)
 
@@ -175,8 +175,8 @@ AT_dark_pits:connect_one_way("AT - Dark Pits Pot #1")
 
 AT_dark_pits:connect_two_ways(AT_dark_pits_1E_door)
 AT_dark_pits_1E_door:connect_two_ways_entrance("", AT_dark_archers_2W_door, 
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_1E_doortype", "192_13", AT_Enemies["192_13"], false, keys)) end,
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_2W_doortype", "192_2", AT_Enemies["192_2"], false, keys)) end
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_1E_doortype", "192_13", AT_Enemies["192_13"], false, false, keys)) end,
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_2W_doortype", "192_2", AT_Enemies["192_2"], false, false, keys)) end
 )
 AT_dark_archers_2W_door:connect_two_ways(AT_dark_archers)
 
@@ -192,8 +192,8 @@ AT_dark_archers:connect_one_way("AT - Dark Archer Key Drop", function()
 AT_dark_archers:connect_two_ways(AT_dark_archers_2N_door)
 AT_dark_archers_2N_door:connect_two_ways_entrance("", AT_red_spears_2N_door, 
     -- function(keys, Current_Dungeon) return Has("smallkey", keys, 2, keys + 1, 3), KDSreturn( keys, keys + 1) end
-    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_2N_doortype", "192_2", AT_Enemies["192_2"], false, keys)) end,
-    function(keys, Current_Dungeon) return CheckDoor("176_2N_doortype", "176_2", AT_Enemies["176_2"], false, keys) end
+    function(keys, Current_Dungeon) return ALL(DarkRooms(true), CheckDoor("192_2N_doortype", "192_2", AT_Enemies["192_2"], false, false, keys)) end,
+    function(keys, Current_Dungeon) return CheckDoor("176_2N_doortype", "176_2", AT_Enemies["176_2"], false, false, keys) end
 )
 AT_red_spears_2N_door:connect_two_ways(AT_red_spears)
 
@@ -204,8 +204,8 @@ AT_red_spears:connect_one_way("AT - Red Spears Enemy #5", function() return CanK
 
 AT_red_spears:connect_two_ways(AT_red_spears_2W_door)
 AT_red_spears_2W_door:connect_two_ways_entrance("", AT_red_guard_1E_door,
-    function(keys, Current_Dungeon) return CheckDoor("176_2W_doortype", "176_2", AT_Enemies["176_2"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("176_1E_doortype", "176_1", AT_Enemies["176_1"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("176_2W_doortype", "176_2", AT_Enemies["176_2"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("176_1E_doortype", "176_1", AT_Enemies["176_1"], false, false, keys) end
 )
 AT_red_guard_1E_door:connect_two_ways(AT_red_guards)
 
@@ -214,8 +214,8 @@ AT_red_guards:connect_one_way("AT - Red Guards Enemy #6", function() return CanK
 
 AT_red_guards:connect_two_ways(AT_red_guards_1S_door)
 AT_red_guards_1S_door:connect_two_ways_entrance("", AT_circle_of_pots_3N_door, 
-    function(keys, Current_Dungeon) return CheckDoor("176_1S_doortype", "176_1", AT_Enemies["176_1"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("176_3N_doortype", "176_3", AT_Enemies["176_3"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("176_1S_doortype", "176_1", AT_Enemies["176_1"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("176_3N_doortype", "176_3", AT_Enemies["176_3"], false, false, keys) end
 )
 AT_circle_of_pots_3N_door:connect_two_ways(AT_circle_of_pots)
 
@@ -245,8 +245,8 @@ AT_circle_of_pots:connect_one_way("AT - Circle of Pots Enemy #10", function() re
 
 AT_circle_of_pots:connect_two_ways(AT_circle_of_pots_3E_door)
 AT_circle_of_pots_3E_door:connect_two_ways_entrance("", AT_pacifist_run_4W_door,
-    function(keys, Current_Dungeon) return CheckDoor("176_3E_doortype", "176_3", AT_Enemies["176_3"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("176_4W_doortype", "176_4", AT_Enemies["176_4"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("176_3E_doortype", "176_3", AT_Enemies["176_3"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("176_4W_doortype", "176_4", AT_Enemies["176_4"], false, false, keys) end
 )
 AT_pacifist_run_4W_door:connect_two_ways(AT_pacifist_run)
 
@@ -257,8 +257,8 @@ AT_pacifist_run:connect_one_way("AT - Pacifist Run Enemy #13", function() return
 AT_pacifist_run:connect_two_ways(AT_pacifist_run_4N_door)
 AT_pacifist_run_4N_door:connect_two_ways_entrance("", AT_push_statue_down_4N_door, 
 -- function(keys, Current_Dungeon) return ALL( Has("smallkey", keys, 2, keys + 1, 4) ), KDSreturn(keys, keys + 1) end
-    function(keys, Current_Dungeon) return CheckDoor("176_4N_doortype", "176_4", AT_Enemies["176_4"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("64_4N_doortype", "64_4", AT_Enemies["64_4"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("176_4N_doortype", "176_4", AT_Enemies["176_4"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("64_4N_doortype", "64_4", AT_Enemies["64_4"], false, false, keys) end
 )
 AT_push_statue_down_4N_door:connect_two_ways(AT_push_statue_down)
 
@@ -269,8 +269,8 @@ AT_push_statue_down:connect_one_way("AT - Push Statue Enemy #6", function() retu
 
 AT_push_statue_down:connect_two_ways(AT_push_statue_down_4W_door)
 AT_push_statue_down_4W_door:connect_two_ways_entrance("", AT_catwalk_3E_door, 
-    function(keys, Current_Dungeon) return CheckDoor("64_4W_doortype", "64_4", AT_Enemies["64_4"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("64_3E_doortype", "64_13", AT_Enemies["64_13"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("64_4W_doortype", "64_4", AT_Enemies["64_4"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("64_3E_doortype", "64_13", AT_Enemies["64_13"], false, false, keys) end
 )
 AT_catwalk_3E_door:connect_two_ways(AT_catwalk)
 
@@ -279,23 +279,23 @@ AT_catwalk:connect_one_way("AT - Catwalk Enemy #2", function() return CanKill("6
 
 AT_catwalk:connect_two_ways(AT_catwalk_1N_door)
 AT_catwalk_1N_door:connect_two_ways_entrance("", AT_antechamber_3S_door, 
-    function(keys, Current_Dungeon) return CheckDoor("64_1N_doortype", "64_13", AT_Enemies["64_13"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("48_3S_doortype", "48_3", AT_Enemies["48_3"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("64_1N_doortype", "64_13", AT_Enemies["64_13"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("48_3S_doortype", "48_3", AT_Enemies["48_3"], false, false, keys) end
 )
 AT_antechamber_3S_door:connect_two_ways(AT_antechamber)
 
 AT_antechamber:connect_two_ways(AT_antechamber_3N_door)
 AT_antechamber_3N_door:connect_two_ways_entrance("", AT_pre_curtain_1S_door, 
-    function(keys, Current_Dungeon) return CheckDoor("48_3N_doortype", "48_3", AT_Enemies["48_3"], false, keys) end,
-    function(keys, Current_Dungeon) return CheckDoor("48_1S_doortype", "48_1", AT_Enemies["48_1"], false, keys) end
+    function(keys, Current_Dungeon) return CheckDoor("48_3N_doortype", "48_3", AT_Enemies["48_3"], false, false, keys) end,
+    function(keys, Current_Dungeon) return CheckDoor("48_1S_doortype", "48_1", AT_Enemies["48_1"], false, false, keys) end
 )
 AT_pre_curtain_1S_door:connect_two_ways(AT_pre_curtain)
 
 AT_pre_curtain:connect_two_ways(AT_pre_curtain_1N_door)
 AT_pre_curtain_1N_door:connect_two_ways_entrance("", AT_aga_arena_3S_door,
 -- function() return CanRemoveCurtains end) --might need doorcheck a well
-    function(keys, Current_Dungeon) return ALL(CanRemoveCurtains, CheckDoor("48_1S_doortype", "48_1", AT_Enemies["48_1"], false, keys)) end,
-    function(keys, Current_Dungeon) return CheckDoor("32_3S_doortype", "32_3", AT_Enemies["32_3"], false, keys) end
+    function(keys, Current_Dungeon) return ALL(CanRemoveCurtains, CheckDoor("48_1S_doortype", "48_1", AT_Enemies["48_1"], false, false, keys)) end,
+    function(keys, Current_Dungeon) return CheckDoor("32_3S_doortype", "32_3", AT_Enemies["32_3"], false, false, keys) end
 )
 AT_aga_arena_3S_door:connect_two_ways(AT_aga1)
 

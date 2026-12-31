@@ -77,8 +77,8 @@ ToH_main_room:connect_one_way("ToH - Back Enemy #6", function() return CanKill("
 
 ToH_main_room:connect_two_ways(ToH_main_room_1N_door)
 ToH_main_room_1N_door:connect_two_ways_entrance("", ToH_tile_room_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("119_1N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("135_1N_doortype", "135_1", ToH_Enemies["135_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("119_1N_doortype", "119_0", ToH_Enemies["119_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("135_1N_doortype", "135_1", ToH_Enemies["135_1"], false, false, keys) end
 )
 -- , function(keys, Current_Dungeon) return ALL(Has("smallkey", keys + 1, 1, keys + 1, 1), CanInteract(ToH_main_room)), keys + 1 end)
 ToH_tile_room_1N_door:connect_two_ways(ToH_tile_room)
@@ -93,8 +93,8 @@ ToH_tile_room:connect_one_way("ToH - Tile Room Pot #1")
 
 ToH_tile_room:connect_two_ways(ToH_tile_room_1E_door)
 ToH_tile_room_1E_door:connect_two_ways_entrance("", ToH_tridorm_room_2W_door,
-    function (keys, Current_Dungeon) return CheckDoor("135_1E_doortype", "135_1", ToH_Enemies["135_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("135_2W_doortype", "135_2", ToH_Enemies["135_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("135_1E_doortype", "135_1", ToH_Enemies["135_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("135_2W_doortype", "135_2", ToH_Enemies["135_2"], false, false, keys) end
 )
 ToH_tridorm_room_2W_door:connect_two_ways(ToH_tridorm_room)
 
@@ -104,13 +104,13 @@ ToH_tridorm_room:connect_one_way("ToH - Tridorm Enemy #3", function() return Can
 
 ToH_tridorm_room:connect_two_ways(ToH_tridorm_room_2S_door)
 ToH_tridorm_room_2S_door:connect_two_ways(ToH_big_key_chest_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("135_2S_doortype", "135_2", ToH_Enemies["135_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("135_4N_doortype", "135_4", ToH_Enemies["135_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("135_2S_doortype", "135_2", ToH_Enemies["135_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("135_4N_doortype", "135_4", ToH_Enemies["135_4"], false, false, keys) end
 )
 ToH_big_key_chest_4N_door:connect_two_ways(ToH_big_key_chest)
 -- , function() return CanInteract(ToH_tridorm_room) end)
 
-ToH_big_key_chest:connect_one_way("ToH - Big Key Chest", function() return CheckPuzzle("135_4_chest", ToH_Enemies["135_4"], false) end)
+ToH_big_key_chest:connect_one_way("ToH - Big Key Chest", function() return CheckPuzzle("135_4_chest", ToH_Enemies["135_4"], false, false) end)
 ToH_big_key_chest:connect_one_way("ToH - Torches Pot #7")
 -- ToH_big_key_chest:connect_one_way("ToH - Torches Pot #8")
 ToH_big_key_chest:connect_one_way("ToH - Torches Enemy #10", function() return CanKill("135_6_enemy") end)
@@ -118,8 +118,8 @@ ToH_big_key_chest:connect_one_way("ToH - Torches Enemy #13", function() return C
 
 ToH_main_room:connect_two_ways(ToH_main_room_3N_door)
 ToH_main_room_3N_door:connect_two_ways_entrance("", ToH_basement_cage_3N_door,
-    function (keys, Current_Dungeon) return CheckDoor("119_3N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("135_3N_doortype", "135_3", ToH_Enemies["135_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("119_3N_doortype", "119_0", ToH_Enemies["119_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("135_3N_doortype", "135_3", ToH_Enemies["135_3"], false, false, keys) end
 )
 ToH_basement_cage_3N_door:connect_two_ways(ToH_basement_cage)
 
@@ -131,8 +131,8 @@ ToH_basement_cage:connect_one_way("ToH - Basement Cage", function() return CanIn
 
 ToH_main_room:connect_two_ways(ToH_main_room_4N_door)
 ToH_main_room_4N_door:connect_two_ways_entrance("", ToH_3_hard_head_beatles_4N_door,
-    function (keys, Current_Dungeon) return CheckDoor("119_4N_doortype", "119_0", ToH_Enemies["119_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("49_4N_doortype", "49_4", ToH_Enemies["49_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("119_4N_doortype", "119_0", ToH_Enemies["119_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("49_4N_doortype", "49_4", ToH_Enemies["49_4"], false, false, keys) end
 )
 ToH_3_hard_head_beatles_4N_door:connect_two_ways(ToH_3_hard_head_beatles)
 
@@ -144,8 +144,8 @@ ToH_3_hard_head_beatles:connect_one_way("ToH - Beetles Enemy #11", function() re
 
 ToH_3_hard_head_beatles:connect_two_ways(ToH_3_hard_head_beatles_4W_door)
 ToH_3_hard_head_beatles_4W_door:connect_two_ways_entrance("" ,ToH_big_key_door_room_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("49_4W_doortype", "49_4", ToH_Enemies["49_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("49_3E_doortype", "49_3", ToH_Enemies["49_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("49_4W_doortype", "49_4", ToH_Enemies["49_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("49_3E_doortype", "49_3", ToH_Enemies["49_3"], false, false, keys) end
 )
 ToH_big_key_door_room_3E_door:connect_two_ways(ToH_big_key_door_room)
 -- , function() return ALL(CanInteract(ToH_3_hard_head_beatles), CanKill("49_6_enemy","49_7_enemy","49_9_enemy")) end)
@@ -157,8 +157,8 @@ ToH_big_key_door_room:connect_one_way("ToH - Startile Corner Enemy #12", functio
 
 ToH_big_key_door_room:connect_two_ways(ToH_big_key_door_room_3N_door)
 ToH_big_key_door_room_3N_door:connect_two_ways_entrance("", ToH_startile_wide_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("49_3N_doortype", "49_3", ToH_Enemies["49_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("49_1S_doortype", "49_12", ToH_Enemies["49_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("49_3N_doortype", "49_3", ToH_Enemies["49_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("49_1S_doortype", "49_12", ToH_Enemies["49_12"], false, false, keys) end
 )
 ToH_startile_wide_1S_door:connect_two_ways(ToH_startile_wide)
 -- , function() return Has("bigkey") end)
@@ -173,8 +173,8 @@ ToH_startile_wide:connect_two_ways(ToH_startile_wide_2N_door)
 ToH_startile_wide:connect_one_way(ToH_main_room)
 
 ToH_startile_wide_2N_door:connect_two_ways_entrance("", ToH_big_chest_room_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("49_2N_doortype", "49_12", ToH_Enemies["49_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("39_2N_doortype", "39_0", ToH_Enemies["39_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("49_2N_doortype", "49_12", ToH_Enemies["49_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("39_2N_doortype", "39_0", ToH_Enemies["39_0"], false, false, keys) end
 )
 ToH_big_chest_room_2N_door:connect_two_ways(ToH_big_chest_room)
 
@@ -211,8 +211,8 @@ ToH_big_chest_platform:connect_one_way("ToH - Big Chest Landing Enemy #5", funct
 ToH_big_chest_platform:connect_one_way(ToH_big_chest_room)
 
 ToH_big_chest_room_1N_door:connect_two_ways_entrance("", ToH_5F_orange_path_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("39_1N_doortype", "39_0", ToH_Enemies["39_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("23_1N_doortype", "23_0", ToH_Enemies["23_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("39_1N_doortype", "39_0", ToH_Enemies["39_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("23_1N_doortype", "23_0", ToH_Enemies["23_0"], false, false, keys) end
 )
 ToH_5F_orange_path_1N_door:connect_two_ways(ToH_5F_orange_path)
 
@@ -248,8 +248,8 @@ ToH_fairy_drop:connect_one_way("ToH - Fairies Enemy #2", function() return CanKi
 ToH_fairy_drop:connect_one_way(ToH_above_big_chest)
 
 ToH_5F_orange_path_2N_door:connect_two_ways_entrance("", ToH_boss_room_2N_door,
-    function (keys, Current_Dungeon) return CheckDoor("23_2N_doortype", "23_0", ToH_Enemies["23_0"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("7_2N_doortype", "7_0", ToH_Enemies["7_0"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("23_2N_doortype", "23_0", ToH_Enemies["23_0"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("7_2N_doortype", "7_0", ToH_Enemies["7_0"], false, false, keys) end
 )
 ToH_boss_room_2N_door:connect_two_ways(ToH_boss_room)
 ToH_boss_room:connect_one_way("ToH - Boss", function() return GetBossRef("toh_boss") end)

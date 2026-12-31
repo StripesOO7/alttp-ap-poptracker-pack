@@ -164,8 +164,8 @@ DP_west_sandworm_corner:connect_one_way("DP - Sandworm Corner Enemy #6", functio
 
 DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4N_door)
 DP_west_sandworm_corner_4N_door:connect_two_ways_entrance("", DP_torch_room_2S_door,
-    function (keys, Current_Dungeon) return CheckDoor("115_4N_doortype", "115_4", DP_Enemies["115_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("115_2S_doortype", "115_2", DP_Enemies["115_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("115_4N_doortype", "115_4", DP_Enemies["115_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("115_2S_doortype", "115_2", DP_Enemies["115_2"], false, false, keys) end
     )
 DP_torch_room_2S_door:connect_two_ways(DP_torch_room)
 
@@ -185,8 +185,8 @@ end)
 
 DP_west_sandworm_corner:connect_two_ways(DP_west_sandworm_corner_4W_door)
 DP_west_sandworm_corner_4W_door:connect_two_ways_entrance("", DP_pot_circle_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("115_4W_doortype", "115_4", DP_Enemies["115_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("115_3E_doortype", "115_3", DP_Enemies["115_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("115_4W_doortype", "115_4", DP_Enemies["115_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("115_3E_doortype", "115_3", DP_Enemies["115_3"], false, false, keys) end
 )
 DP_pot_circle_3E_door:connect_two_ways(DP_pot_circle)
 
@@ -204,8 +204,8 @@ DP_pot_circle:connect_one_way("DP - Circle of Pots Enemy #5", function() return 
 
 DP_pot_circle:connect_two_ways(DP_pot_circle_3N_door)
 DP_pot_circle_3N_door:connect_two_ways_entrance("", DP_big_chest_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("115_3N_doortype", "115_3", DP_Enemies["115_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("115_1S_doortype", "115_1", DP_Enemies["115_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("115_3N_doortype", "115_3", DP_Enemies["115_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("115_1S_doortype", "115_1", DP_Enemies["115_1"], false, false, keys) end
 )
 DP_big_chest_room_1S_door:connect_two_ways(DP_big_chest_room)
 
@@ -229,8 +229,8 @@ DP_west_wing:connect_one_way("DP - West Wing Enemy #10", function() return CanKi
 
 DP_west_wing:connect_two_ways(DP_west_wing_4W_door)
 DP_west_wing_4W_door:connect_two_ways_entrance("", DP_left_lobby_3E_door,
-    function (keys, Current_Dungeon) return CheckDoor("131_4W_doortype", "131_24", DP_Enemies["131_24"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("131_3E_doortype", "131_3", DP_Enemies["131_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("131_4W_doortype", "131_24", DP_Enemies["131_24"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("131_3E_doortype", "131_3", DP_Enemies["131_3"], false, false, keys) end
 )
 DP_left_lobby_3E_door:connect_two_ways(DP_left_lobby)
 
@@ -240,8 +240,8 @@ DP_left_lobby:connect_two_ways(DP_left_entrance_inside)
 
 DP_left_lobby:connect_two_ways(DP_left_lobby_3N_door)
 DP_left_lobby_3N_door:connect_two_ways_entrance("", DP_left_fairy_fountain_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("131_1S_doortype", "131_1", DP_Enemies["131_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("131_3N_doortype", "131_3", DP_Enemies["131_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("131_1S_doortype", "131_1", DP_Enemies["131_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("131_3N_doortype", "131_3", DP_Enemies["131_3"], false, false, keys) end
 )
 DP_left_fairy_fountain_1S_door:connect_two_ways(DP_left_fairy_fountain)
 
@@ -250,15 +250,15 @@ DP_left_fairy_fountain:connect_one_way("DP - Fairy Fountain Enemy #5", function(
 
 DP_north_hallway:connect_two_ways(DP_north_hallway_3N_door)
 DP_north_hallway_3N_door:connect_two_ways(DP_map_chest_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("116_1S_doortype", "116_12", DP_Enemies["116_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("116_3N_doortype", "116_34", DP_Enemies["116_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("116_1S_doortype", "116_12", DP_Enemies["116_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("116_3N_doortype", "116_34", DP_Enemies["116_34"], false, false, keys) end
 )
 DP_map_chest_room_1S_door:connect_two_ways(DP_map_chest_room)
 
 DP_north_hallway:connect_two_ways(DP_north_hallway_4N_door)
 DP_north_hallway_4N_door:connect_two_ways(DP_map_chest_room_2S_door,
-    function (keys, Current_Dungeon) return CheckDoor("116_2S_doortype", "116_12", DP_Enemies["116_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("116_4N_doortype", "116_34", DP_Enemies["116_34"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("116_2S_doortype", "116_12", DP_Enemies["116_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("116_4N_doortype", "116_34", DP_Enemies["116_34"], false, false, keys) end
 )
 DP_map_chest_room_2S_door:connect_two_ways(DP_map_chest_room)
 
@@ -274,7 +274,7 @@ DP_map_chest_room:connect_one_way("DP - Map Room Enemy #4", function() return Ca
 DP_map_chest_room:connect_one_way("DP - Map Room Enemy #5", function() return CanKill("116_5_enemy") end)
 DP_map_chest_room:connect_one_way("DP - Map Room Enemy #6", function() return CanKill("116_6_enemy") end)
 
-DP_map_chest_room:connect_one_way("DP - Map Chest", function() return CheckPuzzle("116_12_chest", DP_Enemies["116_12"], false) end)
+DP_map_chest_room:connect_one_way("DP - Map Chest", function() return CheckPuzzle("116_12_chest", DP_Enemies["116_12"], false, false) end)
 
 DP_north_hallway:connect_one_way("DP - North Hall Enemy #1", function() return CanKill("116_1_enemy") end)
 DP_north_hallway:connect_one_way("DP - North Hall Enemy #2", function() return CanKill("116_2_enemy") end)
@@ -293,8 +293,8 @@ DP_east_3_pots:connect_one_way("DP - Arrow Pot Corner Enemy #10", function() ret
 
 DP_east_3_pots:connect_two_ways(DP_east_3_pots_3N_door)
 DP_east_3_pots_3N_door:connect_two_ways_entrance("", DP_trap_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("117_3N_doortype", "117_3", DP_Enemies["117_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("117_1S_doortype", "117_1", DP_Enemies["117_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("117_3N_doortype", "117_3", DP_Enemies["117_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("117_1S_doortype", "117_1", DP_Enemies["117_1"], false, false, keys) end
 )
 DP_trap_room_1S_door:connect_two_ways(DP_trap_room)
 
@@ -313,8 +313,8 @@ DP_east_wing:connect_one_way("DP - East Wing Pot #1")
 
 DP_east_wing:connect_two_ways(DP_east_wing_1E_door)
 DP_east_wing_1E_door:connect_two_ways_entrance("", DP_compass_room_2W_door,
-    function (keys, Current_Dungeon) return CheckDoor("133_1E_doortype", "133_1", DP_Enemies["133_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("133_2W_doortype", "133_2", DP_Enemies["133_2"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("133_1E_doortype", "133_1", DP_Enemies["133_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("133_2W_doortype", "133_2", DP_Enemies["133_2"], false, false, keys) end
 )
 DP_compass_room_2W_door:connect_two_ways(DP_compass_room)
     -- function (keys, Current_Dungeon)
@@ -340,8 +340,8 @@ DP_compass_room:connect_one_way("DP - Compass Room Enemy #6", function() return 
 
 DP_compass_room:connect_two_ways(DP_compass_room_2N_door)
 DP_compass_room_2N_door:connect_two_ways_entrance("", DP_big_key_chest_room_4S_door, 
-    function (keys, Current_Dungeon) return CheckDoor("133_2N_doortype", "133_2", DP_Enemies["133_2"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("117_4S_doortype", "117_4", DP_Enemies["117_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("133_2N_doortype", "133_2", DP_Enemies["133_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("117_4S_doortype", "117_4", DP_Enemies["117_4"], false, false, keys) end
 )
 -- function() return ALL(CanKill("133_3_enemy"),CanKill("133_4_enemy"),CanKill("133_5_enemy"),CanKill("133_6_enemy")) end)
 DP_big_key_chest_room_4S_door:connect_two_ways(DP_big_key_chest_room)
@@ -356,8 +356,8 @@ DP_east_wing:connect_one_way("DP - East Wing Enemy #10", function() return CanKi
 
 DP_east_wing:connect_two_ways(DP_east_wing_3E_door)
 DP_east_wing_3E_door:connect_two_ways_entrance("", DP_right_lobby_4W_door,
-    function (keys, Current_Dungeon) return CheckDoor("133_3E_doortype", "133_3", DP_Enemies["133_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("133_4W_doortype", "133_4", DP_Enemies["133_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("133_3E_doortype", "133_3", DP_Enemies["133_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("133_4W_doortype", "133_4", DP_Enemies["133_4"], false, false, keys) end
 )
 DP_right_lobby_4W_door:connect_two_ways(DP_right_lobby)
 
@@ -372,8 +372,8 @@ DP_back_lobby:connect_one_way("DP - Back Lobby Enemy #2", function () return Can
 
 DP_back_lobby:connect_two_ways(DP_back_lobby_3N_door)
 DP_back_lobby_3N_door:connect_two_ways_entrance("", DP_back_tiles1_room_1S_door,
-    function (keys, Current_Dungeon) return CheckDoor("99_3N_doortype", "99_3", DP_Enemies["99_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("99_1S_doortype", "99_1", DP_Enemies["99_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("99_3N_doortype", "99_3", DP_Enemies["99_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("99_1S_doortype", "99_1", DP_Enemies["99_1"], false, false, keys) end
 )
 DP_back_tiles1_room_1S_door:connect_two_ways(DP_back_tiles1_room)
 
@@ -391,8 +391,8 @@ DP_back_tiles1_room:connect_one_way("DP - Tiles 1 Pot #1")
 
 DP_back_tiles1_room:connect_two_ways(DP_back_tiles1_room_1N_door)
 DP_back_tiles1_room_1N_door:connect_two_ways_entrance("", DP_back_bridge_room_1N_door,
-    function (keys, Current_Dungeon) return CheckDoor("99_1N_doortype", "99_1", DP_Enemies["99_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("83_1N_doortype", "83_1", DP_Enemies["83_1"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("99_1N_doortype", "99_1", DP_Enemies["99_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("83_1N_doortype", "83_1", DP_Enemies["83_1"], false, false, keys) end
 )
 -- function(keys, Current_Dungeon)
     -- return Has("smallkey", keys + CountDoneDeadends(0, "@Desert Palace/Compass Chest/Compass Chest"), 1, keys + CountDoneDeadends(1, "@Desert Palace/Compass Chest/Compass Chest"), 2), KDSreturn(keys, keys + 1)
@@ -401,8 +401,8 @@ DP_back_bridge_room_1N_door:connect_two_ways(DP_back_bridge_room)
 
 DP_back_bridge_room:connect_two_ways(DP_back_bridge_room_1S_door)
 DP_back_bridge_room_1S_door:connect_two_ways_entrance("", DP_back_four_statues_3N_door, 
-    function (keys, Current_Dungeon) return CheckDoor("83_1S_doortype", "83_1", DP_Enemies["83_1"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("83_3N_doortype", "83_3", DP_Enemies["83_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("83_1S_doortype", "83_1", DP_Enemies["83_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("83_3N_doortype", "83_3", DP_Enemies["83_3"], false, false, keys) end
 )
 DP_back_four_statues_3N_door:connect_two_ways(DP_back_four_statues)
 
@@ -414,8 +414,8 @@ DP_back_four_statues:connect_one_way("DP - Four Statues Enemy #11", function() r
 
 DP_back_four_statues:connect_two_ways(DP_back_four_statues_3E_door)
 DP_back_four_statues_3E_door:connect_two_ways_entrance("", DP_back_beamos_hallway_4W_door, 
-    function (keys, Current_Dungeon) return CheckDoor("83_3E_doortype", "83_3", DP_Enemies["83_3"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("83_4W_doortype", "83_24", DP_Enemies["83_24"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("83_3E_doortype", "83_3", DP_Enemies["83_3"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("83_4W_doortype", "83_24", DP_Enemies["83_24"], false, false, keys) end
 )
 DP_back_beamos_hallway_4W_door:connect_two_ways(DP_back_beamos_hallway)
 
@@ -440,8 +440,8 @@ DP_back_beamos_hallway:connect_one_way("DP - Beamos Hall Enemy #13", function() 
 
 DP_back_beamos_hallway:connect_two_ways(DP_back_beamos_hallway_2N_door)
 DP_back_beamos_hallway_2N_door:connect_two_ways_entrance("", DP_back_tiles2_room_4S_door,
-    function (keys, Current_Dungeon) return CheckDoor("83_2N_doortype", "83_24", DP_Enemies["83_24"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("67_4S_doortype", "67_4", DP_Enemies["67_4"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("83_2N_doortype", "83_24", DP_Enemies["83_24"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("67_4S_doortype", "67_4", DP_Enemies["67_4"], false, false, keys) end
 )
 -- function(keys, Current_Dungeon)
     -- return Has("smallkey", keys + CountDoneDeadends(0, "@Desert Palace/Compass Chest/Compass Chest"), 1, keys + CountDoneDeadends(1, "@Desert Palace/Compass Chest/Compass Chest"), 3), KDSreturn(keys, keys + 1)
@@ -459,8 +459,8 @@ DP_back_tiles2_room:connect_one_way("DP - Tiles 2 Pot #5")
 
 DP_back_tiles2_room:connect_two_ways(DP_back_tiles2_room_4N_door)
 DP_back_tiles2_room_4N_door:connect_two_ways_entrance("", DP_back_torch_room_2S_door,
-    function (keys, Current_Dungeon) return CheckDoor("67_4N_doortype", "67_4", DP_Enemies["67_4"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("67_2S_doortype", "67_12", DP_Enemies["67_12"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("67_4N_doortype", "67_4", DP_Enemies["67_4"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("67_2S_doortype", "67_12", DP_Enemies["67_12"], false, false, keys) end
 )
 DP_back_torch_room_2S_door:connect_two_ways(DP_back_torch_room)
 -- function(keys, Current_Dungeon)
@@ -475,8 +475,8 @@ DP_back_torch_room:connect_one_way("DP - Wall Slide Pot #1")
 
 DP_back_torch_room:connect_two_ways(DP_back_torch_room_1N_door)
 DP_back_torch_room_1N_door:connect_two_ways(DP_back_boss_room_3S_door,
-    function (keys, Current_Dungeon) return CheckDoor("67_1N_doortype", "67_12", DP_Enemies["67_12"], false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("51_3S_doortype", "51_3", DP_Enemies["51_3"], false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("67_1N_doortype", "67_12", DP_Enemies["67_12"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("51_3S_doortype", "51_3", DP_Enemies["51_3"], false, false, keys) end
 )
 --     function(keys, Current_Dungeon)
 --     if KEY_DROP_SHUFFLE_STATE then
