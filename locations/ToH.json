@@ -248,18 +248,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "119_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -269,6 +257,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "119_1N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "119_1N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "119_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -300,18 +300,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "119_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -321,6 +309,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "119_3N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "119_3N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "119_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -352,18 +352,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "119_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -373,6 +361,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "119_4N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "119_4N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "119_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -404,18 +404,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_3_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -425,6 +413,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_3N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_3N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_3_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -456,18 +456,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_1_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -477,6 +465,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_1N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_1N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_1_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -508,18 +508,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_4_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -529,6 +517,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_4N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_4N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_4_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -560,18 +560,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_12_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -581,6 +569,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_2N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_2N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_12_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -612,18 +612,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "39_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -633,6 +621,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "39_1N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "39_1N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "39_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -664,18 +664,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "39_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -685,6 +673,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "39_2N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "39_2N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "39_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -716,18 +716,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "23_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -737,6 +725,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "23_1N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "23_1N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "23_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -768,18 +768,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "23_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -789,6 +777,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "23_2N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "23_2N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "23_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -820,18 +820,6 @@
                         "item_size": 128
                     },
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "7_0_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -841,6 +829,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "7_2N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "7_2N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "7_0_roompuzzle",
                         "item_size": 128
                     }
                 ],
@@ -861,18 +861,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_12_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -882,6 +870,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_1S_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_1S_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_12_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -914,18 +914,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_3_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -935,6 +923,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_3N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_3N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_3_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -967,18 +967,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_3_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -988,6 +976,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_3E_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_3E_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_3_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -1020,18 +1020,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "49_4_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -1041,6 +1029,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "49_4W_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "49_4W_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "49_4_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -1073,18 +1073,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_1_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -1094,6 +1082,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_1E_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_1E_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_1_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -1126,18 +1126,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_2_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -1147,6 +1135,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_2W_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_2W_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_2_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -1179,18 +1179,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_2_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -1200,6 +1188,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_2S_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_2S_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_2_roompuzzle",
                         "item_size": 128
                     },
                     {
@@ -1232,18 +1232,6 @@
                 "visibility_rules": [],
                 "sections": [
                     {
-                        "name": "Room Puzzle",
-                        "access_rules": [
-                            ""
-                        ],
-                        "visibility_rules": [
-                            ""
-                        ],
-                        "clear_as_group": false,
-                        "hosted_item": "135_4_roompuzzle",
-                        "item_size": 128
-                    },
-                    {
                         "name": "Door Type Shuffle",
                         "access_rules": [
                             ""
@@ -1253,6 +1241,18 @@
                         ],
                         "clear_as_group": false,
                         "hosted_item": "135_4N_doortype",
+                        "item_size": 128
+                    },
+                    {
+                        "name": "Room Puzzle",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [
+                            "135_4N_doortype_trap"
+                        ],
+                        "clear_as_group": false,
+                        "hosted_item": "135_4_roompuzzle",
                         "item_size": 128
                     },
                     {
