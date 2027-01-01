@@ -2509,7 +2509,7 @@ DOOR_TYPE_ITEM_MAPPING = {
 ROOM_PUZZLE_ITEM_MAPPING = {
     ["1_12_roompuzzle"] = {Default=0},
     ["2_12_roompuzzle"] = {Default=0},
-    ["2_34_roompuzzle"] = {Default=4},
+    ["2_34_roompuzzle"] = {Default=5},
     ["4_1_roompuzzle"] = {Default=0},
     ["4_2_roompuzzle"] = {Default=0},
     ["4_3_roompuzzle"] = {Default=0},
@@ -2982,13 +2982,14 @@ function CreateLuaItems()
 end
 
 local manual_door_type_storage = (Tracker:FindObjectForCode("manual_door_type_storage") --[[@as LuaItem]]).ItemState
-local function testfunc(item_code)
+local function testfunc2(item_code)
     -- print(item_code)
     -- print(Tracker:FindObjectForCode(item_code).CurrentStage)
     -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
     local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
+    print("test2", item_code, door_item_stage)
     
     if MANUAL_CHECKED and manual_door_type_storage then
         -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
@@ -2996,16 +2997,17 @@ local function testfunc(item_code)
         -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
     end
 end
-local function testfunc2(item_code)
+local function testfunc(item_code)
     -- print(item_code)
     -- print(Tracker:FindObjectForCode(item_code).CurrentStage)
     -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
     -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
-    local door_node = ROOM_PUZZLE_ITEM_MAPPING[item_code].Item
+    local door_node = DOOR_TYPE_ITEM_MAPPING[item_code].Item
     
     if door_node then
         local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
+        print("test1", item_code, door_item_stage)
         
         if MANUAL_CHECKED and manual_door_type_storage then
             -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
