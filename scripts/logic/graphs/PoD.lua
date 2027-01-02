@@ -588,7 +588,7 @@ PoD_dark_inner_basement_MN_door:connect_one_way_entrance("", PoD_boss_room_4S_do
     function (keys, Current_Dungeon) return CheckDoor("90_4S_doortype", "90_4", PoD_Enemies["90_4"], false, false, keys) end
 )
 PoD_boss_room_4S_door:connect_two_ways(PoD_boss_room)
-PoD_boss_room:connect_one_way("PoD - Boss", function() return GetBossRef("Pod_boss") end)
+PoD_boss_room:connect_one_way("PoD - Boss", function() return GetBossRef("pod_boss") end)
 
 
 
@@ -697,4 +697,4 @@ PoD_boss_room:connect_one_way("PoD - Boss", function() return GetBossRef("Pod_bo
 -- PoD_harmless_hellway:connect_one_way(PoD_arena)
 -- PoD_harmless_hellway:connect_one_way("PoD - Harmless Hellway")
 
--- PoD_boss_room:connect_one_way("PoD - Boss", function() return GetBossRef("Pod_boss") end)
+-- PoD_boss_room:connect_one_way("PoD - Boss", function() return GetBossRef("pod_boss") end)

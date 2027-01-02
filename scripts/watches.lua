@@ -94,8 +94,16 @@ ScriptHost:AddWatchForCode("adjust ganon requirements", "ganon_killable", Adjust
 for _, code in pairs(MISC_MANUAL_ITEMS) do
     ScriptHost:AddWatchForCode("manual storage watch for " .. code, code, AddManualItemStorage)
 end
-for _, code in pairs(DOORTYPE_ITEMS) do
-    ScriptHost:AddWatchForCode("manual doortype storage watch for " .. code, code, AddManualDoortypeItemStorage)
+-- for _, code in pairs(DOORTYPE_ITEMS) do
+--     ScriptHost:AddWatchForCode("manual doortype storage watch for " .. code, code, AddManualDoortypeItemStorage)
+-- end
+for itemcode,_ in pairs(DOOR_TYPE_ITEM_MAPPING) do
+    -- print(itemcode)
+    ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, AddDoortypeToManualStorage)
+end
+for itemcode,_ in pairs(ROOM_PUZZLE_ITEM_MAPPING) do
+    -- print(itemcode)
+    ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, AddRoompuzzleToManualStorage)
 end
 ScriptHost:AddWatchForCode("Enable/Disable Route Mode", "route_mode", ChangeRouteMode)
 -- ScriptHost:AddWatchForCode("Selected Game Version Change", "selected_game", ChangeGameVersion)

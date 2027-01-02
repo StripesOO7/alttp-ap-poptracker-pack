@@ -1533,9 +1533,9 @@ Light_death_mountain_left_bottom:connect_one_way(Light_death_mountain_right_top,
 end) -- Death Mountain Glitched Bridge
 
 Light_death_mountain_left_top_weird_state:connect_one_way(Light_death_mountain_left_top, function() 
-    local ToH_entrance_traget = Tracker:FindObjectForCode("from_ToH_entrance_outside").ItemState.Target
+    local ToH_entrance_traget = (NAMED_LOCATIONS["from_ToH_entrance_outside"] --[[@as LuaItem]]).ItemState.Target
     if ToH_entrance_traget ~= nil then
-        return Tracker:FindObjectForCode(ToH_entrance_traget).ItemState.IsDungeon
+        return (NAMED_LOCATIONS[ToH_entrance_traget] --[[@as LuaItem]]).ItemState.IsDungeon
     end
     return false
 end) -- TOH only resets weird overworld state when its a dungeon. other caves will stil have weird state after exiting again
@@ -1543,9 +1543,9 @@ end) -- TOH only resets weird overworld state when its a dungeon. other caves wi
 Light_death_mountain_left_top_weird_state:connect_two_ways(ToH_entrance_outside_weird_state) -- connector for weird map state after clip up to DM left top
 
 ToH_entrance_outside_weird_state:connect_one_way(ToH_entrance_outside, function() 
-    local ToH_entrance_traget = Tracker:FindObjectForCode("from_ToH_entrance_outside").ItemState.Target
+    local ToH_entrance_traget = (NAMED_LOCATIONS["from_ToH_entrance_outside"] --[[@as LuaItem]]).ItemState.Target
     if ToH_entrance_traget ~= nil then
-        return Tracker:FindObjectForCode(ToH_entrance_traget).ItemState.IsDungeon
+        return (NAMED_LOCATIONS[ToH_entrance_traget] --[[@as LuaItem]]).ItemState.IsDungeon
     end
     return false
 end) -- TOH only resets weird overworld state when its a dungeon. other caves will stil have weird state after exiting again

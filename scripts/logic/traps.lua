@@ -1,4 +1,4 @@
-local frequency = math.random(10, #ALL_LOCATIONS)
+local frequency = math.random(10, #ALL_AP_LOCATIONS)
 local trap_counter = 0
 local item_id_index = { [0] = ""}
 for item_index,v in pairs(ITEM_MAPPING) do

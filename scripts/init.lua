@@ -1,13 +1,13 @@
 local variant = Tracker.ActiveVariantUID
 INITIAL_LOAD_DONE = false
 -- Items
-require("scripts.misc_tables")
 require("scripts.items_import")
 require("scripts.autotracking.item_mapping")
 -- Locations
 require("scripts.locations_import")
 require("scripts.autotracking.location_mapping")
 
+require("scripts.misc_tables")
 -- Logic
 require("scripts.logic.logic_helpers")
 -- KeyDropLayoutChange()

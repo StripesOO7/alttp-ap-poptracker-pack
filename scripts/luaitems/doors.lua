@@ -2887,16 +2887,6 @@ ROOM_PUZZLE_ITEM_MAPPING = {
     ["224_3_roompuzzle"] = {Default=0},
 }
 
-local reverse_doortype_lookup = {
-    [0]="unknown",
-    [1]="smallkey",
-    [2]="bigkey",
-    [3]="open",
-    [4]="bonk",
-    [5]="bomb",
-    [6]="trap",
-}
-
 NAMED_DOORS_CONNECTIONS = {}
 
 NAMED_ER_CONNECTIONS = {}
@@ -2981,44 +2971,6 @@ function CreateLuaItems()
     end
 end
 
-local manual_door_type_storage = (Tracker:FindObjectForCode("manual_door_type_storage") --[[@as LuaItem]]).ItemState
-local function testfunc2(item_code)
-    -- print(item_code)
-    -- print(Tracker:FindObjectForCode(item_code).CurrentStage)
-    -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
-    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
-    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
-    local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
-    print("test2", item_code, door_item_stage)
-    
-    if MANUAL_CHECKED and manual_door_type_storage then
-        -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
-        manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][item_code] = door_item_stage
-        -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
-    end
-end
-local function testfunc(item_code)
-    -- print(item_code)
-    -- print(Tracker:FindObjectForCode(item_code).CurrentStage)
-    -- print(DOOR_TYPE_ITEM_MAPPING[item_code].Item)
-    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item])
-    -- print(NAMED_LOCATIONS[DOOR_TYPE_ITEM_MAPPING[item_code].Item].doortype)
-    local door_node = DOOR_TYPE_ITEM_MAPPING[item_code].Item
-    
-    if door_node then
-        local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
-        print("test1", item_code, door_item_stage)
-        
-        if MANUAL_CHECKED and manual_door_type_storage then
-            -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
-            manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][item_code] = door_item_stage
-            -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
-        end
-        NAMED_LOCATIONS[door_node].doortype = reverse_doortype_lookup[door_item_stage]
-    else
-        error("invald door node: " .. door_node .." from item code: " .. item_code)
-    end
-end
 
 Tracker.BulkUpdate = true
 
@@ -3026,12 +2978,5 @@ CreateLuaItems()
 print("Doors initialized")
 -- print(Dump_table(NAMED_ER_CONNECTIONS))
 -- print(Dump_table(NAMED_DOORS_CONNECTIONS))
-for itemcode,_ in pairs(DOOR_TYPE_ITEM_MAPPING) do
-    -- print(itemcode)
-    ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, testfunc)
-end
-for itemcode,_ in pairs(ROOM_PUZZLE_ITEM_MAPPING) do
-    -- print(itemcode)
-    ScriptHost:AddWatchForCode(itemcode.." changed", itemcode, testfunc2)
-end
+
 Tracker.BulkUpdate = false

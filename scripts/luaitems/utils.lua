@@ -210,6 +210,40 @@ function AdjustGanonReqs()
     requirement_item:SetOverlayAlign("right")
 end
 
+local manual_door_type_storage = (Tracker:FindObjectForCode("manual_door_type_storage") --[[@as LuaItem]]).ItemState
+function AddRoompuzzleToManualStorage(item_code)
+    local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
+    if MANUAL_CHECKED and manual_door_type_storage then
+        -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
+        manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][item_code] = door_item_stage
+        -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
+    end
+end
+
+local reverse_doortype_lookup = {
+    [0]="unknown",
+    [1]="smallkey",
+    [2]="bigkey",
+    [3]="open",
+    [4]="bonk",
+    [5]="bomb",
+    [6]="trap",
+}
+
+function AddDoortypeToManualStorage(item_code)
+    local door_node = DOOR_TYPE_ITEM_MAPPING[item_code].Item
+    if door_node then
+        local door_item_stage = Tracker:FindObjectForCode(item_code).CurrentStage
+        if MANUAL_CHECKED and manual_door_type_storage then
+            -- local er_storage_item = Tracker:FindObjectForCode("manual_er_storage") --[[@as LuaItem]]
+            manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][item_code] = door_item_stage
+            -- manual_door_type_storage.MANUAL_LOCATIONS[ROOM_SEED][door_node] = reverse_doortype_lookup[door_item_stage]
+        end
+        NAMED_LOCATIONS[door_node].doortype = reverse_doortype_lookup[door_item_stage]
+    else
+        error("invald door node: " .. door_node .." from item code: " .. item_code)
+    end
+end
 
 -- ---functions to make clear that a normally useless deadend connections still has an uncollected item and thus has some
 -- ---significance to the player

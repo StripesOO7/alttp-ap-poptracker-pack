@@ -1,4 +1,4 @@
-KEY_DROP_SHUFFLE_STATE = Tracker:FindObjectForCode("key_drop_shuffle").Active or Tracker:FindObjectForCode("key_drop_shuffle").Active or Tracker:FindObjectForCode("key_drop_shuffle").Active
+KEY_DROP_SHUFFLE_STATE = SETTINGS_ITEMS["key_drop_shuffle"].Active or SETTINGS_ITEMS["key_drop_shuffle"].Active or SETTINGS_ITEMS["key_drop_shuffle"].Active
 SMALL_KEY_STAGE = 0
 Potsanity_Keys = false
 Enemy_Drop_Shuffle_Keys = false
@@ -11,7 +11,7 @@ ACCESS_SEQUENCEBREAK = AccessibilityLevel.SequenceBreak
 ACCESS_NORMAL = AccessibilityLevel.Normal
 ACCESS_CLEARED = AccessibilityLevel.Cleared
 
-GAMEVERISON = Tracker:FindObjectForCode("selected_game")
+GAMEVERISON = SETTINGS_ITEMS["selected_game"]
 GAMEVERSION_NAME = "Core AlttP"
 GAMEVERSION_STAGE = 0
 
@@ -145,7 +145,7 @@ end
 
 ---comment
 function SetSmallKeyGlobal()
-    SMALL_KEY_STAGE = Tracker:FindObjectForCode("small_keys").CurrentStage
+    SMALL_KEY_STAGE = SETTINGS_ITEMS["small_keys"].CurrentStage
 end
 
 ---function to determine if a given item has been obtained/is active or has the needed amount
@@ -236,9 +236,9 @@ end
 
 ---helperfunction to set Bomb Min cound and current obtained value based on the bombless start setting
 function Bombless()
-    local bombs = Tracker:FindObjectForCode("bombs")
+    local bombs = GAME_ITEMS["bombs"]
 
-    local bombless_setting = Tracker:FindObjectForCode("bombless")
+    local bombless_setting = SETTINGS_ITEMS["bombless"]
     if not bombs then
         print("error during setting bombless")
         return
@@ -267,18 +267,20 @@ end
 ---helperfunction for helping to color the overworld dungeon locations.
 ---since they combine multiple chests into a single section and accessibnility cant be inherited this way via refs i
 ---needed this function to set the color of the location based on any of the referenced inner locations
----@param ... unknown
+---@param ref_table_name string
 ---@return integer
-function OWDungeonChecks(...)
+function OWDungeonChecks(ref_table_name)
     -- local locations = { ... }
-    local locations = _G[...]
+    local locations_table = _G[ref_table_name]
     local availale = 0
     local access_check = 0
     local sequence_breakable = 0
     local inspect = 0
-   
-    for _, location in ipairs(locations) do
-        access_check = Tracker:FindObjectForCode(location).AccessibilityLevel
+    Tracker:FindObjectForCode("@Lightworld") -- this completely arbitrary call is just needed to mark this function as uncacheable and thus be evaluated
+    -- for location, _ in pairs(locations_table) do
+    for _, location in pairs(locations_table) do
+        access_check = location.AccessibilityLevel
+        -- access_check = Tracker:FindObjectForCode(location).AccessibilityLevel
         if access_check == 6 then
             availale = availale + 1
         elseif access_check == 3 then
@@ -340,27 +342,14 @@ function HitRanged()
 end
 
 ---comment
----@param nameRef any
+---@param nameRef string
 ---@return accessibilityLevel
 function GetBossRef(nameRef)
-    local bosses = {
-        [0] = "@Bosses/Unknown",
-        [1] = "@Bosses/Armos Knights",
-        [2] = "@Bosses/Lanmolas",
-        [3] = "@Bosses/Moldorm",
-        [4] = "@Bosses/Helmasaur King",
-        [5] = "@Bosses/Arrghus",
-        [6] = "@Bosses/Mothula",
-        [7] = "@Bosses/Blind",
-        [8] = "@Bosses/Kholdstare",
-        [9] = "@Bosses/Vitreous",
-        [10] = "@Bosses/Trinexx"
-    }
-    local stage = Tracker:FindObjectForCode(nameRef).CurrentStage
+    local stage = GAME_ITEMS[nameRef].CurrentStage
     -- local access_lvl = 0
    
     -- access_lvl = Tracker:FindObjectForCode(bosses[stage]).AccessibilityLevel
-    return Tracker:FindObjectForCode(bosses[stage]).AccessibilityLevel
+    return Tracker:FindObjectForCode(BOSS_LOCATIONS[stage]).AccessibilityLevel
     -- return access_lvl
 end
 
@@ -370,12 +359,12 @@ function CanActivateTablets()
     if CachedValues["CanActivateTablets"] then
         return CachedValues["CanActivateTablets"]
     end
-    if Tracker:FindObjectForCode("swordless").Active then
-        CachedValues["CanActivateTablets"] = Tracker:FindObjectForCode("hammer").Active
-        return Tracker:FindObjectForCode("hammer").Active
+    if SETTINGS_ITEMS["swordless"].Active then
+        CachedValues["CanActivateTablets"] = GAME_ITEMS["hammer"].Active
+        return GAME_ITEMS["hammer"].Active
     end
-    CachedValues["CanActivateTablets"] = (Tracker:FindObjectForCode("sword").CurrentStage > 1)
-    return (Tracker:FindObjectForCode("sword").CurrentStage > 1)
+    CachedValues["CanActivateTablets"] = (GAME_ITEMS["sword"].CurrentStage > 1)
+    return (GAME_ITEMS["sword"].CurrentStage > 1)
 end
 
 ---comment
@@ -400,7 +389,7 @@ end
 ---@param location any
 ---@return boolean
 function CanTurnSuperbunnyAt(location)
-    local mirror = Tracker:FindObjectForCode("mirror").Active
+    local mirror = GAME_ITEMS["mirror"].Active
     return mirror and CanInteract(location.worldstate)
     -- return mirror and CanInteract(location.worldstate, 1)
 end
@@ -427,13 +416,13 @@ function CheckSwordless()
     if Tracker:ProviderCountForCode("swordless") > 0 then
         return true
     end
-    return Tracker:FindObjectForCode("sword").Active
+    return GAME_ITEMS["sword"].Active
 end
 
 ---comment
 ---@return integer
 function CanCheckWithBook()
-    if Tracker:FindObjectForCode("Book").Active then
+    if GAME_ITEMS["book"].Active then
         return ACCESS_INSPECT
     end
     return ACCESS_NONE
@@ -459,14 +448,14 @@ function CanClearAgaTowerBarrier()
     end
 
     -- With cape, we can always get through
-    if Tracker:FindObjectForCode("cape").Active then
+    if GAME_ITEMS["cape"].Active then
         CachedValues["CanClearAgaTowerBarrier"] = true
         return true
     end
     -- Otherwise we need master sword or a hammer depending on the mode
     if Tracker:ProviderCountForCode("swordless") > 0 then
-        CachedValues["CanClearAgaTowerBarrier"] = Tracker:FindObjectForCode("hammer").Active
-        return Tracker:FindObjectForCode("hammer").Active
+        CachedValues["CanClearAgaTowerBarrier"] = GAME_ITEMS["hammer"].Active
+        return GAME_ITEMS["hammer"].Active
     end
     CachedValues["CanClearAgaTowerBarrier"] = Tracker:ProviderCountForCode("mastersword") > 0
     return Tracker:ProviderCountForCode("mastersword") > 0
@@ -490,8 +479,8 @@ function CanSwim() --fake flippers
     if CachedValues["CanSwim"] then
         return CachedValues["CanSwim"]
     end
-    CachedValues["CanSwim"] =  Tracker:FindObjectForCode("flippers").Active or Tracker:FindObjectForCode("glitches").CurrentStage > 0
-    return Tracker:FindObjectForCode("flippers").Active or Tracker:FindObjectForCode("glitches").CurrentStage > 0
+    CachedValues["CanSwim"] =  GAME_ITEMS["flippers"].Active or SETTINGS_ITEMS["glitches"].CurrentStage > 0
+    return GAME_ITEMS["flippers"].Active or SETTINGS_ITEMS["glitches"].CurrentStage > 0
 end
 
 ---comment
@@ -551,8 +540,8 @@ function DarkRooms(torches_available)
     if CachedValues[string_args] then
         return CachedValues[string_args]
     end
-    local dark_mode = Tracker:FindObjectForCode("dark_mode").CurrentStage
-    local has_light = Tracker:FindObjectForCode("lamp").CurrentStage > 0
+    local dark_mode = SETTINGS_ITEMS["dark_mode"].CurrentStage
+    local has_light = GAME_ITEMS["lamp"].CurrentStage > 0
     local has_firesource = Tracker:ProviderCountForCode("firesource") > 0
     if dark_mode == 2 then --none
         CachedValues[string_args] = ACCESS_NORMAL
@@ -574,8 +563,8 @@ end
 
 ---comment
 function CalcHeartpieces()
-    local pieces = Tracker:FindObjectForCode("heartpieces")
-    pieces.CurrentStage = (Tracker:FindObjectForCode("heartpieces").AcquiredCount % 4)
+    local pieces = GAME_ITEMS["heartpieces"]
+    pieces.CurrentStage = (GAME_ITEMS["heartpieces"].AcquiredCount % 4)
 end
 
 ---comment
@@ -584,8 +573,8 @@ function CalcHealth()
     if CachedValues["CalcHealth"] then
         return CachedValues["CalcHealth"]
     end
-    CachedValues["CalcHealth"] = (3 + (Tracker:FindObjectForCode("heartpieces").AcquiredCount // 4) + Tracker:FindObjectForCode("heartcontainer").AcquiredCount)
-    return (3 + (Tracker:FindObjectForCode("heartpieces").AcquiredCount // 4) + Tracker:FindObjectForCode("heartcontainer").AcquiredCount)
+    CachedValues["CalcHealth"] = (3 + (GAME_ITEMS["heartpieces"].AcquiredCount // 4) + GAME_ITEMS["heartcontainer"].AcquiredCount)
+    return (3 + (GAME_ITEMS["heartpieces"].AcquiredCount // 4) + GAME_ITEMS["heartcontainer"].AcquiredCount)
 end
 
 local shoplist = {
@@ -617,7 +606,7 @@ function CanRefillBottles(item, stage_needed)
                 local range_min = 3*index-2
                 local range_max = 3*index
                 for i=range_min, range_max do
-                    if Tracker:FindObjectForCode("default_shop_item_"..i).CurrentStage == stage_needed then
+                    if SHOP_ITEMS["default_shop_item_"..i].CurrentStage == stage_needed then
                         CachedValues[string_args] = true
                         return true
                     end
@@ -637,11 +626,11 @@ function SpikeCaveMagicLogic(needed_magic)
         return CachedValues["SpikeCaveMagicLogic"..tostring(needed_magic)]
     end
     local basemagic = 8
-    local magic_upgrades = Tracker:FindObjectForCode("magic_upgrade").CurrentStage
-    local bottle_count = Tracker:FindObjectForCode("bottle").CurrentStage
+    local magic_upgrades = GAME_ITEMS["magic_upgrade"].CurrentStage
+    local bottle_count = GAME_ITEMS["bottle"].CurrentStage
     basemagic = basemagic * (2^magic_upgrades)
     if CanRefillBottles("buy_green_potion", 7) or CanRefillBottles("buy_blue_potion", 8) then
-        local item_mode = Tracker:FindObjectForCode("item_mode").CurrentStage
+        local item_mode = SETTINGS_ITEMS["item_mode"].CurrentStage
         local modifier = 1
         if item_mode > 1 then
             if item_mode == 3 then -- expert item functionality
@@ -652,14 +641,14 @@ function SpikeCaveMagicLogic(needed_magic)
         end
         basemagic = basemagic + math.floor(basemagic * modifier * bottle_count)
         
-    -- local total_hearts = (Tracker:FindObjectForCode("heartpieces").AcquiredCount // 4) + 3 + Tracker:FindObjectForCode("heartcontainer").AcquiredCount
+    -- local total_hearts = (GAME_ITEMS["heartpieces"].AcquiredCount // 4) + 3 + GAME_ITEMS["heartcontainer"].AcquiredCount
     end
     CachedValues["SpikeCaveMagicLogic"..tostring(needed_magic)] = math.floor(basemagic) >= needed_magic
     return math.floor(basemagic) >= needed_magic
 end
 
 function SetEnemizer()
-    ENEMIZER = Tracker:FindObjectForCode("enemizer").Active
+    ENEMIZER = SETTINGS_ITEMS["enemizer"].Active
 end
 
 ---comment
@@ -675,7 +664,7 @@ end
 
 ---comment
 function ChangeRouteMode()
-    ROUTE_MODE = Tracker:FindObjectForCode("route_mode").Active
+    ROUTE_MODE = SETTINGS_ITEMS["route_mode"].Active
     if ROUTE_MODE == false and ENTRANCE_SELECTED ~= nil then
         ENTRANCE_SELECTED = nil
     end
@@ -687,7 +676,7 @@ function ChangeGameVersion(version_stage)
         [1] = "Beta for Core AlttP World",
         [2] = "AlttPR APWorld",
     }
-    -- GAMEVERISON = Tracker:FindObjectForCode("selected_game")
+    -- GAMEVERISON = SETTINGS_ITEMS["selected_game"]
     if version_stage then
         GAMEVERSION_NAME = version_lookup[version_stage]
         GAMEVERSION_STAGE = version_stage
@@ -730,7 +719,7 @@ CAN_INTERACT = {
 
 ---comment
 function UpdateCanInteract() -- dumb helper function to determine if one can interact in no glitches state with the world
-    local moonpearl = Tracker:FindObjectForCode("pearl").Active
+    local moonpearl = GAME_ITEMS["pearl"].Active
     CAN_INTERACT["light"] = (OpenOrStandard() or moonpearl)
     CAN_INTERACT["dark"] = (Inverted() or moonpearl)
 end
@@ -791,30 +780,30 @@ function CanInteract(location, item)
             if invalid_bunny_revival_dungeons[location.name] then
                 CachedValues[string_args] = false
                 return false
-            elseif Tracker:FindObjectForCode("mirror").Active then --mirror bunny into dungeon
-                CachedValues[string_args] = Tracker:FindObjectForCode("glitches").CurrentStage > 0
-                return Tracker:FindObjectForCode("glitches").CurrentStage > 0
+            elseif GAME_ITEMS["mirror"].Active then --mirror bunny into dungeon
+                CachedValues[string_args] = SETTINGS_ITEMS["glitches"].CurrentStage > 0
+                return SETTINGS_ITEMS["glitches"].CurrentStage > 0
             end
-            if Tracker:FindObjectForCode("glitches").CurrentStage > 0 then
+            if SETTINGS_ITEMS["glitches"].CurrentStage > 0 then
                 CachedValues[string_args] = true
                 return true
             end
         end
-        if (location.deadEndOrDungeonOrConnector == "connector" or location.deadEndOrDungeonOrConnector == "deadend") and Tracker:FindObjectForCode("glitches").CurrentStage > 0 then
+        if (location.deadEndOrDungeonOrConnector == "connector" or location.deadEndOrDungeonOrConnector == "deadend") and SETTINGS_ITEMS["glitches"].CurrentStage > 0 then
             -- print(item, valid_super_bunny_items[item], Tracker:FindObjectForCode(item).Active)
-            -- print(Tracker:FindObjectForCode("mirror").Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active)
+            -- print(GAME_ITEMS["mirror"].Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active)
             if item then
                 print("------------------> mirror + item")
-                CachedValues[string_args] = Tracker:FindObjectForCode("mirror").Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active
+                CachedValues[string_args] = GAME_ITEMS["mirror"].Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active
 
-                return Tracker:FindObjectForCode("mirror").Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active -- and Tracker:FindObjectForCode(item).Active -- not really neede because i should always check for the specifi3ed item outside aswell because this check is only for super bunny state accessibility
+                return GAME_ITEMS["mirror"].Active and (valid_super_bunny_items[item] or false) and Tracker:FindObjectForCode(item).Active -- and Tracker:FindObjectForCode(item).Active -- not really neede because i should always check for the specifi3ed item outside aswell because this check is only for super bunny state accessibility
             elseif location.name == "Kakariko_well_ledge" or location.name == "Superbunny_cave_top_inside" then
                 CachedValues[string_args] = true
                 return true
             else
                 print("------------------> mirror only")
-                CachedValues[string_args] = Tracker:FindObjectForCode("mirror").Active
-                return Tracker:FindObjectForCode("mirror").Active
+                CachedValues[string_args] = GAME_ITEMS["mirror"].Active
+                return GAME_ITEMS["mirror"].Active
             end
         end
     end
@@ -853,7 +842,7 @@ function CanFinish()
     local beatable = 0
     local obj = Tracker:FindObjectForCode("go_mode")
 
-    for _, condition_set in pairs(goals[Tracker:FindObjectForCode("goal").CurrentStage]) do
+    for _, condition_set in pairs(goals[SETTINGS_ITEMS["goal"].CurrentStage]) do
         for k,h in pairs(condition_set) do
             beatable = beatable + h
             table_length = k
@@ -873,26 +862,26 @@ end
 ---comment
 ---@return boolean
 function CanChangeWorldWithMirror()
-    return Tracker:FindObjectForCode("mirror").Active
+    return GAME_ITEMS["mirror"].Active
 end
 
 ---retruns if gamemode is (open or Standard) or not
 ---@return boolean
 function OpenOrStandard()
-    return Tracker:FindObjectForCode("start_option").CurrentStage ~= 2
+    return SETTINGS_ITEMS["start_option"].CurrentStage ~= 2
 end
 
 ---retruns if gamemode is inverted or not
 ---@return boolean
 function Inverted()
-    return Tracker:FindObjectForCode("start_option").CurrentStage == 2
+    return SETTINGS_ITEMS["start_option"].CurrentStage == 2
 end
 
 ---comment
 ---@param stage any
 ---@return boolean
 function CheckGlitches(stage)
-    return Tracker:FindObjectForCode("glitches").CurrentStage >= tonumber(stage)
+    return SETTINGS_ITEMS["glitches"].CurrentStage >= tonumber(stage)
 end
 
 ---if the KDS setting is changed this functoin is used to change the max amount of keys being obtainable for each
@@ -901,17 +890,17 @@ function KeyDropLayoutChange()
     MANUAL_CHECKED = false
     Potsanity_Keys = Tracker:ProviderCountForCode("potsanity_keys") > 0
     Enemy_Drop_Shuffle_Keys = Tracker:ProviderCountForCode("enemy_drop_shuffle_keys") > 0
-    local doors_enabled = Tracker:FindObjectForCode("doors_enabled").Active
-    Key_Drop_Shuffle_keys = Tracker:FindObjectForCode("key_drop_shuffle").Active
+    local doors_enabled = SETTINGS_ITEMS["doors_enabled"].Active
+    Key_Drop_Shuffle_keys = SETTINGS_ITEMS["key_drop_shuffle"].Active
     
     -- local ignore_key_amounts =  doors_enabled
     if doors_enabled then
         for dungeon, key_table in pairs(SMALLKEYDEFAULTS) do
-            Tracker:FindObjectForCode(dungeon).MaxCount = 16
+            GAME_ITEMS[dungeon].MaxCount = 16
         end
     else
         for dungeon, key_table in pairs(SMALLKEYDEFAULTS) do
-            local small_key_item = Tracker:FindObjectForCode(dungeon) --[[@as JsonItem]]
+            local small_key_item = GAME_ITEMS[dungeon] --[[@as JsonItem]]
             if Key_Drop_Shuffle_keys then
                 small_key_item.MaxCount = key_table.kds
             else
@@ -933,7 +922,7 @@ end
 --or not
 ---@return integer|boolean
 function TT_boss_check()
-    if Tracker:FindObjectForCode("tt_boss").CurrentStage == 7 then
+    if GAME_ITEMS["tt_boss"].CurrentStage == 7 then
         -- print("TT Boss Check", CanReach("TT - Attic"), CanReach("TT - Blind's Cell"), Has("bombs"), ALL(CanReach("TT - Attic"),CanReach("TT - Blind's Cell"),"bombs") )
         return ALL(
             CanReach("TT - Attic"),
@@ -947,20 +936,20 @@ end
 ---comment
 function BossShuffle()
     local dungeon_list = {"ep","dp","toh","pod","sp","sw","tt","ip","mm","tr"}
-    if Tracker:FindObjectForCode("boss_shuffle").CurrentStage == 0 then
+    if SETTINGS_ITEMS["boss_shuffle"].CurrentStage == 0 then
         for index, dungeon in pairs(dungeon_list) do
-            Tracker:FindObjectForCode(dungeon.."_boss").CurrentStage = index
-            Tracker:FindObjectForCode("gt_ice").CurrentStage = 1
-            Tracker:FindObjectForCode("gt_lanmo").CurrentStage = 2
-            Tracker:FindObjectForCode("gt_boss").CurrentStage = 3
+            GAME_ITEMS[dungeon.."_boss"].CurrentStage = index
         end
+            GAME_ITEMS["gt_ice"].CurrentStage = 1
+            GAME_ITEMS["gt_lanmo"].CurrentStage = 2
+            GAME_ITEMS["gt_boss"].CurrentStage = 3
     else
         for index, dungeon in pairs(dungeon_list) do
-            Tracker:FindObjectForCode(dungeon.."_boss").CurrentStage = 0
-            Tracker:FindObjectForCode("gt_ice").CurrentStage = 0
-            Tracker:FindObjectForCode("gt_lanmo").CurrentStage = 0
-            Tracker:FindObjectForCode("gt_boss").CurrentStage = 0
+            GAME_ITEMS[dungeon.."_boss"].CurrentStage = 0
         end
+            GAME_ITEMS["gt_ice"].CurrentStage = 0
+            GAME_ITEMS["gt_lanmo"].CurrentStage = 0
+            GAME_ITEMS["gt_boss"].CurrentStage = 0
     end
 end
 
@@ -972,7 +961,7 @@ function CountDoneDeadends(inital_keys_needed, ...)
     local locations = { ... }
     local keys_needed = inital_keys_needed
     for _, location in pairs(locations) do
-        keys_needed = keys_needed + ((Tracker:FindObjectForCode(location) --[[@as LocationSection]]).AccessibilityLevel//7)
+        keys_needed = keys_needed + ((ALL_LOCATIONS(location) --[[@as LocationSection]]).AccessibilityLevel//7)
     end
     return keys_needed
 end
@@ -983,10 +972,10 @@ function CheckPyramidState()
     if CachedValues["CheckPyramidState"] then
         return CachedValues["CheckPyramidState"]
     end
-    local pyramid_stage = (Tracker:FindObjectForCode("pyramid_state") --[[@as JsonItem]]).CurrentStage
+    local pyramid_stage = (SETTINGS_ITEMS["pyramid_state"] --[[@as JsonItem]]).CurrentStage
     -- print("CanFinish()", CanFinish())
     local lookup_table = {
-        [0] = Tracker:FindObjectForCode("aga2").Active,
+        [0] = GAME_ITEMS["aga2"].Active,
         [1] = true,
         [2] = CanFinish(),
         [3] = nil,
@@ -1028,11 +1017,11 @@ function ShopSlotHelper(shop_slot, number)
     else
         local mod = 9
         local ghost = 8
-        if Tracker:FindObjectForCode("shop_include_witchhut").Active then
+        if SETTINGS_ITEMS["shop_include_witchhut"].Active then
             mod = 10
             ghost = 9
         end
-        if tonumber(number) > ((Tracker:FindObjectForCode("shuffle_item_slots").AcquiredCount + ghost) // mod) then
+        if tonumber(number) > ((SETTINGS_ITEMS["shuffle_item_slots"].AcquiredCount + ghost) // mod) then
             return false
         end
         return true
@@ -1059,7 +1048,7 @@ local dungeons_prefixes = {
 ---comment
 ---@param setting string
 function GiveAll(setting)
-    local setting_stage = (Tracker:FindObjectForCode(setting) --[[@as JsonItem]]).CurrentStage
+    local setting_stage = (SETTINGS_ITEMS[setting] --[[@as JsonItem]]).CurrentStage
     local mapping = {
         ["maps_setting"] = "_map",
         ["compass_setting"] = "_compass",
@@ -1068,8 +1057,8 @@ function GiveAll(setting)
     }
     -- if PLAYER_ID < 0 then
         for _, dungeon_prefix in ipairs(dungeons_prefixes) do
-            local item = Tracker:FindObjectForCode(dungeon_prefix .. mapping[setting])  --[[@as JsonItem]]
-            local copy = Tracker:FindObjectForCode(dungeon_prefix .. mapping[setting] .. "_copy")  --[[@as JsonItem]]
+            local item = GAME_ITEMS[dungeon_prefix .. mapping[setting]]  --[[@as JsonItem]]
+            local copy = GAME_ITEMS[dungeon_prefix .. mapping[setting] .. "_copy"]  --[[@as JsonItem]]
             if setting_stage == 5 or setting_stage == 6 then
                
                 if setting == "smallkeys_setting" then
@@ -1158,15 +1147,15 @@ function SetDungeonRewards()
         ["mm_ap_reward"] = 2,
         ["tr_ap_reward"] = 2,
     }
-    local dungeon_prize_shuffle = Tracker:FindObjectForCode("boss_prize_shuffle_on").CurrentStage
+    local dungeon_prize_shuffle = SETTINGS_ITEMS["boss_prize_shuffle_on"].CurrentStage
     -- print("boss_prize_shuffle_on: ", dungeon_prize_shuffle > 0)
     -- print(Dump_table(dungeon_reward_defaults))
     if dungeon_prize_shuffle > 0 then --active
         for dungeon_reward, stage in pairs(dungeon_reward_defaults) do
-            Tracker:FindObjectForCode(dungeon_reward).CurrentStage = stage
+            GAME_ITEMS[dungeon_reward].CurrentStage = stage
         end
         for dungeon_reward, stage in pairs(dungeon_AP_reward_defaults) do
-            Tracker:FindObjectForCode(dungeon_reward).CurrentStage = 0
+            GAME_ITEMS[dungeon_reward].CurrentStage = 0
         end
     else --inactive
         if PLAYER_ID > -1 then
@@ -1176,15 +1165,15 @@ function SetDungeonRewards()
             -- print(Dump_table(location_storage))
             for dungeon_reward, _ in pairs(dungeon_reward_defaults) do
                 if location_storage and location_storage.MANUAL_LOCATIONS[ROOM_SEED][dungeon_reward] then
-                    Tracker:FindObjectForCode(dungeon_reward).CurrentStage = location_storage.MANUAL_LOCATIONS[ROOM_SEED][dungeon_reward]
+                    GAME_ITEMS[dungeon_reward].CurrentStage = location_storage.MANUAL_LOCATIONS[ROOM_SEED][dungeon_reward]
                 else
-                    Tracker:FindObjectForCode(dungeon_reward).CurrentStage = 0
+                    GAME_ITEMS[dungeon_reward].CurrentStage = 0
                 end
             end
         end
         
         for dungeon_reward, stage in pairs(dungeon_AP_reward_defaults) do
-            Tracker:FindObjectForCode(dungeon_reward).CurrentStage = stage
+            GAME_ITEMS[dungeon_reward].CurrentStage = stage
         end
     end
     MANUAL_CHECKED = true
@@ -1195,9 +1184,9 @@ end
 
 ---comment
 function SetCostType()
-    local active = Tracker:FindObjectForCode("shuffle_cost_type").Active
+    local active = SETTINGS_ITEMS["shuffle_cost_type"].Active
     for i,_ in pairs(shop_default_mapping) do
-        local item = Tracker:FindObjectForCode("default_shop_price_"..i)
+        local item = SHOP_ITEMS["default_shop_item_"..i]
         if active then
             item.CurrentStage = 0
         else
@@ -1208,10 +1197,10 @@ end
 
 ---comment
 function SetShopInventory()
-    local active = Tracker:FindObjectForCode("shop_sanity").Active
-    local witch = Tracker:FindObjectForCode("shop_include_witchhut").Active
+    local active = SETTINGS_ITEMS["shop_sanity"].Active
+    local witch = SETTINGS_ITEMS["shop_include_witchhut"].Active
     for i,v in pairs(shop_default_mapping) do
-        local item = Tracker:FindObjectForCode("default_shop_item_"..i)
+        local item = SHOP_ITEMS["default_shop_item_"..i]
         if active then
             if i>30 and not witch then
                 item.CurrentStage = v
@@ -1235,13 +1224,13 @@ local prize_table = {
 
 ---comment
 function SetPrizeShuffle()
-    if Tracker:FindObjectForCode("prize_shuffle").Active then
+    if SETTINGS_ITEMS["prize_shuffle"].Active then
         for code, stage in pairs(prize_table) do
-            Tracker:FindObjectForCode(code).CurrentStage = 0
+            GAME_ITEMS[code].CurrentStage = 0
         end
     else
         for code, stage in pairs(prize_table) do
-            Tracker:FindObjectForCode(code).CurrentStage = stage
+            GAME_ITEMS[code].CurrentStage = stage
         end
     end
 end
@@ -1249,13 +1238,13 @@ end
 ---comment
 function SetAllAutoFill()
     ScriptHost:RemoveWatchForCode("StateChanged")
-    local set_all = Tracker:FindObjectForCode("autofill_all_settings").Active
-    Tracker:FindObjectForCode("autofill_dungeon_settings").Active = set_all
-    Tracker:FindObjectForCode("autofill_goal_reqs").Active = set_all
-    Tracker:FindObjectForCode("autofill_medallions").Active = set_all
-    Tracker:FindObjectForCode("autofill_modes").Active = set_all
-    Tracker:FindObjectForCode("autofill_misc").Active = set_all
-    Tracker:FindObjectForCode("autofill_sanities").Active = set_all
+    local set_all = SETTINGS_ITEMS["autofill_all_settings"].Active
+    SETTINGS_ITEMS["autofill_dungeon_settings"].Active = set_all
+    SETTINGS_ITEMS["autofill_goal_reqs"].Active = set_all
+    SETTINGS_ITEMS["autofill_medallions"].Active = set_all
+    SETTINGS_ITEMS["autofill_modes"].Active = set_all
+    SETTINGS_ITEMS["autofill_misc"].Active = set_all
+    SETTINGS_ITEMS["autofill_sanities"].Active = set_all
     if INITIAL_LOAD_DONE then
         ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     end
@@ -1263,7 +1252,7 @@ end
 
 ---comment
 function ChangeERMap()
-    if Tracker:FindObjectForCode("reduce_maps").Active then
+    if SETTINGS_ITEMS["reduce_maps"].Active then
         Tracker:AddLayouts("layouts/entrances_reduced.json")
 
     else
@@ -1273,8 +1262,8 @@ end
 
 ---comment
 function ChangeERLayout()
-    local er_tracking = Tracker:FindObjectForCode("er_tracking").CurrentStage
-    local doors_tracking = Tracker:FindObjectForCode("doors_tracking").CurrentStage
+    local er_tracking = SETTINGS_ITEMS["er_tracking"].CurrentStage
+    local doors_tracking = SETTINGS_ITEMS["doors_tracking"].CurrentStage
 
     local er_or_doors = er_tracking > 0 or doors_tracking > 0
 
@@ -1300,23 +1289,23 @@ function ChangePopupLayout()
     ScriptHost:RemoveWatchForCode("enemy drop key handler")
     ScriptHost:RemoveWatchForCode("doors_enabled handler")
     ScriptHost:RemoveWatchForCode("Doortype_reset_triggered")
-    local version = Tracker:FindObjectForCode("selected_game").CurrentStage
-    local doors_tracking = Tracker:FindObjectForCode("doors_tracking")
-    local doors_tracking_method = Tracker:FindObjectForCode("doors_tracking_method")
-    local lobby_shuffle = Tracker:FindObjectForCode("lobby_shuffle")
-    local doortype_shuffle = Tracker:FindObjectForCode("doortype_shuffle")
-    local dmg_class_shuffle = Tracker:FindObjectForCode("dmg_class_shuffle")
-    local preserve_melee_dmg_classes = Tracker:FindObjectForCode("preserve_melee_dmg_classes")
+    local version = SETTINGS_ITEMS["selected_game"].CurrentStage
+    local doors_tracking = SETTINGS_ITEMS["doors_tracking"]
+    local doors_tracking_method = SETTINGS_ITEMS["doors_tracking_method"]
+    local lobby_shuffle = SETTINGS_ITEMS["lobby_shuffle"]
+    local doortype_shuffle = SETTINGS_ITEMS["doortype_shuffle"]
+    local dmg_class_shuffle = SETTINGS_ITEMS["dmg_class_shuffle"]
+    local preserve_melee_dmg_classes = SETTINGS_ITEMS["preserve_melee_dmg_classes"]
     local manual_misc_items_storage = Tracker:FindObjectForCode("manual_misc_items_storage").ItemState
-    local potsanity = Tracker:FindObjectForCode("potsanity")
-    local enemy_drop_shuffle = Tracker:FindObjectForCode("enemy_drop_shuffle")
-    local key_drop_shuffle = Tracker:FindObjectForCode("key_drop_shuffle")
-    local shuffle_links_house = Tracker:FindObjectForCode("shuffle_links_house")
-    local shuffle_tavern = Tracker:FindObjectForCode("shuffle_tavern")
-    local triforce_pieces_needed = Tracker:FindObjectForCode("triforce_pieces_needed")
-    local boss_prize_shuffle = Tracker:FindObjectForCode("boss_prize_shuffle")
-    local doortype_shuffle = Tracker:FindObjectForCode("doortype_shuffle")
-    local room_puzzle_shuffle = Tracker:FindObjectForCode("room_puzzle_shuffle")
+    local potsanity = SETTINGS_ITEMS["potsanity"]
+    local enemy_drop_shuffle = SETTINGS_ITEMS["enemy_drop_shuffle"]
+    local key_drop_shuffle = SETTINGS_ITEMS["key_drop_shuffle"]
+    local shuffle_links_house = SETTINGS_ITEMS["shuffle_links_house"]
+    local shuffle_tavern = SETTINGS_ITEMS["shuffle_tavern"]
+    local triforce_pieces_needed = SETTINGS_ITEMS["triforce_pieces_needed"]
+    local boss_prize_shuffle = SETTINGS_ITEMS["boss_prize_shuffle"]
+    local doortype_shuffle = SETTINGS_ITEMS["doortype_shuffle"]
+    local room_puzzle_shuffle = SETTINGS_ITEMS["room_puzzle_shuffle"]
 
     local room_data = {}
     if version == 2 then --alttpr apworld
@@ -1804,11 +1793,12 @@ local allowed_dmg_table_values = {
 }
 function CanKillUpdate()
     -- print(Dump_table(NAMED_ENEMIES))
-    for enemy_name, _ in pairs(NAMED_ENEMIES) do
+    for enemy_name, enemy_luaitem in pairs(NAMED_ENEMIES) do
         
         -- print(enemy_name, _)
         
-        local enemy = (Tracker:FindObjectForCode(enemy_name.."_lua") --[[@as LuaItem]]).ItemState
+        -- local enemy = (Tracker:FindObjectForCode(enemy_name.."_lua") --[[@as LuaItem]]).ItemState
+        local enemy = enemy_luaitem.ItemState
         if enemy then
             if enemy.IgnoreForKillable then
                 ENEMY_KILLABLE[enemy_name] = true
@@ -1876,13 +1866,14 @@ end
 
 
 local puzzle_stage_lookup_functions = {
-    [0] = function() return AccessibilityLevel.Normal end, --unknown
+    [0] = function() return ACCESS_NORMAL end, --unknown
     [1] = function(enemy_table) return CanKill(enemy_table) end, --killall
-    [2] = function() return AccessibilityLevel.Normal end, --pushswitch
+    [2] = function() return ACCESS_NORMAL end, --pushswitch
     [3] = function(enemy_table, statue_present) return ANY("somaria", statue_present) end, --holdswitch
-    [4] = function() return AccessibilityLevel.Normal end, --pushblock
-    [5] = function() return AccessibilityLevel.Normal end, --pull_object
+    [4] = function() return ACCESS_NORMAL end, --pushblock
+    [5] = function() return ACCESS_NORMAL end, --pull_object
     [6] = function(enemy_table, statue_present, far_away_fire) return (far_away_fire and Has("firerod")) or Has("firesource") end, --lighttorch
+    [7] = function() return ACCESS_NONE end, --blocked this way
 }
 
 ---comment
@@ -1898,7 +1889,7 @@ function CheckPuzzle(puzzle, enemy_table, statue_present, far_away_fire)
         return CachedValues[string_args]
     end
     -- print(puzzle)
-    local puzzle_state = Tracker:FindObjectForCode(puzzle).CurrentStage
+    local puzzle_state = ROOM_PUZZLE_ITEMS[puzzle].CurrentStage
     local return_value = puzzle_stage_lookup_functions[puzzle_state](enemy_table, statue_present, far_away_fire)
     CachedValues[string_args] = return_value
     return return_value
@@ -1906,7 +1897,7 @@ end
 
 
 local door_stage_lookup_functions = {
-    [0] = function() return AccessibilityLevel.Normal, 0 end, --unknown
+    [0] = function() return ACCESS_NORMAL, 0 end, --unknown
     [1] = function(keys)
         -- print("------------")
         -- print("check door")
@@ -1919,7 +1910,7 @@ local door_stage_lookup_functions = {
         end
     end, --smallkeydoor
     [2] = function() return CheckKeys("bigkey", 1, 1), 0 end, --bigkeydoor
-    [3] = function() return AccessibilityLevel.Normal, 0 end, --opendoor
+    [3] = function() return ACCESS_NORMAL, 0 end, --opendoor
     [4] = function() return ANY("bombs", "boots"), 0 end, --dashdoor
     [5] = function() return Has("bombs"), 0 end, --bombdoor
     [6] = function(keys, room_quadrant, enemy_table, statue_present, far_away_fire) return CheckPuzzle(room_quadrant.."_roompuzzle", enemy_table, statue_present, far_away_fire), 0 end, --trapdoor
@@ -1934,7 +1925,7 @@ local door_stage_lookup_functions = {
 ---@param keys integer
 ---@return integer, integer
 function CheckDoor(door, room_quadrant, enemy_table, statue_present, far_away_fire, keys)
-    local door_state = Tracker:FindObjectForCode(door).CurrentStage
+    local door_state = DOORTYPE_ITEMS[door].CurrentStage
     local key_return
     local lookup_return
     lookup_return, key_return =  door_stage_lookup_functions[door_state](keys, room_quadrant, enemy_table, statue_present, far_away_fire)

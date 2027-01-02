@@ -137,6 +137,8 @@ GT_top_pre_aga2_hallway_2N_door = alttp_location.new("GT_top_pre_aga2_hallway_2N
 GT_top_aga2_3S_door = alttp_location.new("GT_top_aga2_3S_door", "GT Top Aga2 3S Door", nil, "", true, "open", 13, 6776, 6776, 460, 535, {"Ganon's Tower Top Doors", "GT Top Aga2 3S Door", "GT Top Aga2 3S Door"})
 
 
+GT_bottom_bobs_torch_1E_door = alttp_location.new("GT_bottom_bobs_torch_1E_door", "GT_bottom_bobs_torch_1E_door", nil, "", true, "open")
+GT_bottom_hope_room_2W_door = alttp_location.new("GT_bottom_hope_room_2W_door", "GT_bottom_hope_room_2W_door", nil, "", true, "open")
 GT_bottom_conveyor_cross_room_2W_door = alttp_location.new("GT_bottom_conveyor_cross_room_2W_door", "GT_bottom_conveyor_cross_room_2W_door", nil, "", true, "open")
 GT_bottom_bonk_pit_room_east_1E_door = alttp_location.new("GT_bottom_bonk_pit_room_east_1E_door", "GT_bottom_bonk_pit_room_east_1E_door", nil, "", true, "open")
 GT_bottom_bonk_pit_room_bottom_3E_door = alttp_location.new("GT_bottom_bonk_pit_room_bottom_3E_door", "GT_bottom_bonk_pit_room_bottom_3E_door", nil, "", true, "open")
@@ -665,8 +667,8 @@ GT_bottom_gibdo_crystal_switch_room:connect_one_way("GT - Crystal Conveyor Corne
 
 GT_bottom_gibdo_crystal_switch_room:connect_two_ways(GT_bottom_gibdo_crystal_switch_room_2W_door)
 GT_bottom_gibdo_crystal_switch_room_2W_door:connect_two_ways_entrance("", GT_bottom_compass_room_1E_door,
-    function (keys, Current_Dungeon) return CheckDoor("157_2E_doortype", "157_2", GT_Enemies["157_2"], false, false, keys) end,
-    function (keys, Current_Dungeon) return CheckDoor("157_1W_doortype", "157_1", GT_Enemies["157_1"], false, false, keys) end
+    function (keys, Current_Dungeon) return CheckDoor("157_2W_doortype", "157_2", GT_Enemies["157_2"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("157_1E_doortype", "157_1", GT_Enemies["157_1"], false, false, keys) end
 )
 GT_bottom_compass_room_1E_door:connect_two_ways(GT_bottom_compass_room)
 
@@ -736,6 +738,14 @@ GT_bottom_invisible_bridges_3W_door:connect_two_ways_entrance("", GT_bottom_invi
 )
 
 GT_bottom_invisibile_bonk_room_4E_door:connect_two_ways(GT_bottom_invisibile_bonk_room)
+
+GT_bottom_bobs_torch:connect_two_ways(GT_bottom_bobs_torch_1E_door)
+GT_bottom_bobs_torch_1E_door:connect_two_ways_entrance("", GT_bottom_hope_room_2W_door,
+    function (keys, Current_Dungeon) return CheckDoor("140_1E_doortype", "140_1", GT_Enemies["140_1"], false, false, keys) end,
+    function (keys, Current_Dungeon) return CheckDoor("140_2W_doortype", "140_2", GT_Enemies["140_2"], false, true, keys) end
+)
+
+GT_bottom_hope_room_2W_door:connect_two_ways(GT_bottom_hope_room)
 
 
 -- GT_bottom_bobs_torch:connect_two_ways(GT_bottom_hope_room, function(keys, Current_Dungeon) return Has("smallkey", keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 4, keys + CountDoneDeadends(1, "@Ganon's Tower Bottom Left/Firesnake Room/Firesnake Room", "@Ganon's Tower Bottom Left/Map Chest/Map Chest", "@Ganon's Tower Bottom Left/Randomizer Room Top Right/Randomizer Room Top Right", "@Ganon's Tower Top/Pre-Moldorm Chest/Pre-Moldorm Chest", "@Ganon's Tower Top/Validation Chest/Validation Chest"), 7), keys + 1 end)

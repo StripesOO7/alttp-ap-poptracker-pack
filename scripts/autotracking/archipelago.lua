@@ -1,8 +1,8 @@
 CUR_INDEX = -1
 SLOT_DATA = nil
 SKIP_BOSSSHUFFLE = false
-ALL_LOCATIONS = {}
-REVERSE_ALL_LOCATIONS = {}
+ALL_AP_LOCATIONS = {}
+REVERSE_ALL_AP_LOCATIONS = {}
 TROLL_PLAYER= false
 DATE_CHECK_PASSED = false
 
@@ -187,18 +187,18 @@ function PreOnClear()
         if TROLL_PLAYER == false and DATE_CHECK_PASSED then
             TROLL_PLAYER = true
         end
-        if #ALL_LOCATIONS > 0 then
-            ALL_LOCATIONS = {}
-            REVERSE_ALL_LOCATIONS = {}
+        if #ALL_AP_LOCATIONS > 0 then
+            ALL_AP_LOCATIONS = {}
+            REVERSE_ALL_AP_LOCATIONS = {}
         end
         for index, value in pairs(Archipelago.MissingLocations) do
-            table.insert(ALL_LOCATIONS, #ALL_LOCATIONS + 1, value)
-            REVERSE_ALL_LOCATIONS[value] = true
+            table.insert(ALL_AP_LOCATIONS, #ALL_AP_LOCATIONS + 1, value)
+            REVERSE_ALL_AP_LOCATIONS[value] = true
         end
 
         for index, value in pairs(Archipelago.CheckedLocations) do
-            table.insert(ALL_LOCATIONS, #ALL_LOCATIONS + 1, value)
-            REVERSE_ALL_LOCATIONS[value] = true
+            table.insert(ALL_AP_LOCATIONS, #ALL_AP_LOCATIONS + 1, value)
+            REVERSE_ALL_AP_LOCATIONS[value] = true
         end
         HINTS_ID = "_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID
         Archipelago:SetNotify({HINTS_ID})
@@ -208,11 +208,11 @@ function PreOnClear()
     end
 
 
-    -- local temp_seed = tostring(#ALL_LOCATIONS).."_"..tostring(TEAM_NUMBER).."_"..tostring(PLAYER_ID)
+    -- local temp_seed = tostring(#ALL_AP_LOCATIONS).."_"..tostring(TEAM_NUMBER).."_"..tostring(PLAYER_ID)
     -- print(Archipelago.Seed)
     -- local storage_location = custom_storage_item.MANUAL_LOCATIONS
     -- local storage_location_order = custom_storage_item.MANUAL_LOCATIONS_ORDER
-    local seed_base = (Archipelago.Seed or tostring(#ALL_LOCATIONS)).."_"..TEAM_NUMBER.."_"..PLAYER_ID
+    local seed_base = (Archipelago.Seed or tostring(#ALL_AP_LOCATIONS)).."_"..TEAM_NUMBER.."_"..PLAYER_ID
     -- if ROOM_SEED == "default" or ROOM_SEED ~= seed_base then -- seed is default or from previous connection
 -- removed the if ebcause of the special case of the special case of the game changing and triggering an update before
 --  the PreOnClear
@@ -428,13 +428,13 @@ function OnClear(slot_data)
         end
     end
 
-    -- print(Dump_table(REVERSE_ALL_LOCATIONS))
+    -- print(Dump_table(REVERSE_ALL_AP_LOCATIONS))
 
 
     -- unmark if not in location list
     for index, location_array in pairs(LOCATION_MAPPING) do
-        -- print(index, location_array[1], REVERSE_ALL_LOCATIONS[index])
-        if REVERSE_ALL_LOCATIONS[index] == nil then
+        -- print(index, location_array[1], REVERSE_ALL_AP_LOCATIONS[index])
+        if REVERSE_ALL_AP_LOCATIONS[index] == nil then
             for _, location in pairs(location_array) do
                 if location then
                     if type(location) == "table" then
